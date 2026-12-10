@@ -1,0 +1,9 @@
+Prescription compliance cross-check (SQL view vs Pandas)
+=========================================================
+Prescription-only items sold: 975
+SQL view violations: 34
+Pandas violations: 34
+Match: True
+
+Violations by reason (Pandas):
+  No prescription record linked to order: 34

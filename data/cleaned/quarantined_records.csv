@@ -1,0 +1,307 @@
+medicine_name,brand,generic_name,category,batch_number,manufacturing_date,expiry_date,quantity,unit_price,prescription_required,quarantine_reason
+Metformin 250Mg,Pharmacare,Metformin,Analgesic,RAW-00003,2025-08-11,,300,331.86,no,Missing/unparseable expiry date
+Paracetamol 250Mg,Evercare,Paracetamol,Vitamin,RAW-00014,2025-12-27,,120,127.76,False,Missing/unparseable expiry date
+Diclofenac 10Mg,Medione,Diclofenac,Analgesic,RAW-00015,2026-05-20,,50,425.65,False,Missing/unparseable expiry date
+Ibuprofen 10Mg,Evercare,Ibuprofen,Analgesic,RAW-00021,2026-07-19,2027-08-14,0,,y,Invalid unit price
+Metformin 10Mg,Evercare,Metformin,Antibiotic,RAW-00025,2025-05-05,,5,752.79,no,Missing/unparseable expiry date
+Ibuprofen 500Mg,Primehealth,Ibuprofen,Vitamin,RAW-00035,2026-03-07,,120,693.96,no,Missing/unparseable expiry date
+Azithromycin 250Mg,Primehealth,Azithromycin,Vitamin,RAW-00046,2026-06-16,2027-01-29,-5,612.84,Yes,Invalid quantity
+Diclofenac 10Mg,Pharmacare,Diclofenac,Antacid,RAW-00050,2025-04-26,2027-11-03,-5,171.84,TRUE,Invalid quantity
+Paracetamol 20Mg,Medione,Paracetamol,Vitamin,RAW-00066,2026-03-30,2027-08-25,-5,209.98,no,Invalid quantity
+Paracetamol 20Mg,Novalife,Paracetamol,Antacid,RAW-00071,2025-08-20,,5,705.56,False,Missing/unparseable expiry date
+Atorvastatin 650Mg,Evercare,Atorvastatin,Antacid,RAW-00079,2026-07-19,,120,127.62,y,Missing/unparseable expiry date
+Diclofenac 500Mg,Medione,Diclofenac,Vitamin,RAW-00081,2025-10-20,2029-11-01,120,,TRUE,Invalid unit price
+Atorvastatin 10Mg,Novalife,Atorvastatin,Antibiotic,RAW-00082,2025-11-15,,0,849.42,False,Missing/unparseable expiry date
+Levothyroxine 650Mg,Medione,Levothyroxine,Antibiotic,RAW-00083,2025-08-10,,0,448.44,no,Missing/unparseable expiry date
+Ibuprofen 250Mg,Novalife,Ibuprofen,Antibiotic,RAW-00086,2025-08-22,,300,55.01,y,Missing/unparseable expiry date
+Ibuprofen 500Mg,Novalife,Ibuprofen,Analgesic,RAW-00088,2026-08-10,2026-11-06,-5,221.76,TRUE,Invalid quantity
+Atorvastatin 500Mg,Novalife,Atorvastatin,Analgesic,RAW-00096,2025-09-17,2028-04-12,300,,TRUE,Invalid unit price
+Atorvastatin 250Mg,Evercare,Atorvastatin,Vitamin,RAW-00119,2026-10-09,,5,657.24,TRUE,Missing/unparseable expiry date
+Ibuprofen 650Mg,Primehealth,Ibuprofen,Analgesic,RAW-00120,2026-07-29,,300,108.66,y,Missing/unparseable expiry date
+Cetirizine 650Mg,Pharmacare,Cetirizine,Analgesic,RAW-00128,2026-10-03,,50,677.41,y,Missing/unparseable expiry date
+Paracetamol 20Mg,Evercare,Paracetamol,Analgesic,RAW-00134,2026-09-03,,120,694.56,TRUE,Missing/unparseable expiry date
+Amoxicillin 10Mg,Primehealth,Amoxicillin,Antacid,RAW-00178,2026-10-15,2027-05-25,-5,529.79,no,Invalid quantity
+Levothyroxine 250Mg,Evercare,Levothyroxine,Antibiotic,RAW-00186,2026-02-16,2028-10-05,50,-10.0,Yes,Invalid unit price
+Diclofenac 650Mg,Pharmacare,Diclofenac,Antibiotic,RAW-00192,2025-11-01,,0,507.99,no,Missing/unparseable expiry date
+Azithromycin 10Mg,Primehealth,Azithromycin,Antacid,RAW-00194,2026-05-14,2027-02-26,-5,759.04,TRUE,Invalid quantity
+Paracetamol 10Mg,Medione,Paracetamol,Antibiotic,RAW-00202,2025-08-24,2027-08-14,0,,y,Invalid unit price
+Paracetamol 650Mg,Medione,Paracetamol,Analgesic,RAW-00219,2026-06-14,,5,91.17,False,Missing/unparseable expiry date
+Paracetamol 500Mg,Primehealth,Paracetamol,Antibiotic,RAW-00220,2026-04-13,2028-09-01,-5,117.33,Yes,Invalid quantity
+Paracetamol 650Mg,Evercare,Paracetamol,Vitamin,RAW-00226,2026-04-24,,120,569.43,False,Missing/unparseable expiry date
+Paracetamol 250Mg,Medione,Paracetamol,Vitamin,RAW-00232,2026-03-25,,5,864.7,TRUE,Missing/unparseable expiry date
+Levothyroxine 10Mg,Novalife,Levothyroxine,Antacid,RAW-00234,2026-02-14,2027-08-25,120,-10.0,no,Invalid unit price
+Paracetamol 650Mg,Primehealth,Paracetamol,Analgesic,RAW-00237,2026-08-27,,300,807.06,Yes,Missing/unparseable expiry date
+Metformin 500Mg,Novalife,Metformin,Antacid,RAW-00238,2025-10-23,,120,126.33,False,Missing/unparseable expiry date
+Ibuprofen 650Mg,Novalife,Ibuprofen,Antacid,RAW-00241,2026-07-02,,50,53.57,Yes,Missing/unparseable expiry date
+Amoxicillin 20Mg,Novalife,Amoxicillin,Analgesic,RAW-00247,2025-07-04,2027-07-14,-5,36.08,y,Invalid quantity
+Paracetamol 250Mg,Primehealth,Paracetamol,Antibiotic,RAW-00257,2026-02-02,,0,161.39,y,Missing/unparseable expiry date
+Amoxicillin 250Mg,Pharmacare,Amoxicillin,Antibiotic,RAW-00260,2025-09-19,,300,96.32,Yes,Missing/unparseable expiry date
+Diclofenac 500Mg,Pharmacare,Diclofenac,Antacid,RAW-00265,2026-07-24,,120,742.08,Yes,Missing/unparseable expiry date
+Azithromycin 500Mg,Novalife,Azithromycin,Vitamin,RAW-00269,2026-11-10,2027-07-13,-5,279.72,no,Invalid quantity
+Pantoprazole 500Mg,Pharmacare,Pantoprazole,Antibiotic,RAW-00283,2026-09-09,2028-07-18,0,,no,Invalid unit price
+Diclofenac 20Mg,Novalife,Diclofenac,Antacid,RAW-00285,2026-05-19,,-5,211.38,Yes,Invalid quantity
+Amoxicillin 10Mg,Pharmacare,Amoxicillin,Analgesic,RAW-00287,2025-11-28,2027-03-28,-5,886.54,y,Invalid quantity
+Amoxicillin 500Mg,Pharmacare,Amoxicillin,Analgesic,RAW-00292,2026-11-28,,0,605.43,Yes,Missing/unparseable expiry date
+Pantoprazole 650Mg,Primehealth,Pantoprazole,Vitamin,RAW-00295,2026-05-27,,120,353.29,Yes,Missing/unparseable expiry date
+Paracetamol 250Mg,Pharmacare,Paracetamol,Vitamin,RAW-00296,2026-06-20,,120,613.77,y,Missing/unparseable expiry date
+Paracetamol 20Mg,Evercare,Paracetamol,Antibiotic,RAW-00301,2025-05-17,,300,577.41,TRUE,Missing/unparseable expiry date
+Cetirizine 650Mg,Primehealth,Cetirizine,Antibiotic,RAW-00312,2025-05-14,,5,705.02,y,Missing/unparseable expiry date
+Ibuprofen 20Mg,Primehealth,Ibuprofen,Analgesic,RAW-00318,2026-02-14,,50,462.77,no,Missing/unparseable expiry date
+Ibuprofen 10Mg,Novalife,Ibuprofen,Vitamin,RAW-00333,2026-04-07,,0,470.92,False,Missing/unparseable expiry date
+Omeprazole 500Mg,Evercare,Omeprazole,Analgesic,RAW-00336,2026-04-09,,5,150.05,False,Missing/unparseable expiry date
+Ibuprofen 20Mg,Evercare,Ibuprofen,Analgesic,RAW-00351,2026-05-15,2027-11-28,-5,460.55,TRUE,Invalid quantity
+Amoxicillin 250Mg,Novalife,Amoxicillin,Vitamin,RAW-00377,2026-04-07,,0,171.63,Yes,Missing/unparseable expiry date
+Pantoprazole 500Mg,Primehealth,Pantoprazole,Antibiotic,RAW-00380,2026-07-08,2027-12-29,-5,530.38,Yes,Invalid quantity
+Amoxicillin 10Mg,Pharmacare,Amoxicillin,Analgesic,RAW-00386,2026-01-05,,0,844.64,Yes,Missing/unparseable expiry date
+Omeprazole 500Mg,Evercare,Omeprazole,Antacid,RAW-00387,2026-08-21,,120,477.98,TRUE,Missing/unparseable expiry date
+Ibuprofen 20Mg,Primehealth,Ibuprofen,Analgesic,RAW-00388,2026-09-19,,120,750.55,y,Missing/unparseable expiry date
+Amoxicillin 10Mg,Novalife,Amoxicillin,Analgesic,RAW-00393,2025-08-29,2026-11-10,300,-10.0,no,Invalid unit price
+Paracetamol 250Mg,Primehealth,Paracetamol,Vitamin,RAW-00403,2026-03-27,2027-03-11,-5,109.04,TRUE,Invalid quantity
+Paracetamol 650Mg,Medione,Paracetamol,Analgesic,RAW-00405,2026-06-09,,300,423.82,TRUE,Missing/unparseable expiry date
+Losartan 650Mg,Medione,Losartan,Antacid,RAW-00406,2026-08-12,,120,348.82,y,Missing/unparseable expiry date
+Azithromycin 500Mg,Novalife,Azithromycin,Vitamin,RAW-00415,2026-05-05,,120,446.05,False,Missing/unparseable expiry date
+Amoxicillin 500Mg,Evercare,Amoxicillin,Antibiotic,RAW-00420,2026-07-27,,50,639.48,y,Missing/unparseable expiry date
+Ibuprofen 500Mg,Primehealth,Ibuprofen,Analgesic,RAW-00422,2026-02-08,2027-06-05,50,,False,Invalid unit price
+Paracetamol 250Mg,Medione,Paracetamol,Analgesic,RAW-00424,2025-08-12,,300,275.61,False,Missing/unparseable expiry date
+Ibuprofen 650Mg,Pharmacare,Ibuprofen,Vitamin,RAW-00429,2026-05-16,,-5,114.95,Yes,Invalid quantity
+Omeprazole 10Mg,Medione,Omeprazole,Antacid,RAW-00437,2025-06-14,,0,538.92,Yes,Missing/unparseable expiry date
+Paracetamol 20Mg,Novalife,Paracetamol,Antacid,RAW-00438,2026-01-15,,5,181.37,Yes,Missing/unparseable expiry date
+Atorvastatin 500Mg,Medione,Atorvastatin,Vitamin,RAW-00440,2026-08-06,,50,55.15,Yes,Missing/unparseable expiry date
+Paracetamol 250Mg,Pharmacare,Paracetamol,Antacid,RAW-00442,2025-08-08,,120,853.23,False,Missing/unparseable expiry date
+Atorvastatin 10Mg,Novalife,Atorvastatin,Vitamin,RAW-00454,2025-11-18,,0,660.85,Yes,Missing/unparseable expiry date
+Paracetamol 10Mg,Medione,Paracetamol,Antibiotic,RAW-00457,2026-10-06,2028-08-13,300,,Yes,Invalid unit price
+Ibuprofen 500Mg,Evercare,Ibuprofen,Analgesic,RAW-00465,2026-10-27,,300,753.56,Yes,Missing/unparseable expiry date
+Levothyroxine 250Mg,Primehealth,Levothyroxine,Vitamin,RAW-00470,2025-10-27,2028-09-26,300,,False,Invalid unit price
+Amoxicillin 20Mg,Medione,Amoxicillin,Vitamin,RAW-00472,2025-12-17,,50,167.19,TRUE,Missing/unparseable expiry date
+Losartan 250Mg,Medione,Losartan,Antacid,RAW-00476,2025-05-08,2028-05-07,5,,False,Invalid unit price
+Ibuprofen 250Mg,Medione,Ibuprofen,Analgesic,RAW-00483,2026-05-16,,120,152.19,TRUE,Missing/unparseable expiry date
+Paracetamol 10Mg,Novalife,Paracetamol,Vitamin,RAW-00512,2026-03-25,,120,69.39,False,Missing/unparseable expiry date
+Pantoprazole 650Mg,Pharmacare,Pantoprazole,Analgesic,RAW-00513,2025-07-31,2029-01-25,300,,TRUE,Invalid unit price
+Paracetamol 10Mg,Novalife,Paracetamol,Analgesic,RAW-00519,2025-09-15,,300,427.48,TRUE,Missing/unparseable expiry date
+Paracetamol 10Mg,Medione,Paracetamol,Analgesic,RAW-00528,2026-08-12,2028-02-24,5,,Yes,Invalid unit price
+Diclofenac 650Mg,Pharmacare,Diclofenac,Antibiotic,RAW-00534,2025-11-06,,50,60.24,TRUE,Missing/unparseable expiry date
+Cetirizine 10Mg,Evercare,Cetirizine,Antibiotic,RAW-00543,2026-10-24,2027-07-17,-5,257.22,False,Invalid quantity
+Omeprazole 650Mg,Medione,Omeprazole,Antibiotic,RAW-00548,2026-01-19,,300,668.11,y,Missing/unparseable expiry date
+Diclofenac 250Mg,Evercare,Diclofenac,Analgesic,RAW-00552,2026-05-26,2028-12-29,-5,281.94,no,Invalid quantity
+Amoxicillin 500Mg,Primehealth,Amoxicillin,Analgesic,RAW-00556,2025-04-29,,120,836.17,no,Missing/unparseable expiry date
+Omeprazole 650Mg,Novalife,Omeprazole,Antibiotic,RAW-00560,2026-10-15,,120,361.28,Yes,Missing/unparseable expiry date
+Ibuprofen 20Mg,Primehealth,Ibuprofen,Analgesic,RAW-00571,2025-09-23,,50,396.35,y,Missing/unparseable expiry date
+Paracetamol 500Mg,Primehealth,Paracetamol,Antacid,RAW-00575,2025-10-24,,50,654.44,no,Missing/unparseable expiry date
+Atorvastatin 20Mg,Primehealth,Atorvastatin,Antibiotic,RAW-00581,2026-06-02,,300,554.23,y,Missing/unparseable expiry date
+Ibuprofen 500Mg,Medione,Ibuprofen,Analgesic,RAW-00585,2025-07-15,,120,196.4,TRUE,Missing/unparseable expiry date
+Ibuprofen 20Mg,Pharmacare,Ibuprofen,Vitamin,RAW-00590,2026-06-08,,120,601.85,no,Missing/unparseable expiry date
+Levothyroxine 20Mg,Pharmacare,Levothyroxine,Vitamin,RAW-00593,2026-01-23,2027-08-28,-5,479.73,no,Invalid quantity
+Ibuprofen 500Mg,Evercare,Ibuprofen,Antacid,RAW-00595,2026-08-27,2027-08-26,5,,TRUE,Invalid unit price
+Azithromycin 10Mg,Medione,Azithromycin,Analgesic,RAW-00596,2025-01-07,,50,461.67,False,Missing/unparseable expiry date
+Paracetamol 650Mg,Medione,Paracetamol,Vitamin,RAW-00603,2026-02-13,2029-01-26,-5,70.13,y,Invalid quantity
+Paracetamol 250Mg,Novalife,Paracetamol,Antacid,RAW-00614,2025-08-12,2028-07-07,5,,TRUE,Invalid unit price
+Paracetamol 250Mg,Primehealth,Paracetamol,Antacid,RAW-00618,2025-05-28,,120,324.17,no,Missing/unparseable expiry date
+Pantoprazole 250Mg,Novalife,Pantoprazole,Antibiotic,RAW-00619,2026-07-26,2027-04-26,-5,684.99,y,Invalid quantity
+Diclofenac 250Mg,Pharmacare,Diclofenac,Antacid,RAW-00624,2026-04-15,,300,14.59,y,Missing/unparseable expiry date
+Paracetamol 650Mg,Primehealth,Paracetamol,Analgesic,RAW-00628,2025-09-14,,300,766.44,False,Missing/unparseable expiry date
+Atorvastatin 500Mg,Evercare,Atorvastatin,Antibiotic,RAW-00630,2026-12-08,,0,758.29,TRUE,Missing/unparseable expiry date
+Paracetamol 250Mg,Novalife,Paracetamol,Analgesic,RAW-00636,2025-11-29,,50,571.89,no,Missing/unparseable expiry date
+Levothyroxine 10Mg,Primehealth,Levothyroxine,Antacid,RAW-00639,2026-09-25,,5,180.6,y,Missing/unparseable expiry date
+Paracetamol 20Mg,Evercare,Paracetamol,Analgesic,RAW-00653,2025-07-18,,120,217.41,Yes,Missing/unparseable expiry date
+Paracetamol 500Mg,Primehealth,Paracetamol,Vitamin,RAW-00656,2025-08-31,,5,820.17,y,Missing/unparseable expiry date
+Ibuprofen 500Mg,Primehealth,Ibuprofen,Vitamin,RAW-00660,2025-06-30,,-5,611.3,False,Invalid quantity
+Pantoprazole 500Mg,Primehealth,Pantoprazole,Vitamin,RAW-00661,2025-10-20,,5,676.32,Yes,Missing/unparseable expiry date
+Azithromycin 10Mg,Pharmacare,Azithromycin,Analgesic,RAW-00663,2026-11-06,,50,328.7,no,Missing/unparseable expiry date
+Amoxicillin 500Mg,Medione,Amoxicillin,Antibiotic,RAW-00665,2026-10-05,,0,181.02,no,Missing/unparseable expiry date
+Diclofenac 500Mg,Medione,Diclofenac,Antibiotic,RAW-00671,2026-10-09,,50,344.42,False,Missing/unparseable expiry date
+Ibuprofen 500Mg,Pharmacare,Ibuprofen,Vitamin,RAW-00673,2025-05-27,,5,629.69,TRUE,Missing/unparseable expiry date
+Paracetamol 10Mg,Pharmacare,Paracetamol,Antibiotic,RAW-00674,2026-11-24,,5,892.89,no,Missing/unparseable expiry date
+Omeprazole 10Mg,Primehealth,Omeprazole,Analgesic,RAW-00677,2025-07-01,2027-12-28,120,,y,Invalid unit price
+Azithromycin 10Mg,Primehealth,Azithromycin,Vitamin,RAW-00679,2026-05-14,2027-04-23,-5,655.56,False,Invalid quantity
+Azithromycin 10Mg,Pharmacare,Azithromycin,Vitamin,RAW-00684,2026-08-31,,50,249.43,Yes,Missing/unparseable expiry date
+Paracetamol 10Mg,Primehealth,Paracetamol,Antibiotic,RAW-00685,2026-11-29,,120,592.52,TRUE,Missing/unparseable expiry date
+Losartan 250Mg,Medione,Losartan,Analgesic,RAW-00688,2026-11-21,,0,712.39,y,Missing/unparseable expiry date
+Metformin 20Mg,Novalife,Metformin,Antibiotic,RAW-00699,2026-04-17,,-5,291.17,False,Invalid quantity
+Cetirizine 500Mg,Evercare,Cetirizine,Antacid,RAW-00705,2026-04-10,,5,114.44,False,Missing/unparseable expiry date
+Paracetamol 10Mg,Pharmacare,Paracetamol,Vitamin,RAW-00706,2026-03-25,,120,540.58,False,Missing/unparseable expiry date
+Pantoprazole 10Mg,Evercare,Pantoprazole,Antibiotic,RAW-00707,2026-02-22,2028-01-09,-5,118.63,y,Invalid quantity
+Omeprazole 650Mg,Medione,Omeprazole,Analgesic,RAW-00711,2026-07-28,,5,238.52,y,Missing/unparseable expiry date
+Losartan 20Mg,Medione,Losartan,Vitamin,RAW-00723,2026-07-14,2028-03-21,120,-10.0,TRUE,Invalid unit price
+Ibuprofen 650Mg,Evercare,Ibuprofen,Analgesic,RAW-00726,2026-04-26,,120,281.29,y,Missing/unparseable expiry date
+Ibuprofen 650Mg,Pharmacare,Ibuprofen,Antacid,RAW-00733,2025-07-21,,300,465.0,TRUE,Missing/unparseable expiry date
+Amoxicillin 250Mg,Evercare,Amoxicillin,Analgesic,RAW-00737,2026-05-28,,50,430.13,no,Missing/unparseable expiry date
+Ibuprofen 10Mg,Pharmacare,Ibuprofen,Antibiotic,RAW-00740,2026-08-21,,50,432.04,no,Missing/unparseable expiry date
+Diclofenac 250Mg,Medione,Diclofenac,Antacid,RAW-00752,2026-01-03,2028-07-14,-5,862.28,no,Invalid quantity
+Paracetamol 20Mg,Medione,Paracetamol,Antibiotic,RAW-00754,2026-01-31,,120,821.83,False,Missing/unparseable expiry date
+Paracetamol 20Mg,Pharmacare,Paracetamol,Vitamin,RAW-00756,2025-12-24,,0,548.01,TRUE,Missing/unparseable expiry date
+Cetirizine 650Mg,Primehealth,Cetirizine,Vitamin,RAW-00759,2026-07-05,,5,323.82,False,Missing/unparseable expiry date
+Omeprazole 20Mg,Primehealth,Omeprazole,Antibiotic,RAW-00764,2026-06-22,,0,21.11,False,Missing/unparseable expiry date
+Paracetamol 250Mg,Medione,Paracetamol,Antibiotic,RAW-00769,2026-12-09,2028-12-16,-5,492.0,Yes,Invalid quantity
+Amoxicillin 250Mg,Novalife,Amoxicillin,Vitamin,RAW-00771,2026-01-18,,50,455.19,no,Missing/unparseable expiry date
+Azithromycin 250Mg,Primehealth,Azithromycin,Analgesic,RAW-00772,2025-12-26,2028-08-11,5,,no,Invalid unit price
+Ibuprofen 250Mg,Primehealth,Ibuprofen,Antacid,RAW-00785,2026-05-07,2029-01-31,-5,841.1,False,Invalid quantity
+Losartan 250Mg,Primehealth,Losartan,Analgesic,RAW-00790,2025-10-05,,300,98.73,False,Missing/unparseable expiry date
+Azithromycin 500Mg,Novalife,Azithromycin,Antibiotic,RAW-00795,2025-07-02,,120,568.31,no,Missing/unparseable expiry date
+Amoxicillin 10Mg,Medione,Amoxicillin,Antibiotic,RAW-00806,2026-10-31,,120,328.39,TRUE,Missing/unparseable expiry date
+Paracetamol 650Mg,Novalife,Paracetamol,Antibiotic,RAW-00807,2026-07-28,,50,515.05,Yes,Missing/unparseable expiry date
+Paracetamol 650Mg,Novalife,Paracetamol,Vitamin,RAW-00811,2026-11-14,,120,254.46,y,Missing/unparseable expiry date
+Levothyroxine 250Mg,Primehealth,Levothyroxine,Antacid,RAW-00814,2026-08-09,,50,555.35,no,Missing/unparseable expiry date
+Losartan 500Mg,Evercare,Losartan,Antibiotic,RAW-00818,2025-07-02,,50,412.66,no,Missing/unparseable expiry date
+Atorvastatin 650Mg,Primehealth,Atorvastatin,Vitamin,RAW-00823,2026-03-31,,5,632.57,Yes,Missing/unparseable expiry date
+Omeprazole 10Mg,Novalife,Omeprazole,Antacid,RAW-00828,2025-06-12,2027-07-01,120,,y,Invalid unit price
+Atorvastatin 650Mg,Pharmacare,Atorvastatin,Antacid,RAW-00832,2026-08-02,,-5,140.95,y,Invalid quantity
+Losartan 500Mg,Evercare,Losartan,Analgesic,RAW-00833,2026-01-24,2026-12-16,-5,261.89,False,Invalid quantity
+Amoxicillin 20Mg,Medione,Amoxicillin,Vitamin,RAW-00850,2025-10-13,,-5,216.22,TRUE,Invalid quantity
+Diclofenac 500Mg,Medione,Diclofenac,Analgesic,RAW-00851,2026-02-04,,120,383.85,TRUE,Missing/unparseable expiry date
+Losartan 250Mg,Evercare,Losartan,Analgesic,RAW-00854,2026-05-06,,0,373.14,no,Missing/unparseable expiry date
+Paracetamol 20Mg,Novalife,Paracetamol,Analgesic,RAW-00876,2026-11-04,,50,24.35,no,Missing/unparseable expiry date
+Ibuprofen 500Mg,Primehealth,Ibuprofen,Antibiotic,RAW-00897,2026-05-11,2027-09-01,5,-10.0,Yes,Invalid unit price
+Paracetamol 250Mg,Pharmacare,Paracetamol,Analgesic,RAW-00907,2025-02-07,2028-11-29,-5,492.11,False,Invalid quantity
+Paracetamol 20Mg,Medione,Paracetamol,Antacid,RAW-00917,2025-08-02,,5,894.05,no,Missing/unparseable expiry date
+Azithromycin 500Mg,Primehealth,Azithromycin,Antibiotic,RAW-00933,2026-01-17,,5,512.89,TRUE,Missing/unparseable expiry date
+Ibuprofen 650Mg,Primehealth,Ibuprofen,Vitamin,RAW-00946,2025-11-09,,5,263.62,TRUE,Missing/unparseable expiry date
+Losartan 500Mg,Pharmacare,Losartan,Analgesic,RAW-00957,2026-02-22,2028-06-15,5,,TRUE,Invalid unit price
+Paracetamol 20Mg,Evercare,Paracetamol,Analgesic,RAW-00975,2026-02-04,2027-07-01,-5,279.63,TRUE,Invalid quantity
+Losartan 500Mg,Novalife,Losartan,Antibiotic,RAW-00977,2025-06-11,2028-02-18,-5,314.71,no,Invalid quantity
+Metformin 20Mg,Primehealth,Metformin,Antibiotic,RAW-00983,2026-04-24,2027-08-14,-5,815.44,y,Invalid quantity
+Atorvastatin 10Mg,Pharmacare,Atorvastatin,Vitamin,RAW-00990,2025-09-29,,0,324.71,Yes,Missing/unparseable expiry date
+Metformin 10Mg,Evercare,Metformin,Vitamin,RAW-00992,2026-02-23,,50,847.93,False,Missing/unparseable expiry date
+Levothyroxine 500Mg,Primehealth,Levothyroxine,Analgesic,RAW-01000,2025-12-27,,50,705.19,y,Missing/unparseable expiry date
+Ibuprofen 250Mg,Evercare,Ibuprofen,Antacid,RAW-01001,2025-10-27,,120,771.46,False,Missing/unparseable expiry date
+Levothyroxine 20Mg,Evercare,Levothyroxine,Antacid,RAW-01022,2025-09-25,2028-02-02,50,,y,Invalid unit price
+Paracetamol 650Mg,Evercare,Paracetamol,Vitamin,RAW-01025,2025-12-30,,50,696.78,False,Missing/unparseable expiry date
+Pantoprazole 10Mg,Novalife,Pantoprazole,Antacid,RAW-01028,2025-09-25,,50,661.87,TRUE,Missing/unparseable expiry date
+Amoxicillin 250Mg,Primehealth,Amoxicillin,Antacid,RAW-01029,2026-11-17,,5,207.04,False,Missing/unparseable expiry date
+Omeprazole 250Mg,Pharmacare,Omeprazole,Antibiotic,RAW-01038,2026-03-24,2028-08-24,-5,628.62,False,Invalid quantity
+Losartan 500Mg,Primehealth,Losartan,Vitamin,RAW-01039,2026-05-07,,0,440.11,y,Missing/unparseable expiry date
+Atorvastatin 250Mg,Evercare,Atorvastatin,Analgesic,RAW-01043,2025-08-16,2028-03-03,5,,False,Invalid unit price
+Losartan 10Mg,Evercare,Losartan,Vitamin,RAW-01056,2025-10-13,2027-01-03,-5,509.52,False,Invalid quantity
+Losartan 250Mg,Pharmacare,Losartan,Vitamin,RAW-01059,2026-04-25,,5,74.94,y,Missing/unparseable expiry date
+Losartan 20Mg,Pharmacare,Losartan,Antacid,RAW-01060,2026-11-15,,0,14.22,False,Missing/unparseable expiry date
+Paracetamol 500Mg,Evercare,Paracetamol,Antacid,RAW-01068,2026-05-26,2027-09-19,-5,760.65,no,Invalid quantity
+Paracetamol 20Mg,Pharmacare,Paracetamol,Antacid,RAW-01069,2026-01-09,,120,25.54,Yes,Missing/unparseable expiry date
+Paracetamol 250Mg,Evercare,Paracetamol,Analgesic,RAW-01070,2026-04-05,,-5,354.9,Yes,Invalid quantity
+Atorvastatin 20Mg,Novalife,Atorvastatin,Vitamin,RAW-01071,2026-09-16,,120,583.86,no,Missing/unparseable expiry date
+Cetirizine 500Mg,Evercare,Cetirizine,Vitamin,RAW-01076,2025-06-08,,50,860.6,no,Missing/unparseable expiry date
+Levothyroxine 20Mg,Novalife,Levothyroxine,Analgesic,RAW-01079,2025-06-05,2026-11-16,0,-10.0,TRUE,Invalid unit price
+Paracetamol 500Mg,Medione,Paracetamol,Antacid,RAW-01082,2025-09-01,,120,434.42,y,Missing/unparseable expiry date
+Ibuprofen 10Mg,Medione,Ibuprofen,Antacid,RAW-01084,2026-06-30,,5,295.42,False,Missing/unparseable expiry date
+Pantoprazole 20Mg,Medione,Pantoprazole,Antibiotic,RAW-01089,2026-06-08,,0,167.63,no,Missing/unparseable expiry date
+Diclofenac 250Mg,Evercare,Diclofenac,Analgesic,RAW-01090,2026-09-14,,-5,784.44,y,Invalid quantity
+Atorvastatin 10Mg,Pharmacare,Atorvastatin,Antacid,RAW-01103,2026-09-27,,5,300.32,TRUE,Missing/unparseable expiry date
+Atorvastatin 10Mg,Novalife,Atorvastatin,Antibiotic,RAW-01110,2026-01-13,,50,549.82,no,Missing/unparseable expiry date
+Amoxicillin 250Mg,Primehealth,Amoxicillin,Analgesic,RAW-01111,2026-07-27,,120,290.59,TRUE,Missing/unparseable expiry date
+Paracetamol 650Mg,Primehealth,Paracetamol,Analgesic,RAW-01115,2026-12-04,2028-01-08,-5,630.59,no,Invalid quantity
+Losartan 10Mg,Medione,Losartan,Antacid,RAW-01117,2025-05-16,,0,528.64,y,Missing/unparseable expiry date
+Levothyroxine 650Mg,Evercare,Levothyroxine,Antacid,RAW-01118,2025-06-27,2027-03-28,300,,y,Invalid unit price
+Losartan 250Mg,Medione,Losartan,Analgesic,RAW-01136,2026-05-19,,0,746.61,False,Missing/unparseable expiry date
+Omeprazole 10Mg,Pharmacare,Omeprazole,Antibiotic,RAW-01143,2026-03-20,,5,49.05,y,Missing/unparseable expiry date
+Ibuprofen 500Mg,Evercare,Ibuprofen,Analgesic,RAW-01148,2025-10-26,,0,602.66,no,Missing/unparseable expiry date
+Cetirizine 250Mg,Novalife,Cetirizine,Vitamin,RAW-01151,2025-09-14,,120,,y,Invalid unit price
+Ibuprofen 250Mg,Pharmacare,Ibuprofen,Antibiotic,RAW-01162,2025-04-29,,300,262.93,y,Missing/unparseable expiry date
+Atorvastatin 250Mg,Pharmacare,Atorvastatin,Vitamin,RAW-01164,2026-06-19,,50,120.86,no,Missing/unparseable expiry date
+Azithromycin 250Mg,Primehealth,Azithromycin,Analgesic,RAW-01169,2025-10-28,2027-10-14,-5,406.34,TRUE,Invalid quantity
+Amoxicillin 250Mg,Novalife,Amoxicillin,Analgesic,RAW-01171,2026-10-04,,0,502.01,TRUE,Missing/unparseable expiry date
+Losartan 20Mg,Novalife,Losartan,Antacid,RAW-01184,2025-11-15,,300,563.38,y,Missing/unparseable expiry date
+Levothyroxine 650Mg,Pharmacare,Levothyroxine,Antibiotic,RAW-01196,2025-12-27,,0,556.78,False,Missing/unparseable expiry date
+Ibuprofen 20Mg,Medione,Ibuprofen,Vitamin,RAW-01206,2025-08-20,,120,868.93,False,Missing/unparseable expiry date
+Pantoprazole 20Mg,Primehealth,Pantoprazole,Antibiotic,RAW-01209,2025-09-30,,50,600.35,y,Missing/unparseable expiry date
+Amoxicillin 500Mg,Primehealth,Amoxicillin,Analgesic,RAW-01215,2025-06-14,2028-04-10,50,,False,Invalid unit price
+Omeprazole 20Mg,Novalife,Omeprazole,Antibiotic,RAW-01226,2026-04-01,,120,479.73,y,Missing/unparseable expiry date
+Paracetamol 500Mg,Pharmacare,Paracetamol,Analgesic,RAW-01236,2026-11-10,2028-09-16,50,-10.0,False,Invalid unit price
+Azithromycin 500Mg,Novalife,Azithromycin,Vitamin,RAW-01240,2026-04-21,2026-11-17,-5,117.05,Yes,Invalid quantity
+Amoxicillin 500Mg,Pharmacare,Amoxicillin,Analgesic,RAW-01241,2026-08-01,,300,569.91,TRUE,Missing/unparseable expiry date
+Azithromycin 650Mg,Medione,Azithromycin,Antacid,RAW-01243,2025-11-30,2028-05-02,-5,568.21,no,Invalid quantity
+Paracetamol 500Mg,Pharmacare,Paracetamol,Analgesic,RAW-01246,2025-11-12,,120,690.33,False,Missing/unparseable expiry date
+Losartan 650Mg,Pharmacare,Losartan,Antacid,RAW-01263,2026-09-06,2028-08-01,5,,False,Invalid unit price
+Ibuprofen 650Mg,Primehealth,Ibuprofen,Vitamin,RAW-01280,2025-12-01,,300,519.12,y,Missing/unparseable expiry date
+Levothyroxine 250Mg,Pharmacare,Levothyroxine,Analgesic,RAW-01301,2025-08-12,,5,79.95,Yes,Missing/unparseable expiry date
+Azithromycin 10Mg,Primehealth,Azithromycin,Antibiotic,RAW-01305,2025-06-23,2027-04-20,-5,92.12,no,Invalid quantity
+Paracetamol 10Mg,Primehealth,Paracetamol,Antibiotic,RAW-01310,2025-11-21,,120,621.21,y,Missing/unparseable expiry date
+Cetirizine 10Mg,Medione,Cetirizine,Analgesic,RAW-01315,2025-10-27,2028-04-15,-5,254.66,False,Invalid quantity
+Atorvastatin 500Mg,Pharmacare,Atorvastatin,Antibiotic,RAW-01317,2025-07-13,2026-11-19,300,,Yes,Invalid unit price
+Pantoprazole 650Mg,Evercare,Pantoprazole,Analgesic,RAW-01324,2026-04-15,,300,611.13,False,Missing/unparseable expiry date
+Atorvastatin 10Mg,Medione,Atorvastatin,Analgesic,RAW-01325,2026-06-15,,50,249.53,no,Missing/unparseable expiry date
+Atorvastatin 500Mg,Novalife,Atorvastatin,Vitamin,RAW-01329,2025-07-29,,5,478.84,no,Missing/unparseable expiry date
+Levothyroxine 250Mg,Pharmacare,Levothyroxine,Analgesic,RAW-01333,2026-10-21,,50,531.83,no,Missing/unparseable expiry date
+Losartan 250Mg,Pharmacare,Losartan,Vitamin,RAW-01334,2026-01-01,2026-12-20,-5,40.07,no,Invalid quantity
+Atorvastatin 500Mg,Evercare,Atorvastatin,Vitamin,RAW-01347,2025-06-09,,5,540.35,no,Missing/unparseable expiry date
+Omeprazole 650Mg,Medione,Omeprazole,Antibiotic,RAW-01348,2026-07-12,2028-04-05,5,,False,Invalid unit price
+Ibuprofen 20Mg,Medione,Ibuprofen,Antibiotic,RAW-01353,2026-05-17,,0,893.04,False,Missing/unparseable expiry date
+Paracetamol 250Mg,Medione,Paracetamol,Analgesic,RAW-01355,2026-08-31,,0,170.83,no,Missing/unparseable expiry date
+Pantoprazole 250Mg,Primehealth,Pantoprazole,Vitamin,RAW-01364,2026-04-17,2027-07-30,0,,False,Invalid unit price
+Diclofenac 650Mg,Primehealth,Diclofenac,Analgesic,RAW-01368,2025-08-29,,0,636.83,y,Missing/unparseable expiry date
+Paracetamol 10Mg,Novalife,Paracetamol,Antacid,RAW-01369,2025-08-24,,5,872.21,TRUE,Missing/unparseable expiry date
+Omeprazole 650Mg,Pharmacare,Omeprazole,Antacid,RAW-01370,2026-10-05,2027-08-04,0,,y,Invalid unit price
+Pantoprazole 500Mg,Novalife,Pantoprazole,Antacid,RAW-01373,2025-01-08,,50,388.75,Yes,Missing/unparseable expiry date
+Diclofenac 250Mg,Medione,Diclofenac,Antacid,RAW-01374,2026-03-08,,120,234.56,no,Missing/unparseable expiry date
+Ibuprofen 20Mg,Primehealth,Ibuprofen,Vitamin,RAW-01376,2025-07-05,,300,837.04,Yes,Missing/unparseable expiry date
+Paracetamol 650Mg,Primehealth,Paracetamol,Antacid,RAW-01385,2025-10-14,,0,464.7,y,Missing/unparseable expiry date
+Metformin 20Mg,Evercare,Metformin,Antibiotic,RAW-01391,2026-07-25,,5,366.12,Yes,Missing/unparseable expiry date
+Paracetamol 650Mg,Evercare,Paracetamol,Vitamin,RAW-01409,2026-08-20,,300,233.57,Yes,Missing/unparseable expiry date
+Diclofenac 20Mg,Evercare,Diclofenac,Antibiotic,RAW-01410,2026-11-15,,120,450.14,Yes,Missing/unparseable expiry date
+Pantoprazole 500Mg,Medione,Pantoprazole,Analgesic,RAW-01419,2026-03-02,2027-06-02,50,,False,Invalid unit price
+Paracetamol 250Mg,Primehealth,Paracetamol,Vitamin,RAW-01427,2026-11-15,2027-08-04,-5,353.49,Yes,Invalid quantity
+Azithromycin 250Mg,Novalife,Azithromycin,Vitamin,RAW-01431,2025-08-19,2027-11-28,-5,258.26,Yes,Invalid quantity
+Paracetamol 250Mg,Medione,Paracetamol,Analgesic,RAW-01442,2026-07-09,2027-10-21,300,,no,Invalid unit price
+Amoxicillin 650Mg,Primehealth,Amoxicillin,Antibiotic,RAW-01444,2026-11-25,,300,623.07,no,Missing/unparseable expiry date
+Cetirizine 250Mg,Evercare,Cetirizine,Analgesic,RAW-01445,2025-10-28,2028-04-18,-5,709.81,Yes,Invalid quantity
+Levothyroxine 650Mg,Evercare,Levothyroxine,Analgesic,RAW-01456,2026-08-13,,50,602.81,Yes,Missing/unparseable expiry date
+Paracetamol 10Mg,Medione,Paracetamol,Analgesic,RAW-01459,2026-01-13,2028-05-12,0,,Yes,Invalid unit price
+Paracetamol 20Mg,Novalife,Paracetamol,Antibiotic,RAW-01463,2026-12-02,,300,860.32,TRUE,Missing/unparseable expiry date
+Atorvastatin 10Mg,Pharmacare,Atorvastatin,Vitamin,RAW-01465,2025-05-19,,120,49.24,TRUE,Missing/unparseable expiry date
+Ibuprofen 650Mg,Primehealth,Ibuprofen,Analgesic,RAW-01469,2026-08-25,,0,582.4,no,Missing/unparseable expiry date
+Paracetamol 250Mg,Pharmacare,Paracetamol,Analgesic,RAW-01474,2025-12-13,2027-05-30,-5,633.38,no,Invalid quantity
+Cetirizine 20Mg,Evercare,Cetirizine,Antibiotic,RAW-01477,2025-06-19,,50,436.09,y,Missing/unparseable expiry date
+Azithromycin 250Mg,Pharmacare,Azithromycin,Antibiotic,RAW-01481,2026-07-23,,0,645.81,no,Missing/unparseable expiry date
+Ibuprofen 10Mg,Medione,Ibuprofen,Vitamin,RAW-01501,2026-04-13,,0,,TRUE,Invalid unit price
+Amoxicillin 20Mg,Pharmacare,Amoxicillin,Analgesic,RAW-01506,2026-10-15,,120,168.58,no,Missing/unparseable expiry date
+Amoxicillin 10Mg,Medione,Amoxicillin,Antibiotic,RAW-01507,2026-05-15,,-5,871.22,y,Invalid quantity
+Paracetamol 10Mg,Primehealth,Paracetamol,Antibiotic,RAW-01510,2026-04-12,2027-04-23,5,,no,Invalid unit price
+Azithromycin 650Mg,Novalife,Azithromycin,Analgesic,RAW-01516,2025-10-12,,300,310.41,no,Missing/unparseable expiry date
+Pantoprazole 10Mg,Primehealth,Pantoprazole,Antacid,RAW-01517,2026-03-25,,300,363.17,no,Missing/unparseable expiry date
+Omeprazole 650Mg,Primehealth,Omeprazole,Antibiotic,RAW-01522,2026-05-25,,5,-10.0,Yes,Invalid unit price
+Atorvastatin 10Mg,Primehealth,Atorvastatin,Vitamin,RAW-01524,2025-10-11,,120,156.83,Yes,Missing/unparseable expiry date
+Ibuprofen 650Mg,Evercare,Ibuprofen,Vitamin,RAW-01528,2025-05-03,2029-01-06,0,,TRUE,Invalid unit price
+Levothyroxine 650Mg,Novalife,Levothyroxine,Antacid,RAW-01530,2025-09-20,2026-11-14,0,-10.0,False,Invalid unit price
+Ibuprofen 500Mg,Evercare,Ibuprofen,Antibiotic,RAW-01536,2025-04-21,2027-12-04,-5,754.73,no,Invalid quantity
+Metformin 500Mg,Medione,Metformin,Antibiotic,RAW-01549,2026-04-05,,-5,520.52,Yes,Invalid quantity
+Pantoprazole 650Mg,Novalife,Pantoprazole,Analgesic,RAW-01555,2025-10-03,,300,172.76,TRUE,Missing/unparseable expiry date
+Atorvastatin 500Mg,Evercare,Atorvastatin,Antacid,RAW-01560,2025-05-12,,300,325.91,False,Missing/unparseable expiry date
+Omeprazole 250Mg,Medione,Omeprazole,Antacid,RAW-01564,2026-06-13,,120,619.08,False,Missing/unparseable expiry date
+Azithromycin 650Mg,Medione,Azithromycin,Antacid,RAW-01569,2026-05-30,,50,564.92,no,Missing/unparseable expiry date
+Amoxicillin 500Mg,Medione,Amoxicillin,Antacid,RAW-01579,2026-06-18,2027-04-27,0,,TRUE,Invalid unit price
+Paracetamol 10Mg,Medione,Paracetamol,Antibiotic,RAW-01583,2025-08-22,,50,106.71,y,Missing/unparseable expiry date
+Pantoprazole 650Mg,Pharmacare,Pantoprazole,Analgesic,RAW-01596,2025-11-28,2028-12-07,-5,520.09,False,Invalid quantity
+Diclofenac 650Mg,Primehealth,Diclofenac,Analgesic,RAW-01598,2026-11-17,,50,686.2,y,Missing/unparseable expiry date
+Cetirizine 650Mg,Pharmacare,Cetirizine,Analgesic,RAW-01601,2026-07-28,,50,872.35,False,Missing/unparseable expiry date
+Atorvastatin 10Mg,Pharmacare,Atorvastatin,Antacid,RAW-01605,2025-12-31,2029-01-31,50,-10.0,TRUE,Invalid unit price
+Ibuprofen 250Mg,Pharmacare,Ibuprofen,Analgesic,RAW-01606,2026-06-13,2028-12-06,-5,123.68,False,Invalid quantity
+Omeprazole 20Mg,Pharmacare,Omeprazole,Antacid,RAW-01615,2026-10-10,,0,620.15,False,Missing/unparseable expiry date
+Paracetamol 20Mg,Novalife,Paracetamol,Antibiotic,RAW-01618,2025-12-05,2027-01-06,-5,751.07,Yes,Invalid quantity
+Ibuprofen 250Mg,Novalife,Ibuprofen,Antibiotic,RAW-01635,2025-10-04,,300,421.03,y,Missing/unparseable expiry date
+Pantoprazole 650Mg,Novalife,Pantoprazole,Antibiotic,RAW-01643,2026-08-26,2026-10-19,-5,848.45,False,Invalid quantity
+Paracetamol 20Mg,Pharmacare,Paracetamol,Analgesic,RAW-01649,2026-10-09,,300,621.91,Yes,Missing/unparseable expiry date
+Paracetamol 500Mg,Novalife,Paracetamol,Vitamin,RAW-01654,2026-07-31,,50,641.85,False,Missing/unparseable expiry date
+Ibuprofen 500Mg,Evercare,Ibuprofen,Antacid,RAW-01656,2026-05-26,2027-01-14,-5,201.06,no,Invalid quantity
+Losartan 650Mg,Evercare,Losartan,Antacid,RAW-01658,2026-11-01,,120,589.88,Yes,Missing/unparseable expiry date
+Paracetamol 500Mg,Novalife,Paracetamol,Vitamin,RAW-01666,2026-04-21,,-5,345.44,no,Invalid quantity
+Atorvastatin 250Mg,Medione,Atorvastatin,Vitamin,RAW-01667,2026-11-26,,300,117.97,Yes,Missing/unparseable expiry date
+Cetirizine 500Mg,Pharmacare,Cetirizine,Vitamin,RAW-01670,2026-10-20,,300,619.02,Yes,Missing/unparseable expiry date
+Azithromycin 500Mg,Evercare,Azithromycin,Antacid,RAW-01671,2025-08-31,,0,599.32,TRUE,Missing/unparseable expiry date
+Omeprazole 500Mg,Pharmacare,Omeprazole,Analgesic,RAW-01674,2026-07-10,,50,651.71,no,Missing/unparseable expiry date
+Paracetamol 500Mg,Evercare,Paracetamol,Vitamin,RAW-01686,2025-11-25,,0,279.94,no,Missing/unparseable expiry date
+Ibuprofen 500Mg,Primehealth,Ibuprofen,Analgesic,RAW-01692,2026-02-18,,5,115.43,y,Missing/unparseable expiry date
+Azithromycin 20Mg,Evercare,Azithromycin,Vitamin,RAW-01693,2025-09-22,,120,645.04,Yes,Missing/unparseable expiry date
+Metformin 250Mg,Primehealth,Metformin,Vitamin,RAW-01708,2026-08-27,,-5,687.34,no,Invalid quantity
+Ibuprofen 500Mg,Novalife,Ibuprofen,Antacid,RAW-01714,2025-06-06,,120,74.88,no,Missing/unparseable expiry date
+Atorvastatin 20Mg,Medione,Atorvastatin,Antacid,RAW-01724,2025-11-15,,300,502.58,Yes,Missing/unparseable expiry date
+Omeprazole 10Mg,Medione,Omeprazole,Vitamin,RAW-01740,2026-05-12,,300,152.45,y,Missing/unparseable expiry date
+Paracetamol 500Mg,Evercare,Paracetamol,Antibiotic,RAW-01743,2026-04-11,2027-12-20,5,,TRUE,Invalid unit price
+Amoxicillin 500Mg,Novalife,Amoxicillin,Antacid,RAW-01744,2026-02-27,,0,625.06,TRUE,Missing/unparseable expiry date
+Paracetamol 250Mg,Medione,Paracetamol,Antibiotic,RAW-01755,2025-07-30,2028-03-08,-5,76.64,TRUE,Invalid quantity
+Pantoprazole 500Mg,Novalife,Pantoprazole,Antibiotic,RAW-01758,2025-10-26,2028-05-10,50,,no,Invalid unit price
+Ibuprofen 650Mg,Pharmacare,Ibuprofen,Antibiotic,RAW-01759,2025-09-23,,5,609.23,Yes,Missing/unparseable expiry date
+Metformin 10Mg,Pharmacare,Metformin,Antacid,RAW-01766,2026-03-03,,-5,540.1,False,Invalid quantity
+Azithromycin 650Mg,Medione,Azithromycin,Analgesic,RAW-01767,2026-05-06,,5,535.07,no,Missing/unparseable expiry date
+Cetirizine 10Mg,Primehealth,Cetirizine,Vitamin,RAW-01774,2025-08-01,2028-07-29,300,,no,Invalid unit price
+Diclofenac 250Mg,Medione,Diclofenac,Analgesic,RAW-01777,2025-05-21,2028-09-09,-5,176.27,no,Invalid quantity
+Ibuprofen 20Mg,Medione,Ibuprofen,Vitamin,RAW-01781,2026-11-11,,300,382.51,no,Missing/unparseable expiry date
+Paracetamol 20Mg,Pharmacare,Paracetamol,Antacid,RAW-01782,2025-12-17,2028-01-03,-5,550.46,y,Invalid quantity
+Omeprazole 650Mg,Medione,Omeprazole,Antibiotic,RAW-01793,2026-03-21,,50,370.51,False,Missing/unparseable expiry date
+Paracetamol 500Mg,Evercare,Paracetamol,Vitamin,RAW-01797,2025-09-18,,120,566.19,y,Missing/unparseable expiry date

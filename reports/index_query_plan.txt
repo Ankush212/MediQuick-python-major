@@ -1,0 +1,39 @@
+MediQuick index query-plan comparison
+=====================================
+
+Query: prescription-compliance join filtered on prescriptions.status = 'Verified' AND customer_id match.
+
+EXPLAIN QUERY PLAN BEFORE index idx_rx_compliance_status_customer:
+  SEARCH m USING INDEX idx_med_rxreq (prescription_required=?)
+  SEARCH oi USING INDEX orders_orderitem_medicine_id_06b44bda (medicine_id=?)
+  SEARCH o USING INTEGER PRIMARY KEY (rowid=?)
+  SEARCH p USING INTEGER PRIMARY KEY (rowid=?)
+
+EXPLAIN QUERY PLAN AFTER creating index idx_rx_compliance_status_customer ON prescriptions_prescription(status, customer_id):
+  SEARCH m USING INDEX idx_med_rxreq (prescription_required=?)
+  SEARCH oi USING INDEX orders_orderitem_medicine_id_06b44bda (medicine_id=?)
+  SEARCH o USING INTEGER PRIMARY KEY (rowid=?)
+  SEARCH p USING INTEGER PRIMARY KEY (rowid=?)
+
+Interpretation:
+- If the AFTER plan shows 'SEARCH prescriptions_prescription USING INDEX idx_rx_compliance_status_customer' (or an equivalent index name) where the BEFORE plan scanned the table, the index helps this filtered lookup.
+- If both plans already used idx_rx_status_customer (created by the Django model), the new index is redundant but harmless; no performance improvement is claimed in that case.
+- MediQuick therefore does not claim an index speedup unless the plan text above proves it.
+
+Prescription-only items sold: 975
+Compliance violations (SQL view): 34
+
+Monthly revenue (sanity check):
+  2025-12: 579967.17
+  2026-01: 973322.2899999997
+  2026-02: 785502.2900000009
+  2026-03: 940210.8499999997
+  2026-04: 802246.0999999995
+  2026-05: 800703.6300000002
+  2026-06: 877439.1
+  2026-07: 884314.1500000006
+  2026-08: 833868.0800000002
+  2026-09: 794749.2099999997
+  2026-10: 854462.3999999994
+  2026-11: 913631.7299999994
+  2026-12: 262681.2200000001

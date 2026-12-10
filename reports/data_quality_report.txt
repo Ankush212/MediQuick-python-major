@@ -1,0 +1,14 @@
+MediQuick data quality report
+=============================
+
+input_rows: 1819
+duplicates_removed: 19
+quarantined_rows: 306
+cleaned_rows: 1494
+
+Decisions:
+- Duplicate strategy: drop_duplicates on normalised (medicine_name, brand, batch_number), keep first.
+- Missing expiry dates are quarantined, never invented.
+- Invalid prices/quantities are quarantined.
+- Dates parsed with pandas.to_datetime (mixed formats).
+- Engineered: days_until_expiry, expiry_status, stock_status, revenue, order_month, order_year, is_prescription_required.

@@ -1,0 +1,1820 @@
+medicine_name,brand,generic_name,category,batch_number,manufacturing_date,expiry_date,quantity,unit_price,prescription_required
+losartan 250mg,mediONE,Losartan,vitamin,RAW-00000,2026-11-05,18/06/2027,0,804.04,Yes
+losartan 250mg,mediONE,Losartan,vitamin,RAW-00000,2026-11-05,18/06/2027,0,804.04,Yes
+ PARACETAMOL  500mg,novaLIFE,Paracetamol,analgesic,RAW-00001,06/04/2026,2026/11/07,300,409.8,False
+amoxicillin 650mg,EverCare,Amoxicillin,Antacid,RAW-00002,2026-06-24,30-11-2028,120,764.27,False
+metformin 250mg, PharmaCare ,Metformin,analgesic,RAW-00003,2025-11-08,,300,331.86,no
+diclofenac 650mg,novaLIFE,Diclofenac,analgesic,RAW-00004,2026/09/10,"Jan 22, 2027",50,326.19,no
+metformin 500mg, PharmaCare ,Metformin,analgesic,RAW-00005,16-06-2026,2027/07/14,50,700.64,False
+  Ibuprofen 250mg,primeHEALTH,Ibuprofen, ANTIBIOTIC,RAW-00006,28-04-2026,13-05-2028,120,823.95,no
+ibuprofen 20mg, PharmaCare ,Ibuprofen,vitamin,RAW-00007,2025-05-28,"May 31, 2028",120,897.62,Yes
+pantoprazole 250mg,EverCare,Pantoprazole,Antacid,RAW-00008,2026/06/27,"Dec 30, 2028",120,896.55,Yes
+losartan 250mg,novaLIFE,Losartan, ANTIBIOTIC,RAW-00009,2025/05/30,06-12-2028,120,12.89,Yes
+pantoprazole 650mg,mediONE,Pantoprazole,Antacid,RAW-00010,"Jun 29, 2025",16-03-2027,300,830.97,Yes
+ PARACETAMOL  650mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-00011,20/01/2026,2027/06/14,0,736.26,False
+metformin 500mg,novaLIFE,Metformin,vitamin,RAW-00012,04-03-2026,"Jun 23, 2028",300,623.98,False
+levothyroxine 20mg,mediONE,Levothyroxine,analgesic,RAW-00013,2025-08-25,2027-05-29,300,533.71,no
+ PARACETAMOL  250mg,EverCare,Paracetamol,vitamin,RAW-00014,27/12/2025,,120,127.76,False
+diclofenac 10mg,mediONE,Diclofenac,analgesic,RAW-00015,2026-05-20,not-a-date,50,425.65,False
+azITHROMYCIN 650mg,mediONE,Azithromycin,vitamin,RAW-00016,2026/08/11,2027/04/23,120,421.74,Yes
+paracetamol 20mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-00017,"Nov 15, 2026",20/11/2028,120,779.54,Yes
+Cetirizine 650mg,mediONE,Cetirizine,analgesic,RAW-00018,22-08-2025,2028/09/23,120,274.07,Yes
+paracetamol 20mg,EverCare,Paracetamol,analgesic,RAW-00019,30/07/2025,06/04/2028,300,175.38,False
+ PARACETAMOL  20mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-00020,23-03-2026,2026/11/20,300,291.57,no
+  Ibuprofen 10mg,EverCare,Ibuprofen,analgesic,RAW-00021,2026-07-19,"Aug 14, 2027",0,,y
+ibuprofen 20mg,EverCare,Ibuprofen,Antacid,RAW-00022,2026/03/04,2027-10-03,50,399.98,y
+paracetamol 20mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-00023,28-01-2026,25/01/2027,0,148.35,no
+losartan 650mg, PharmaCare ,Losartan,Antacid,RAW-00024,01/07/2025,2026-12-02,50,306.87,False
+metformin 10mg,EverCare,Metformin, ANTIBIOTIC,RAW-00025,"May 05, 2025",,5,752.79,no
+paracetamol 650mg,novaLIFE,Paracetamol,vitamin,RAW-00026,2025/11/22,2029-01-03,5,603.57,no
+levothyroxine 500mg,primeHEALTH,Levothyroxine, ANTIBIOTIC,RAW-00027,17-06-2026,18/01/2029,0,832.79,no
+diclofenac 250mg, PharmaCare ,Diclofenac, ANTIBIOTIC,RAW-00028,2025-11-04,04/02/2028,120,740.28,no
+Cetirizine 650mg,EverCare,Cetirizine,Antacid,RAW-00029,2026-02-18,10-12-2028,300,883.22,Yes
+levothyroxine 650mg,primeHEALTH,Levothyroxine,analgesic,RAW-00030,"Jun 01, 2026",2027-07-09,120,709.92,y
+ibuprofen 650mg, PharmaCare ,Ibuprofen,Antacid,RAW-00031,"Oct 16, 2026",2026/10/12,300,846.83,Yes
+losartan 650mg,EverCare,Losartan, ANTIBIOTIC,RAW-00032,13/01/2026,15-02-2027,120,630.52,False
+losartan 10mg,EverCare,Losartan,Antacid,RAW-00033,"Jun 05, 2026","Aug 15, 2027",0,197.06,False
+omeprazole 500mg,novaLIFE,Omeprazole,analgesic,RAW-00034,25/06/2025,03/01/2029,50,573.32,TRUE
+ibuprofen 500mg,primeHEALTH,Ibuprofen,vitamin,RAW-00035,2026/07/03,,120,693.96,no
+azITHROMYCIN 10mg,EverCare,Azithromycin,vitamin,RAW-00036,2025-07-12,2027-03-11,0,204.77,y
+ibuprofen 250mg,primeHEALTH,Ibuprofen,vitamin,RAW-00037,2025/08/20,2028/01/29,300,682.17,False
+levothyroxine 500mg, PharmaCare ,Levothyroxine,Antacid,RAW-00038,"Aug 01, 2025",18/11/2028,50,473.96,Yes
+azITHROMYCIN 650mg, PharmaCare ,Azithromycin,analgesic,RAW-00039,"Apr 04, 2026",2027/09/03,5,627.62,False
+amoxicillin 20mg,EverCare,Amoxicillin,vitamin,RAW-00040,"Aug 10, 2025","May 10, 2027",300,27.38,Yes
+amoxicillin 650mg,primeHEALTH,Amoxicillin, ANTIBIOTIC,RAW-00041,27-10-2025,"Feb 12, 2029",300,809.05,False
+omeprazole 250mg,EverCare,Omeprazole,analgesic,RAW-00042,"Oct 28, 2025","Sep 05, 2028",120,882.84,y
+Atorvastatin 250mg,novaLIFE,Atorvastatin,Antacid,RAW-00043,"Sep 06, 2026","Feb 26, 2027",50,198.38,TRUE
+diclofenac 10mg,mediONE,Diclofenac,analgesic,RAW-00044,2026-03-17,2028-02-04,0,321.46,no
+ibuprofen 250mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-00045,2026/06/27,2028-02-07,5,238.06,y
+azITHROMYCIN 250mg,primeHEALTH,Azithromycin,vitamin,RAW-00046,16/06/2026,2027/01/29,-5,612.84,Yes
+Atorvastatin 500mg,primeHEALTH,Atorvastatin,Antacid,RAW-00047,2026-08-18,2027/08/15,300,319.01,y
+losartan 650mg, PharmaCare ,Losartan,vitamin,RAW-00048,18/11/2026,"Jan 30, 2029",50,747.55,y
+losartan 650mg,mediONE,Losartan,Antacid,RAW-00049,"May 28, 2025","Jan 30, 2028",300,768.02,no
+diclofenac 10mg, PharmaCare ,Diclofenac,Antacid,RAW-00050,26-04-2025,03-11-2027,-5,171.84,TRUE
+  Ibuprofen 20mg,primeHEALTH,Ibuprofen,vitamin,RAW-00051,"Feb 21, 2026",23/03/2028,120,684.77,Yes
+ PARACETAMOL  650mg,primeHEALTH,Paracetamol,Antacid,RAW-00052,18-04-2026,17-06-2027,50,482.52,False
+  Ibuprofen 650mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-00053,"Mar 18, 2026",18/10/2028,300,624.25,TRUE
+azITHROMYCIN 20mg,EverCare,Azithromycin, ANTIBIOTIC,RAW-00054,11-06-2025,21/01/2027,50,22.59,Yes
+paracetamol 20mg,primeHEALTH,Paracetamol,Antacid,RAW-00055,04/02/2026,"Feb 17, 2027",0,427.76,Yes
+  Ibuprofen 10mg,novaLIFE,Ibuprofen,analgesic,RAW-00056,06/08/2026,"Nov 25, 2027",0,731.92,Yes
+metformin 10mg,novaLIFE,Metformin,analgesic,RAW-00057,2026/04/13,"Nov 04, 2027",50,891.13,Yes
+diclofenac 500mg,primeHEALTH,Diclofenac,vitamin,RAW-00058,28-04-2026,02/01/2027,300,12.38,Yes
+ibuprofen 650mg, PharmaCare ,Ibuprofen,vitamin,RAW-00059,2026-02-14,2028-01-18,50,566.3,y
+ibuprofen 500mg,novaLIFE,Ibuprofen,vitamin,RAW-00060,2026-03-03,2026-12-23,50,743.57,False
+azITHROMYCIN 650mg,novaLIFE,Azithromycin,Antacid,RAW-00061,2025-10-14,2028/03/06,0,801.59,Yes
+ibuprofen 20mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-00062,2026/11/09,29-08-2028,5,589.84,False
+losartan 10mg,primeHEALTH,Losartan,Antacid,RAW-00063,"Aug 29, 2026",03-12-2027,0,303.53,y
+paracetamol 10mg,mediONE,Paracetamol,vitamin,RAW-00064,"Sep 01, 2026",2027-09-07,120,744.19,Yes
+ibuprofen 20mg,novaLIFE,Ibuprofen,vitamin,RAW-00065,"Nov 25, 2025","Mar 04, 2028",5,126.6,Yes
+paracetamol 20mg,mediONE,Paracetamol,vitamin,RAW-00066,2026-03-30,2027/08/25,-5,209.98,no
+omeprazole 650mg, PharmaCare ,Omeprazole, ANTIBIOTIC,RAW-00067,2025-06-27,"Dec 10, 2027",5,138.73,TRUE
+diclofenac 10mg,EverCare,Diclofenac,vitamin,RAW-00068,17/12/2025,13-03-2028,50,755.35,False
+metformin 10mg, PharmaCare ,Metformin,vitamin,RAW-00069,12/12/2025,2028/11/30,50,882.89,False
+paracetamol 650mg,EverCare,Paracetamol,Antacid,RAW-00070,2025-08-03,"Jan 18, 2029",5,42.95,False
+ PARACETAMOL  20mg,novaLIFE,Paracetamol,Antacid,RAW-00071,2025/08/20,,5,705.56,False
+losartan 250mg,mediONE,Losartan, ANTIBIOTIC,RAW-00072,29-12-2025,"Apr 09, 2028",120,41.95,no
+azITHROMYCIN 250mg,mediONE,Azithromycin,Antacid,RAW-00073,12-09-2025,2028-11-27,50,50.93,TRUE
+Cetirizine 500mg, PharmaCare ,Cetirizine,vitamin,RAW-00074,2026/03/25,12/05/2028,0,350.46,no
+ibuprofen 10mg, PharmaCare ,Ibuprofen,analgesic,RAW-00075,"Mar 15, 2026",2028-08-23,120,613.07,TRUE
+Atorvastatin 650mg,primeHEALTH,Atorvastatin,Antacid,RAW-00076,2025/09/22,21-01-2028,120,104.92,TRUE
+azITHROMYCIN 650mg,mediONE,Azithromycin,vitamin,RAW-00077,08-11-2026,"Aug 15, 2028",300,702.7,no
+Atorvastatin 650mg,mediONE,Atorvastatin,Antacid,RAW-00078,"Apr 20, 2026",07-07-2028,5,814.03,Yes
+Atorvastatin 650mg,EverCare,Atorvastatin,Antacid,RAW-00079,2026/07/19,not-a-date,120,127.62,y
+levothyroxine 650mg,mediONE,Levothyroxine,vitamin,RAW-00080,2026-06-15,"Feb 01, 2029",50,311.46,no
+diclofenac 500mg,mediONE,Diclofenac,vitamin,RAW-00081,20-10-2025,2029/01/11,120,,TRUE
+Atorvastatin 10mg,novaLIFE,Atorvastatin, ANTIBIOTIC,RAW-00082,2025-11-15,not-a-date,0,849.42,False
+levothyroxine 650mg,mediONE,Levothyroxine, ANTIBIOTIC,RAW-00083,2025/10/08,not-a-date,0,448.44,no
+Cetirizine 10mg,primeHEALTH,Cetirizine,vitamin,RAW-00084,16-11-2025,2028/11/09,5,592.88,Yes
+azITHROMYCIN 650mg,novaLIFE,Azithromycin,analgesic,RAW-00085,"Apr 22, 2026",09-06-2027,50,880.28,TRUE
+ibuprofen 250mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-00086,22/08/2025,not-a-date,300,55.01,y
+ibuprofen 250mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-00087,12/05/2025,20/05/2027,5,540.42,y
+  Ibuprofen 500mg,novaLIFE,Ibuprofen,analgesic,RAW-00088,10/08/2026,06/11/2026,-5,221.76,TRUE
+paracetamol 500mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-00089,2025/09/25,2028-11-12,50,107.06,Yes
+azITHROMYCIN 20mg,primeHEALTH,Azithromycin,analgesic,RAW-00090,2026-01-26,2026-11-11,120,106.09,TRUE
+Atorvastatin 500mg,novaLIFE,Atorvastatin,vitamin,RAW-00091,2026/09/24,2028/07/11,50,541.68,y
+Cetirizine 250mg,primeHEALTH,Cetirizine,Antacid,RAW-00092,"Aug 05, 2026",2028/08/07,5,800.4,False
+Cetirizine 250mg,mediONE,Cetirizine,analgesic,RAW-00093,2026-01-14,22-08-2028,5,432.1,False
+ PARACETAMOL  650mg,primeHEALTH,Paracetamol,analgesic,RAW-00094,20-07-2026,2028/06/02,0,787.51,y
+  Ibuprofen 650mg,EverCare,Ibuprofen,Antacid,RAW-00095,2026-08-16,16/05/2027,5,321.6,TRUE
+Atorvastatin 500mg,novaLIFE,Atorvastatin,analgesic,RAW-00096,17/09/2025,2028/12/04,300,,TRUE
+azITHROMYCIN 650mg,mediONE,Azithromycin,analgesic,RAW-00097,2025/12/18,14/04/2027,120,669.46,no
+azITHROMYCIN 650mg,mediONE,Azithromycin,analgesic,RAW-00097,2025/12/18,14/04/2027,120,669.46,no
+Cetirizine 10mg, PharmaCare ,Cetirizine, ANTIBIOTIC,RAW-00098,2025/08/23,24-10-2027,300,796.17,Yes
+losartan 250mg,mediONE,Losartan,Antacid,RAW-00099,"Feb 25, 2026","Dec 19, 2027",120,681.9,Yes
+  Ibuprofen 20mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-00100,20-07-2025,2027-08-22,300,191.94,TRUE
+amoxicillin 250mg,novaLIFE,Amoxicillin,analgesic,RAW-00101,"Nov 23, 2026",25/12/2027,300,455.23,Yes
+Cetirizine 250mg,mediONE,Cetirizine,vitamin,RAW-00102,2025-08-17,2027/08/27,120,381.75,TRUE
+Paracetamol 20mg,EverCare,Paracetamol,analgesic,RAW-00103,"Aug 16, 2025",2027-10-16,0,534.1,TRUE
+azITHROMYCIN 650mg,novaLIFE,Azithromycin,Antacid,RAW-00104,18/04/2026,2027-04-01,0,182.57,no
+ PARACETAMOL  500mg,primeHEALTH,Paracetamol,vitamin,RAW-00105,2026/03/13,18/06/2028,0,697.83,y
+omeprazole 20mg,novaLIFE,Omeprazole,analgesic,RAW-00106,04-01-2026,14-07-2028,0,571.93,y
+ PARACETAMOL  650mg,mediONE,Paracetamol,vitamin,RAW-00107,"Aug 15, 2025",08-12-2026,0,879.86,y
+metformin 250mg,primeHEALTH,Metformin,analgesic,RAW-00108,27-08-2025,18/05/2028,120,862.37,Yes
+metformin 500mg,novaLIFE,Metformin,vitamin,RAW-00109,"Oct 21, 2026","Jan 02, 2028",300,341.84,TRUE
+losartan 20mg,novaLIFE,Losartan, ANTIBIOTIC,RAW-00110,08-10-2026,03-08-2028,0,354.04,Yes
+Atorvastatin 500mg,novaLIFE,Atorvastatin, ANTIBIOTIC,RAW-00111,2025/12/07,"Aug 12, 2028",0,345.24,Yes
+losartan 10mg, PharmaCare ,Losartan, ANTIBIOTIC,RAW-00112,28/06/2025,17-10-2027,5,691.88,no
+ PARACETAMOL  650mg,EverCare,Paracetamol,vitamin,RAW-00113,19/08/2026,2028/04/15,50,560.05,no
+Paracetamol 20mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-00114,2026/06/14,"Nov 24, 2026",5,553.43,no
+  Ibuprofen 10mg,primeHEALTH,Ibuprofen, ANTIBIOTIC,RAW-00115,16/05/2026,"May 17, 2028",50,457.59,y
+Paracetamol 650mg, PharmaCare ,Paracetamol,Antacid,RAW-00116,"Oct 08, 2026",2027/10/26,300,263.71,y
+Paracetamol 10mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-00117,"Aug 29, 2026","May 26, 2027",0,362.84,Yes
+amoxicillin 500mg,primeHEALTH,Amoxicillin, ANTIBIOTIC,RAW-00118,"Nov 02, 2026",20-01-2027,5,826.48,False
+Atorvastatin 250mg,EverCare,Atorvastatin,vitamin,RAW-00119,2026-09-10,,5,657.24,TRUE
+ibuprofen 650mg,primeHEALTH,Ibuprofen,analgesic,RAW-00120,2026/07/29,,300,108.66,y
+ibuprofen 500mg,EverCare,Ibuprofen,Antacid,RAW-00121,2026-02-05,01-07-2028,120,604.71,y
+metformin 20mg,mediONE,Metformin,Antacid,RAW-00122,2025-06-29,"Nov 14, 2027",120,235.75,TRUE
+ibuprofen 250mg,primeHEALTH,Ibuprofen, ANTIBIOTIC,RAW-00123,25/12/2025,2027/10/06,5,619.37,Yes
+azITHROMYCIN 10mg,EverCare,Azithromycin,vitamin,RAW-00124,24-10-2026,24/11/2026,50,468.69,Yes
+diclofenac 500mg,primeHEALTH,Diclofenac,vitamin,RAW-00125,"Feb 11, 2026",2028-12-18,50,721.41,False
+amoxicillin 500mg,EverCare,Amoxicillin, ANTIBIOTIC,RAW-00126,2025/07/10,2027/10/22,0,80.25,TRUE
+amoxicillin 250mg,primeHEALTH,Amoxicillin,analgesic,RAW-00127,10-09-2026,09-08-2027,120,405.08,y
+Cetirizine 650mg, PharmaCare ,Cetirizine,analgesic,RAW-00128,03/10/2026,,50,677.41,y
+losartan 10mg,primeHEALTH,Losartan,Antacid,RAW-00129,26-10-2026,09-06-2027,300,146.56,False
+diclofenac 250mg, PharmaCare ,Diclofenac,vitamin,RAW-00130,2025/04/22,"Oct 21, 2027",50,110.97,False
+levothyroxine 20mg,primeHEALTH,Levothyroxine, ANTIBIOTIC,RAW-00131,2026-08-02,"Jul 04, 2027",300,825.67,no
+pantoprazole 250mg,EverCare,Pantoprazole,Antacid,RAW-00132,25-08-2025,"Oct 10, 2028",50,641.49,no
+azITHROMYCIN 500mg,EverCare,Azithromycin,Antacid,RAW-00133,"Nov 25, 2025",12/02/2027,5,33.39,y
+Paracetamol 20mg,EverCare,Paracetamol,analgesic,RAW-00134,03/09/2026,,120,694.56,TRUE
+losartan 250mg, PharmaCare ,Losartan,vitamin,RAW-00135,2025/08/27,23-03-2028,300,171.95,Yes
+pantoprazole 250mg,novaLIFE,Pantoprazole,analgesic,RAW-00136,18-06-2025,28/03/2027,5,847.4,no
+losartan 20mg,EverCare,Losartan, ANTIBIOTIC,RAW-00137,22/02/2026,2027/08/17,300,536.71,y
+azITHROMYCIN 20mg,EverCare,Azithromycin,Antacid,RAW-00138,20/12/2025,2028-05-10,0,854.21,y
+Cetirizine 20mg,primeHEALTH,Cetirizine,Antacid,RAW-00139,"Oct 30, 2026",2028/07/14,50,726.17,Yes
+azITHROMYCIN 250mg,novaLIFE,Azithromycin,Antacid,RAW-00140,"Jun 22, 2026","Feb 18, 2028",300,776.72,no
+diclofenac 650mg,mediONE,Diclofenac,Antacid,RAW-00141,"Jun 21, 2025",02/09/2027,50,135.38,y
+Cetirizine 500mg,primeHEALTH,Cetirizine,Antacid,RAW-00142,"Jun 20, 2026",24-05-2028,5,468.11,Yes
+ PARACETAMOL  10mg,primeHEALTH,Paracetamol,Antacid,RAW-00143,2025/07/01,14/06/2027,0,450.46,Yes
+pantoprazole 250mg,EverCare,Pantoprazole, ANTIBIOTIC,RAW-00144,15-09-2025,08-07-2027,50,55.53,y
+  Ibuprofen 250mg,mediONE,Ibuprofen,vitamin,RAW-00145,31-10-2025,2028/12/01,300,115.74,TRUE
+metformin 650mg,primeHEALTH,Metformin,vitamin,RAW-00146,06/07/2026,"Mar 15, 2028",0,645.1,y
+levothyroxine 20mg,novaLIFE,Levothyroxine,vitamin,RAW-00147,2026/07/10,29-06-2028,300,276.32,TRUE
+omeprazole 250mg,EverCare,Omeprazole, ANTIBIOTIC,RAW-00148,2025-11-18,"Jan 31, 2027",0,246.32,y
+omeprazole 500mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-00149,2025-06-12,"Jul 06, 2028",5,853.9,False
+amoxicillin 10mg,mediONE,Amoxicillin, ANTIBIOTIC,RAW-00150,2026/06/28,"May 07, 2027",300,786.81,no
+metformin 650mg,novaLIFE,Metformin,vitamin,RAW-00151,29/07/2025,28/08/2027,300,325.32,no
+  Ibuprofen 20mg,novaLIFE,Ibuprofen,Antacid,RAW-00152,2026-01-29,11-08-2027,120,320.43,y
+losartan 20mg,mediONE,Losartan,Antacid,RAW-00153,"Nov 07, 2025",19-11-2027,5,265.99,TRUE
+azITHROMYCIN 10mg,EverCare,Azithromycin, ANTIBIOTIC,RAW-00154,25/04/2026,14-04-2028,50,557.95,Yes
+losartan 20mg,mediONE,Losartan, ANTIBIOTIC,RAW-00155,"Apr 13, 2026",2026-12-03,120,695.98,False
+omeprazole 500mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-00156,"Feb 09, 2026",2028-08-02,0,216.68,no
+levothyroxine 250mg,novaLIFE,Levothyroxine,Antacid,RAW-00157,"Oct 20, 2025",19-04-2027,0,546.48,y
+metformin 10mg,novaLIFE,Metformin, ANTIBIOTIC,RAW-00158,2026-07-16,02-02-2028,0,660.7,TRUE
+diclofenac 650mg,mediONE,Diclofenac,vitamin,RAW-00159,2025-04-28,26/04/2027,120,468.6,no
+Paracetamol 10mg,novaLIFE,Paracetamol,analgesic,RAW-00160,03-01-2026,17-10-2026,120,859.09,TRUE
+azITHROMYCIN 500mg,novaLIFE,Azithromycin,analgesic,RAW-00161,28-09-2026,30-01-2028,300,800.14,TRUE
+Atorvastatin 500mg,primeHEALTH,Atorvastatin, ANTIBIOTIC,RAW-00162,20/04/2026,12/02/2028,300,634.73,y
+pantoprazole 250mg,EverCare,Pantoprazole, ANTIBIOTIC,RAW-00163,2025/06/10,30-09-2028,300,747.61,y
+Paracetamol 500mg,primeHEALTH,Paracetamol,analgesic,RAW-00164,"Dec 30, 2025",2028-01-06,300,810.01,no
+metformin 10mg,mediONE,Metformin, ANTIBIOTIC,RAW-00165,2025/08/20,"May 05, 2028",50,362.39,Yes
+paracetamol 10mg,novaLIFE,Paracetamol,vitamin,RAW-00166,13/12/2025,2028-04-17,0,430.14,no
+diclofenac 10mg,EverCare,Diclofenac, ANTIBIOTIC,RAW-00167,12-11-2025,"Nov 06, 2027",120,617.63,Yes
+Paracetamol 20mg,EverCare,Paracetamol,vitamin,RAW-00168,2025/10/24,25/10/2028,0,422.07,False
+pantoprazole 500mg,EverCare,Pantoprazole,analgesic,RAW-00169,22/03/2026,18-03-2027,0,597.58,no
+ PARACETAMOL  250mg, PharmaCare ,Paracetamol,analgesic,RAW-00170,27/10/2026,2028-08-29,0,218.56,y
+  Ibuprofen 500mg,primeHEALTH,Ibuprofen,Antacid,RAW-00171,20-04-2025,14-06-2028,5,473.91,Yes
+metformin 20mg,EverCare,Metformin,Antacid,RAW-00172,"Jun 04, 2026",2027/12/22,50,607.49,False
+Paracetamol 650mg,primeHEALTH,Paracetamol,analgesic,RAW-00173,2025/11/10,"Apr 13, 2028",5,639.74,False
+Cetirizine 20mg,mediONE,Cetirizine, ANTIBIOTIC,RAW-00174,2025-06-06,16-06-2027,0,763.95,TRUE
+Cetirizine 20mg,novaLIFE,Cetirizine,Antacid,RAW-00175,2026-10-21,2027/04/21,300,195.91,no
+levothyroxine 500mg, PharmaCare ,Levothyroxine,Antacid,RAW-00176,02-08-2026,"Nov 21, 2028",300,363.0,False
+omeprazole 20mg,primeHEALTH,Omeprazole,Antacid,RAW-00177,28/11/2025,2027/10/14,120,883.37,TRUE
+amoxicillin 10mg,primeHEALTH,Amoxicillin,Antacid,RAW-00178,15/10/2026,25/05/2027,-5,529.79,no
+amoxicillin 500mg,primeHEALTH,Amoxicillin,vitamin,RAW-00179,07/11/2025,"Jun 19, 2027",50,741.22,TRUE
+Paracetamol 500mg,mediONE,Paracetamol,vitamin,RAW-00180,20/05/2025,2028-04-18,0,604.71,no
+ PARACETAMOL  500mg,mediONE,Paracetamol,analgesic,RAW-00181,2026/11/21,20-01-2028,300,596.76,y
+Cetirizine 250mg,primeHEALTH,Cetirizine, ANTIBIOTIC,RAW-00182,2026-11-13,2027/07/19,0,631.09,Yes
+metformin 500mg,primeHEALTH,Metformin,vitamin,RAW-00183,2026/03/29,02-04-2028,50,80.33,no
+azITHROMYCIN 500mg,mediONE,Azithromycin, ANTIBIOTIC,RAW-00184,2026-01-27,2027-01-01,120,433.64,False
+pantoprazole 10mg,EverCare,Pantoprazole,vitamin,RAW-00185,26-12-2025,2027/01/16,5,782.62,Yes
+levothyroxine 250mg,EverCare,Levothyroxine, ANTIBIOTIC,RAW-00186,"Feb 16, 2026",2028-05-10,50,-10,Yes
+  Ibuprofen 500mg, PharmaCare ,Ibuprofen,analgesic,RAW-00187,2025/05/02,"Feb 11, 2029",300,682.49,TRUE
+paracetamol 250mg,novaLIFE,Paracetamol,analgesic,RAW-00188,09-09-2025,27-12-2026,300,363.07,False
+omeprazole 500mg,EverCare,Omeprazole,Antacid,RAW-00189,01/12/2025,"Oct 30, 2027",300,86.27,Yes
+ PARACETAMOL  650mg,novaLIFE,Paracetamol,vitamin,RAW-00190,26-06-2026,21/12/2028,50,91.45,TRUE
+ PARACETAMOL  500mg,EverCare,Paracetamol,analgesic,RAW-00191,2026/09/02,2028/01/13,120,89.76,y
+diclofenac 650mg, PharmaCare ,Diclofenac, ANTIBIOTIC,RAW-00192,"Nov 01, 2025",,0,507.99,no
+Paracetamol 650mg,mediONE,Paracetamol,Antacid,RAW-00193,26-01-2026,2027-03-09,50,440.97,no
+azITHROMYCIN 10mg,primeHEALTH,Azithromycin,Antacid,RAW-00194,"May 14, 2026",26-02-2027,-5,759.04,TRUE
+azITHROMYCIN 10mg,primeHEALTH,Azithromycin,Antacid,RAW-00194,"May 14, 2026",26-02-2027,-5,759.04,TRUE
+Cetirizine 20mg,novaLIFE,Cetirizine,vitamin,RAW-00195,2026/07/14,19/06/2028,5,872.17,no
+amoxicillin 10mg, PharmaCare ,Amoxicillin,analgesic,RAW-00196,"Feb 16, 2026",17-11-2027,300,897.57,no
+omeprazole 650mg, PharmaCare ,Omeprazole,vitamin,RAW-00197,"Sep 21, 2026","Jan 02, 2029",5,225.4,Yes
+omeprazole 20mg,novaLIFE,Omeprazole,analgesic,RAW-00198,2025-07-28,2028/04/10,120,713.74,no
+losartan 650mg,primeHEALTH,Losartan,analgesic,RAW-00199,2026-06-13,2026/11/25,120,305.12,Yes
+  Ibuprofen 500mg,EverCare,Ibuprofen, ANTIBIOTIC,RAW-00200,26-06-2025,2028/05/04,5,358.11,Yes
+omeprazole 250mg, PharmaCare ,Omeprazole,vitamin,RAW-00201,01-02-2026,2027-01-06,5,315.33,False
+ PARACETAMOL  10mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-00202,24/08/2025,2027-08-14,0,abc,y
+Paracetamol 20mg,primeHEALTH,Paracetamol,vitamin,RAW-00203,2026-06-20,"Dec 21, 2027",120,175.88,y
+levothyroxine 500mg,mediONE,Levothyroxine,analgesic,RAW-00204,2025/08/27,2027-11-13,5,636.35,no
+amoxicillin 650mg,EverCare,Amoxicillin,analgesic,RAW-00205,13-05-2026,"Jul 06, 2027",50,554.06,TRUE
+pantoprazole 10mg,mediONE,Pantoprazole, ANTIBIOTIC,RAW-00206,07-06-2026,02-10-2028,300,129.21,Yes
+Paracetamol 650mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-00207,2026/07/09,2027/12/13,120,443.14,no
+omeprazole 650mg, PharmaCare ,Omeprazole,vitamin,RAW-00208,2026/07/10,2028/01/15,50,441.3,y
+losartan 10mg, PharmaCare ,Losartan,Antacid,RAW-00209,2025-10-08,"Dec 10, 2027",0,718.33,TRUE
+ibuprofen 20mg,mediONE,Ibuprofen,Antacid,RAW-00210,2026/02/08,2028/01/22,120,110.76,TRUE
+metformin 250mg,primeHEALTH,Metformin,Antacid,RAW-00211,05-09-2025,2027-12-20,5,899.39,Yes
+omeprazole 250mg, PharmaCare ,Omeprazole, ANTIBIOTIC,RAW-00212,02/04/2026,2028/11/04,300,157.72,Yes
+Atorvastatin 650mg,EverCare,Atorvastatin,analgesic,RAW-00213,03/06/2025,14/04/2028,50,247.94,False
+levothyroxine 250mg,primeHEALTH,Levothyroxine,vitamin,RAW-00214,20/02/2026,17/02/2027,50,687.71,y
+losartan 650mg,primeHEALTH,Losartan,vitamin,RAW-00215,02-10-2025,2026-12-27,50,790.81,y
+paracetamol 250mg, PharmaCare ,Paracetamol,vitamin,RAW-00216,18-08-2025,24-09-2028,300,871.63,TRUE
+pantoprazole 650mg,mediONE,Pantoprazole,analgesic,RAW-00217,"Dec 20, 2025",2027/02/21,50,688.41,Yes
+ PARACETAMOL  500mg,novaLIFE,Paracetamol,analgesic,RAW-00218,05-09-2025,23/12/2027,5,278.66,TRUE
+ PARACETAMOL  650mg,mediONE,Paracetamol,analgesic,RAW-00219,14/06/2026,,5,91.17,False
+ PARACETAMOL  500mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-00220,"Apr 13, 2026",2028-01-09,-5,117.33,Yes
+ibuprofen 10mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-00221,2026-08-31,2027-01-23,50,698.38,y
+Atorvastatin 250mg,primeHEALTH,Atorvastatin, ANTIBIOTIC,RAW-00222,2026-06-15,19/10/2028,5,558.31,Yes
+Paracetamol 250mg,EverCare,Paracetamol,Antacid,RAW-00223,2025-11-02,24-12-2027,5,84.98,TRUE
+ibuprofen 20mg,primeHEALTH,Ibuprofen,analgesic,RAW-00224,2025/06/27,16-11-2027,5,110.34,Yes
+amoxicillin 650mg,mediONE,Amoxicillin,analgesic,RAW-00225,2026/07/18,2029/02/16,300,688.83,Yes
+paracetamol 650mg,EverCare,Paracetamol,vitamin,RAW-00226,"Apr 24, 2026",,120,569.43,False
+ PARACETAMOL  20mg, PharmaCare ,Paracetamol,Antacid,RAW-00227,"May 29, 2025",2027-07-22,300,877.14,y
+losartan 250mg,EverCare,Losartan,analgesic,RAW-00228,17-01-2026,27/10/2028,0,113.23,no
+ PARACETAMOL  250mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-00229,13-07-2026,"Mar 27, 2027",300,742.03,no
+azITHROMYCIN 650mg,EverCare,Azithromycin,analgesic,RAW-00230,"Aug 02, 2026",10-11-2026,50,244.03,False
+metformin 650mg,mediONE,Metformin, ANTIBIOTIC,RAW-00231,2026/10/05,13/05/2028,50,805.9,Yes
+paracetamol 250mg,mediONE,Paracetamol,vitamin,RAW-00232,25/03/2026,,5,864.7,TRUE
+ibuprofen 10mg, PharmaCare ,Ibuprofen,analgesic,RAW-00233,"Jan 07, 2026",2026/12/29,300,56.88,Yes
+levothyroxine 10mg,novaLIFE,Levothyroxine,Antacid,RAW-00234,2026/02/14,25-08-2027,120,-10,no
+omeprazole 650mg,mediONE,Omeprazole,vitamin,RAW-00235,2025-07-13,13/12/2028,300,228.16,no
+metformin 650mg, PharmaCare ,Metformin,vitamin,RAW-00236,"Nov 21, 2026","Oct 12, 2026",50,481.53,Yes
+Paracetamol 650mg,primeHEALTH,Paracetamol,analgesic,RAW-00237,2026/08/27,,300,807.06,Yes
+metformin 500mg,novaLIFE,Metformin,Antacid,RAW-00238,23-10-2025,,120,126.33,False
+azITHROMYCIN 650mg, PharmaCare ,Azithromycin,analgesic,RAW-00239,09/01/2026,2027-06-07,5,530.39,False
+omeprazole 650mg, PharmaCare ,Omeprazole,Antacid,RAW-00240,2025/10/10,12/10/2027,120,116.72,Yes
+ibuprofen 650mg,novaLIFE,Ibuprofen,Antacid,RAW-00241,02/07/2026,not-a-date,50,53.57,Yes
+Cetirizine 10mg, PharmaCare ,Cetirizine, ANTIBIOTIC,RAW-00242,10/05/2025,2027-06-23,5,64.89,False
+amoxicillin 250mg, PharmaCare ,Amoxicillin,analgesic,RAW-00243,10-03-2026,2026-12-26,5,404.65,Yes
+paracetamol 10mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-00244,10-10-2026,"May 20, 2028",120,350.63,no
+levothyroxine 500mg,primeHEALTH,Levothyroxine,vitamin,RAW-00245,2026-02-22,2027-03-12,300,272.64,Yes
+  Ibuprofen 10mg,novaLIFE,Ibuprofen,vitamin,RAW-00246,2026/07/13,2028/07/30,300,890.57,False
+amoxicillin 20mg,novaLIFE,Amoxicillin,analgesic,RAW-00247,"Jul 04, 2025",14/07/2027,-5,36.08,y
+amoxicillin 20mg,mediONE,Amoxicillin, ANTIBIOTIC,RAW-00248,2026/04/06,21/01/2027,50,714.2,False
+amoxicillin 500mg,EverCare,Amoxicillin, ANTIBIOTIC,RAW-00249,2026/06/03,01-09-2027,0,323.0,no
+pantoprazole 10mg,primeHEALTH,Pantoprazole,analgesic,RAW-00250,24-05-2025,2028-02-25,5,27.74,y
+ibuprofen 500mg,mediONE,Ibuprofen,Antacid,RAW-00251,2025-12-17,09-01-2029,5,826.33,TRUE
+azITHROMYCIN 10mg,novaLIFE,Azithromycin, ANTIBIOTIC,RAW-00252,2026/08/19,06/09/2027,120,864.99,y
+diclofenac 650mg,EverCare,Diclofenac,vitamin,RAW-00253,2026/04/16,22/01/2029,50,658.66,Yes
+Paracetamol 20mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-00254,09-01-2026,28/06/2028,0,135.17,TRUE
+Paracetamol 250mg,mediONE,Paracetamol,analgesic,RAW-00255,"Dec 22, 2025",09/07/2027,0,710.45,False
+azITHROMYCIN 10mg,EverCare,Azithromycin, ANTIBIOTIC,RAW-00256,13/06/2026,"Feb 27, 2028",120,436.75,False
+ PARACETAMOL  250mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-00257,2026-02-02,,0,161.39,y
+levothyroxine 250mg,primeHEALTH,Levothyroxine, ANTIBIOTIC,RAW-00258,2025-12-19,"Jun 30, 2028",120,156.85,Yes
+amoxicillin 500mg,primeHEALTH,Amoxicillin,vitamin,RAW-00259,20/05/2026,2028/04/30,50,95.37,Yes
+amoxicillin 250mg, PharmaCare ,Amoxicillin, ANTIBIOTIC,RAW-00260,19-09-2025,not-a-date,300,96.32,Yes
+omeprazole 250mg, PharmaCare ,Omeprazole,Antacid,RAW-00261,"Jan 19, 2026","Feb 05, 2028",50,494.27,TRUE
+Paracetamol 10mg,mediONE,Paracetamol,analgesic,RAW-00262,16-10-2026,30-01-2028,50,144.51,y
+Cetirizine 20mg,primeHEALTH,Cetirizine, ANTIBIOTIC,RAW-00263,"Apr 12, 2026","Feb 17, 2029",120,621.49,TRUE
+ PARACETAMOL  10mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-00264,26/10/2026,2028/03/23,300,854.84,no
+diclofenac 500mg, PharmaCare ,Diclofenac,Antacid,RAW-00265,24-07-2026,,120,742.08,Yes
+ PARACETAMOL  10mg,EverCare,Paracetamol,vitamin,RAW-00266,2025-05-10,09-09-2027,0,564.52,False
+Paracetamol 500mg,EverCare,Paracetamol,Antacid,RAW-00267,"Apr 29, 2025",2028-11-25,300,709.31,TRUE
+Cetirizine 10mg,primeHEALTH,Cetirizine,analgesic,RAW-00268,"Apr 24, 2025",18/11/2026,5,615.92,TRUE
+azITHROMYCIN 500mg,novaLIFE,Azithromycin,vitamin,RAW-00269,2026-10-11,13-07-2027,-5,279.72,no
+Paracetamol 650mg, PharmaCare ,Paracetamol,vitamin,RAW-00270,"Sep 03, 2025",04-09-2027,300,177.26,y
+pantoprazole 650mg,EverCare,Pantoprazole,analgesic,RAW-00271,04/10/2026,2027-03-22,300,704.66,no
+levothyroxine 500mg,EverCare,Levothyroxine,vitamin,RAW-00272,2026-10-02,2028-01-21,5,742.92,Yes
+ibuprofen 650mg,novaLIFE,Ibuprofen,analgesic,RAW-00273,18-07-2025,"Apr 10, 2027",50,755.51,Yes
+Cetirizine 250mg,primeHEALTH,Cetirizine,analgesic,RAW-00274,2026-06-17,17/12/2028,5,249.48,False
+levothyroxine 500mg,novaLIFE,Levothyroxine,vitamin,RAW-00275,"Jun 06, 2026",19/10/2026,50,641.34,TRUE
+omeprazole 650mg,novaLIFE,Omeprazole,Antacid,RAW-00276,21-04-2026,2028/09/03,120,16.54,Yes
+omeprazole 250mg,novaLIFE,Omeprazole, ANTIBIOTIC,RAW-00277,21/12/2025,27-07-2028,50,857.45,y
+diclofenac 500mg,primeHEALTH,Diclofenac,Antacid,RAW-00278,03-10-2026,2029/01/09,50,651.94,False
+Cetirizine 10mg,primeHEALTH,Cetirizine,Antacid,RAW-00279,2026/10/25,18/05/2028,5,578.1,TRUE
+pantoprazole 500mg, PharmaCare ,Pantoprazole,Antacid,RAW-00280,2025-05-08,"Jan 18, 2027",50,507.54,no
+amoxicillin 500mg,mediONE,Amoxicillin,analgesic,RAW-00281,"Jan 20, 2026",15-09-2027,50,114.83,no
+metformin 250mg,primeHEALTH,Metformin,vitamin,RAW-00282,05/11/2025,2027-12-08,5,188.26,TRUE
+pantoprazole 500mg, PharmaCare ,Pantoprazole, ANTIBIOTIC,RAW-00283,2026/09/09,18/07/2028,0,abc,no
+omeprazole 250mg, PharmaCare ,Omeprazole,Antacid,RAW-00284,2026-07-21,"Jul 20, 2028",120,43.58,TRUE
+diclofenac 20mg,novaLIFE,Diclofenac,Antacid,RAW-00285,19/05/2026,,-5,211.38,Yes
+Cetirizine 20mg,EverCare,Cetirizine,Antacid,RAW-00286,"Jan 21, 2026",2029-01-31,50,473.06,no
+amoxicillin 10mg, PharmaCare ,Amoxicillin,analgesic,RAW-00287,2025/11/28,"Mar 28, 2027",-5,886.54,y
+Paracetamol 250mg,EverCare,Paracetamol,analgesic,RAW-00288,2025-11-20,2028-12-30,50,564.59,Yes
+paracetamol 250mg,mediONE,Paracetamol,Antacid,RAW-00289,"Sep 30, 2025",2027/02/14,5,620.31,Yes
+losartan 20mg,novaLIFE,Losartan,analgesic,RAW-00290,2026-02-27,27/09/2028,0,559.75,False
+ibuprofen 20mg,mediONE,Ibuprofen,vitamin,RAW-00291,10/05/2026,2029/02/08,50,272.86,False
+ibuprofen 20mg,mediONE,Ibuprofen,vitamin,RAW-00291,10/05/2026,2029/02/08,50,272.86,False
+amoxicillin 500mg, PharmaCare ,Amoxicillin,analgesic,RAW-00292,2026/11/28,,0,605.43,Yes
+azITHROMYCIN 250mg,mediONE,Azithromycin,Antacid,RAW-00293,13-03-2026,21-01-2028,0,165.48,TRUE
+Cetirizine 250mg,EverCare,Cetirizine,Antacid,RAW-00294,2026-08-25,2026-11-26,5,806.13,TRUE
+pantoprazole 650mg,primeHEALTH,Pantoprazole,vitamin,RAW-00295,27/05/2026,not-a-date,120,353.29,Yes
+Paracetamol 250mg, PharmaCare ,Paracetamol,vitamin,RAW-00296,20-06-2026,not-a-date,120,613.77,y
+paracetamol 500mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-00297,24-07-2025,"Feb 03, 2027",0,289.67,y
+metformin 20mg,EverCare,Metformin,analgesic,RAW-00298,2026-08-25,24/10/2028,120,745.53,no
+metformin 10mg, PharmaCare ,Metformin,vitamin,RAW-00299,"Jul 11, 2025","Dec 26, 2026",50,54.81,no
+ PARACETAMOL  10mg,mediONE,Paracetamol,analgesic,RAW-00300,"Sep 02, 2025",2028-01-12,120,882.8,False
+paracetamol 20mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-00301,"May 17, 2025",,300,577.41,TRUE
+amoxicillin 250mg,primeHEALTH,Amoxicillin,analgesic,RAW-00302,2026-04-16,2027/09/15,300,594.88,no
+paracetamol 650mg, PharmaCare ,Paracetamol,vitamin,RAW-00303,02/12/2025,07-01-2029,50,50.74,False
+ PARACETAMOL  650mg,primeHEALTH,Paracetamol,analgesic,RAW-00304,2026/05/14,17/11/2027,5,105.91,Yes
+diclofenac 10mg,primeHEALTH,Diclofenac,vitamin,RAW-00305,2025/08/19,10/03/2028,0,53.23,no
+azITHROMYCIN 20mg,primeHEALTH,Azithromycin,vitamin,RAW-00306,2026/06/06,2027-02-19,300,296.44,no
+  Ibuprofen 10mg,novaLIFE,Ibuprofen,Antacid,RAW-00307,2025/12/14,17/01/2028,300,676.1,no
+ibuprofen 500mg,novaLIFE,Ibuprofen,analgesic,RAW-00308,06-02-2026,29/08/2028,5,627.94,y
+omeprazole 20mg,mediONE,Omeprazole,analgesic,RAW-00309,2025-04-25,"Oct 07, 2028",300,764.1,False
+Paracetamol 250mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-00310,2026/10/04,17/11/2028,50,65.21,Yes
+amoxicillin 10mg,novaLIFE,Amoxicillin,analgesic,RAW-00311,"Aug 18, 2026",2028/09/01,300,464.72,False
+Cetirizine 650mg,primeHEALTH,Cetirizine, ANTIBIOTIC,RAW-00312,14-05-2025,,5,705.02,y
+metformin 20mg,EverCare,Metformin,analgesic,RAW-00313,"May 13, 2026",27-04-2027,0,164.68,Yes
+Cetirizine 650mg, PharmaCare ,Cetirizine,analgesic,RAW-00314,10/05/2025,2027/03/24,0,641.62,TRUE
+Atorvastatin 250mg,EverCare,Atorvastatin,analgesic,RAW-00315,2026/01/26,2028/05/19,50,861.72,no
+Cetirizine 20mg,EverCare,Cetirizine,vitamin,RAW-00316,2025/05/30,03/10/2027,50,271.28,Yes
+ PARACETAMOL  650mg,novaLIFE,Paracetamol,vitamin,RAW-00317,2025-08-31,2028/07/29,5,617.47,False
+  Ibuprofen 20mg,primeHEALTH,Ibuprofen,analgesic,RAW-00318,14-02-2026,,50,462.77,no
+amoxicillin 20mg, PharmaCare ,Amoxicillin,vitamin,RAW-00319,2026-09-07,2027/03/31,0,570.27,no
+metformin 10mg, PharmaCare ,Metformin,Antacid,RAW-00320,2026/09/18,2027-03-17,50,75.19,Yes
+Atorvastatin 500mg,mediONE,Atorvastatin,analgesic,RAW-00321,2026/03/11,"Jan 15, 2028",0,115.29,Yes
+azITHROMYCIN 250mg,primeHEALTH,Azithromycin,vitamin,RAW-00322,"Nov 29, 2025",27-01-2027,50,260.55,Yes
+omeprazole 500mg,novaLIFE,Omeprazole,Antacid,RAW-00323,2025-06-02,"Nov 13, 2028",300,574.3,y
+pantoprazole 20mg, PharmaCare ,Pantoprazole,Antacid,RAW-00324,09/07/2026,2026/10/16,300,85.76,False
+levothyroxine 20mg,EverCare,Levothyroxine,analgesic,RAW-00325,2026/07/08,2027/05/25,5,607.17,False
+losartan 20mg, PharmaCare ,Losartan, ANTIBIOTIC,RAW-00326,2026-09-17,18-12-2026,300,304.46,TRUE
+Atorvastatin 250mg,EverCare,Atorvastatin,Antacid,RAW-00327,16-05-2026,15-01-2028,50,145.63,False
+Paracetamol 250mg,primeHEALTH,Paracetamol,vitamin,RAW-00328,"Jan 14, 2026","May 25, 2027",50,662.35,TRUE
+diclofenac 650mg,EverCare,Diclofenac, ANTIBIOTIC,RAW-00329,20-07-2025,2027/04/08,50,134.6,Yes
+azITHROMYCIN 250mg,mediONE,Azithromycin,Antacid,RAW-00330,2026/11/11,2028-07-18,300,535.13,y
+omeprazole 500mg,mediONE,Omeprazole,vitamin,RAW-00331,21-11-2025,2028/12/09,50,456.0,y
+paracetamol 500mg, PharmaCare ,Paracetamol,vitamin,RAW-00332,14-06-2026,"Mar 03, 2027",300,596.88,Yes
+ibuprofen 10mg,novaLIFE,Ibuprofen,vitamin,RAW-00333,"Apr 07, 2026",,0,470.92,False
+levothyroxine 250mg,novaLIFE,Levothyroxine, ANTIBIOTIC,RAW-00334,"Oct 21, 2026",2027-09-07,300,253.41,False
+amoxicillin 20mg,primeHEALTH,Amoxicillin,analgesic,RAW-00335,2026/09/12,31/10/2027,50,317.08,no
+omeprazole 500mg,EverCare,Omeprazole,analgesic,RAW-00336,09/04/2026,,5,150.05,False
+diclofenac 650mg, PharmaCare ,Diclofenac,analgesic,RAW-00337,06/08/2026,"Feb 13, 2028",5,375.7,y
+Atorvastatin 500mg,primeHEALTH,Atorvastatin,analgesic,RAW-00338,16-07-2026,2026/11/20,5,170.23,Yes
+ibuprofen 10mg, PharmaCare ,Ibuprofen,Antacid,RAW-00339,05/08/2025,03/04/2027,300,528.56,TRUE
+levothyroxine 10mg,primeHEALTH,Levothyroxine, ANTIBIOTIC,RAW-00340,2026/09/21,09/11/2027,5,819.31,Yes
+Paracetamol 10mg,EverCare,Paracetamol,analgesic,RAW-00341,"Oct 22, 2026",2028/04/07,0,125.99,y
+Cetirizine 650mg,EverCare,Cetirizine,analgesic,RAW-00342,"Oct 17, 2026",24/12/2027,120,349.3,no
+  Ibuprofen 10mg,mediONE,Ibuprofen,analgesic,RAW-00343,2026/04/06,04-01-2027,300,178.23,Yes
+Cetirizine 500mg,primeHEALTH,Cetirizine,Antacid,RAW-00344,2026/01/11,28/01/2027,300,770.93,TRUE
+losartan 10mg,novaLIFE,Losartan,Antacid,RAW-00345,"May 06, 2026",2028/12/21,50,440.55,no
+pantoprazole 250mg,EverCare,Pantoprazole,analgesic,RAW-00346,09/04/2026,26/09/2028,300,311.21,False
+losartan 250mg,EverCare,Losartan,analgesic,RAW-00347,"Aug 29, 2026",2028/02/05,0,340.04,False
+Atorvastatin 20mg, PharmaCare ,Atorvastatin,Antacid,RAW-00348,10/02/2026,2028-06-13,5,400.69,Yes
+diclofenac 20mg, PharmaCare ,Diclofenac,analgesic,RAW-00349,26-06-2025,2027/06/05,0,592.97,False
+amoxicillin 10mg,EverCare,Amoxicillin,Antacid,RAW-00350,11-10-2025,2028-03-24,0,499.14,TRUE
+ibuprofen 20mg,EverCare,Ibuprofen,analgesic,RAW-00351,2026/05/15,2027/11/28,-5,460.55,TRUE
+amoxicillin 250mg, PharmaCare ,Amoxicillin,Antacid,RAW-00352,"Jun 23, 2025",2028/04/13,120,511.22,False
+levothyroxine 20mg,novaLIFE,Levothyroxine,vitamin,RAW-00353,02-11-2026,2027-07-02,5,214.64,y
+metformin 250mg,primeHEALTH,Metformin,Antacid,RAW-00354,06-03-2026,"Jan 14, 2027",50,838.94,no
+levothyroxine 20mg,novaLIFE,Levothyroxine, ANTIBIOTIC,RAW-00355,28/02/2026,13/11/2028,5,225.43,no
+pantoprazole 500mg,EverCare,Pantoprazole,analgesic,RAW-00356,"Dec 01, 2025",2027-01-28,120,690.18,TRUE
+Atorvastatin 650mg,EverCare,Atorvastatin, ANTIBIOTIC,RAW-00357,2025-07-14,21-05-2028,300,207.66,y
+diclofenac 10mg,EverCare,Diclofenac,vitamin,RAW-00358,29-07-2025,2026/11/13,5,117.13,Yes
+paracetamol 500mg,novaLIFE,Paracetamol,vitamin,RAW-00359,2025/11/07,09-09-2027,50,243.94,TRUE
+amoxicillin 500mg, PharmaCare ,Amoxicillin, ANTIBIOTIC,RAW-00360,2025-07-08,14-12-2027,120,170.1,TRUE
+diclofenac 500mg,primeHEALTH,Diclofenac,vitamin,RAW-00361,11/05/2025,05/11/2027,5,18.67,y
+metformin 650mg,novaLIFE,Metformin,vitamin,RAW-00362,2025-07-20,2028/05/08,0,63.43,False
+azITHROMYCIN 650mg,novaLIFE,Azithromycin, ANTIBIOTIC,RAW-00363,2026/03/09,2028/05/06,50,376.47,y
+losartan 20mg,mediONE,Losartan,vitamin,RAW-00364,2026/06/05,29-07-2027,300,665.51,TRUE
+omeprazole 500mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-00365,12-06-2026,"Sep 21, 2027",300,817.3,no
+amoxicillin 650mg,EverCare,Amoxicillin,vitamin,RAW-00366,"Feb 05, 2026","Jun 21, 2028",120,845.51,no
+Paracetamol 250mg,mediONE,Paracetamol,analgesic,RAW-00367,"Jul 25, 2026",18-08-2028,0,363.37,y
+paracetamol 250mg,primeHEALTH,Paracetamol,Antacid,RAW-00368,20/10/2025,2027-01-04,5,839.11,no
+azITHROMYCIN 650mg,novaLIFE,Azithromycin,vitamin,RAW-00369,"Sep 03, 2025",2027/02/22,0,327.59,y
+levothyroxine 650mg,EverCare,Levothyroxine,vitamin,RAW-00370,2025/05/18,2028/09/24,300,676.53,y
+  Ibuprofen 650mg,mediONE,Ibuprofen,analgesic,RAW-00371,2025/07/25,2029-01-12,50,148.59,no
+amoxicillin 650mg,novaLIFE,Amoxicillin, ANTIBIOTIC,RAW-00372,2025-08-07,"Sep 14, 2028",120,691.62,y
+amoxicillin 500mg,mediONE,Amoxicillin,vitamin,RAW-00373,05/10/2025,"Jan 01, 2028",120,206.33,y
+diclofenac 20mg, PharmaCare ,Diclofenac,Antacid,RAW-00374,2026-02-25,2028/11/09,120,70.93,False
+Atorvastatin 10mg, PharmaCare ,Atorvastatin,analgesic,RAW-00375,25-02-2026,26/02/2028,5,486.12,TRUE
+Paracetamol 10mg,primeHEALTH,Paracetamol,Antacid,RAW-00376,"Nov 22, 2026",2027-03-14,50,709.3,Yes
+amoxicillin 250mg,novaLIFE,Amoxicillin,vitamin,RAW-00377,2026-07-04,,0,171.63,Yes
+diclofenac 500mg,mediONE,Diclofenac, ANTIBIOTIC,RAW-00378,"Nov 01, 2025",07/01/2028,0,664.44,False
+losartan 650mg,novaLIFE,Losartan, ANTIBIOTIC,RAW-00379,04-01-2026,2028-10-25,300,235.45,Yes
+pantoprazole 500mg,primeHEALTH,Pantoprazole, ANTIBIOTIC,RAW-00380,2026-08-07,29-12-2027,-5,530.38,Yes
+Atorvastatin 10mg,mediONE,Atorvastatin,analgesic,RAW-00381,25-06-2026,10/01/2027,0,311.2,no
+azITHROMYCIN 20mg, PharmaCare ,Azithromycin,analgesic,RAW-00382,"Aug 13, 2026",06-06-2027,50,400.46,TRUE
+azITHROMYCIN 500mg, PharmaCare ,Azithromycin,Antacid,RAW-00383,19-03-2026,"Feb 19, 2028",300,178.9,False
+  Ibuprofen 20mg,EverCare,Ibuprofen,vitamin,RAW-00384,12/05/2025,06/04/2028,50,414.13,Yes
+Atorvastatin 650mg,EverCare,Atorvastatin, ANTIBIOTIC,RAW-00385,2026/03/31,2026/12/14,5,452.82,TRUE
+amoxicillin 10mg, PharmaCare ,Amoxicillin,analgesic,RAW-00386,05/01/2026,not-a-date,0,844.64,Yes
+omeprazole 500mg,EverCare,Omeprazole,Antacid,RAW-00387,2026-08-21,,120,477.98,TRUE
+ibuprofen 20mg,primeHEALTH,Ibuprofen,analgesic,RAW-00388,19-09-2026,,120,750.55,y
+ibuprofen 20mg,primeHEALTH,Ibuprofen,analgesic,RAW-00388,19-09-2026,,120,750.55,y
+azITHROMYCIN 10mg,mediONE,Azithromycin, ANTIBIOTIC,RAW-00389,2025/11/18,2026/12/09,0,752.67,Yes
+ PARACETAMOL  500mg,EverCare,Paracetamol,vitamin,RAW-00390,2025-06-04,2027/04/26,300,169.22,y
+amoxicillin 10mg,EverCare,Amoxicillin,vitamin,RAW-00391,19-09-2025,30/03/2027,300,150.78,TRUE
+metformin 650mg, PharmaCare ,Metformin,vitamin,RAW-00392,2025/11/15,"Jul 20, 2028",50,511.2,TRUE
+amoxicillin 10mg,novaLIFE,Amoxicillin,analgesic,RAW-00393,29-08-2025,2026-10-11,300,-10,no
+ibuprofen 650mg, PharmaCare ,Ibuprofen,analgesic,RAW-00394,2026-11-08,16-09-2028,300,834.07,False
+amoxicillin 500mg, PharmaCare ,Amoxicillin,analgesic,RAW-00395,12-07-2026,29/05/2028,50,365.82,False
+Paracetamol 10mg,mediONE,Paracetamol,analgesic,RAW-00396,19-04-2025,2027/01/16,0,522.89,TRUE
+levothyroxine 10mg,primeHEALTH,Levothyroxine,analgesic,RAW-00397,30-09-2025,11/02/2027,300,574.16,y
+paracetamol 650mg,primeHEALTH,Paracetamol,vitamin,RAW-00398,2025/05/27,2027/09/10,5,661.1,y
+metformin 250mg,mediONE,Metformin,vitamin,RAW-00399,17-04-2026,"Dec 24, 2028",50,518.58,Yes
+Cetirizine 20mg, PharmaCare ,Cetirizine, ANTIBIOTIC,RAW-00400,12/09/2025,21/02/2027,5,590.5,Yes
+  Ibuprofen 10mg,novaLIFE,Ibuprofen,Antacid,RAW-00401,2026/01/03,2028-05-22,120,319.99,Yes
+diclofenac 650mg, PharmaCare ,Diclofenac,Antacid,RAW-00402,10/06/2026,"Jul 03, 2028",120,738.17,Yes
+ PARACETAMOL  250mg,primeHEALTH,Paracetamol,vitamin,RAW-00403,2026-03-27,11-03-2027,-5,109.04,TRUE
+ibuprofen 20mg,mediONE,Ibuprofen,vitamin,RAW-00404,2026/04/28,29-03-2028,300,135.8,y
+paracetamol 650mg,mediONE,Paracetamol,analgesic,RAW-00405,"Jun 09, 2026",,300,423.82,TRUE
+losartan 650mg,mediONE,Losartan,Antacid,RAW-00406,"Aug 12, 2026",,120,348.82,y
+metformin 250mg,novaLIFE,Metformin,Antacid,RAW-00407,"May 24, 2026",2028/01/22,0,830.82,False
+azITHROMYCIN 500mg,novaLIFE,Azithromycin,analgesic,RAW-00408,12-11-2026,06-10-2027,5,880.94,False
+levothyroxine 250mg,primeHEALTH,Levothyroxine, ANTIBIOTIC,RAW-00409,"May 11, 2025",29/05/2027,120,88.14,no
+Atorvastatin 500mg,EverCare,Atorvastatin, ANTIBIOTIC,RAW-00410,20/09/2025,21-06-2028,5,133.33,TRUE
+azITHROMYCIN 20mg,EverCare,Azithromycin,analgesic,RAW-00411,15/07/2026,07/12/2028,300,292.57,TRUE
+pantoprazole 500mg, PharmaCare ,Pantoprazole, ANTIBIOTIC,RAW-00412,2026-10-31,"Dec 08, 2027",50,177.26,y
+Atorvastatin 650mg,primeHEALTH,Atorvastatin, ANTIBIOTIC,RAW-00413,2025/04/29,12/06/2028,0,622.45,y
+omeprazole 650mg,mediONE,Omeprazole,Antacid,RAW-00414,"May 26, 2026","Feb 26, 2028",5,373.64,no
+azITHROMYCIN 500mg,novaLIFE,Azithromycin,vitamin,RAW-00415,05/05/2026,,120,446.05,False
+Cetirizine 250mg,mediONE,Cetirizine,analgesic,RAW-00416,"Nov 06, 2025",2027/11/18,300,477.46,False
+pantoprazole 250mg, PharmaCare ,Pantoprazole,Antacid,RAW-00417,"Mar 24, 2026",2027-11-20,300,866.71,False
+levothyroxine 650mg,primeHEALTH,Levothyroxine,vitamin,RAW-00418,2026-02-11,17-12-2027,0,814.27,y
+ PARACETAMOL  500mg, PharmaCare ,Paracetamol,vitamin,RAW-00419,2025-05-20,08-12-2027,5,807.99,TRUE
+amoxicillin 500mg,EverCare,Amoxicillin, ANTIBIOTIC,RAW-00420,"Jul 27, 2026",not-a-date,50,639.48,y
+Cetirizine 250mg,primeHEALTH,Cetirizine,Antacid,RAW-00421,09-06-2026,12/05/2028,5,643.72,False
+  Ibuprofen 500mg,primeHEALTH,Ibuprofen,analgesic,RAW-00422,2026/08/02,2027-05-06,50,abc,False
+ibuprofen 500mg,EverCare,Ibuprofen, ANTIBIOTIC,RAW-00423,2025-07-31,2028-01-06,0,497.13,no
+Paracetamol 250mg,mediONE,Paracetamol,analgesic,RAW-00424,2025-12-08,,300,275.61,False
+Paracetamol 500mg,EverCare,Paracetamol,Antacid,RAW-00425,2026-02-12,2028/09/18,300,415.25,Yes
+diclofenac 650mg,mediONE,Diclofenac,Antacid,RAW-00426,04-01-2026,2027-11-03,300,429.03,y
+Cetirizine 20mg,EverCare,Cetirizine,Antacid,RAW-00427,"Apr 30, 2026",2028-06-28,300,440.46,y
+pantoprazole 650mg,primeHEALTH,Pantoprazole,vitamin,RAW-00428,10/03/2026,10-07-2028,300,472.54,y
+ibuprofen 650mg, PharmaCare ,Ibuprofen,vitamin,RAW-00429,"May 16, 2026",,-5,114.95,Yes
+amoxicillin 650mg,novaLIFE,Amoxicillin,Antacid,RAW-00430,2025-05-06,2027-05-16,50,70.37,Yes
+losartan 650mg,primeHEALTH,Losartan,vitamin,RAW-00431,2025-12-16,2028/05/15,5,752.1,no
+omeprazole 500mg,EverCare,Omeprazole,Antacid,RAW-00432,2025/08/16,12-04-2028,120,59.86,TRUE
+metformin 20mg,mediONE,Metformin,Antacid,RAW-00433,"Nov 11, 2026",11-09-2028,50,142.88,y
+pantoprazole 500mg,mediONE,Pantoprazole,Antacid,RAW-00434,"Apr 25, 2025",2027/04/20,50,289.9,Yes
+omeprazole 500mg, PharmaCare ,Omeprazole,analgesic,RAW-00435,"Nov 15, 2025",16/08/2027,5,708.6,y
+paracetamol 10mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-00436,06/07/2025,"Sep 24, 2027",300,301.33,Yes
+omeprazole 10mg,mediONE,Omeprazole,Antacid,RAW-00437,"Jun 14, 2025",not-a-date,0,538.92,Yes
+ PARACETAMOL  20mg,novaLIFE,Paracetamol,Antacid,RAW-00438,"Jan 15, 2026",,5,181.37,Yes
+  Ibuprofen 500mg,novaLIFE,Ibuprofen,Antacid,RAW-00439,22/06/2026,2026/10/26,0,321.78,TRUE
+Atorvastatin 500mg,mediONE,Atorvastatin,vitamin,RAW-00440,2026-06-08,,50,55.15,Yes
+Cetirizine 250mg, PharmaCare ,Cetirizine,analgesic,RAW-00441,"Sep 03, 2026",2027/04/12,120,288.07,y
+Paracetamol 250mg, PharmaCare ,Paracetamol,Antacid,RAW-00442,08-08-2025,not-a-date,120,853.23,False
+Paracetamol 650mg,novaLIFE,Paracetamol,Antacid,RAW-00443,2026/01/02,2026-11-10,50,762.73,y
+Paracetamol 20mg,primeHEALTH,Paracetamol,vitamin,RAW-00444,17/08/2026,2028-10-11,0,484.14,y
+ibuprofen 20mg,EverCare,Ibuprofen,Antacid,RAW-00445,2026/06/21,2027-11-08,300,882.38,no
+Paracetamol 250mg, PharmaCare ,Paracetamol,Antacid,RAW-00446,"Apr 22, 2025",2027/02/05,50,741.6,Yes
+Atorvastatin 250mg,mediONE,Atorvastatin, ANTIBIOTIC,RAW-00447,07/11/2025,2028-08-01,5,813.9,False
+metformin 650mg,novaLIFE,Metformin,vitamin,RAW-00448,27-10-2025,11/01/2028,50,716.97,Yes
+Atorvastatin 250mg,EverCare,Atorvastatin,Antacid,RAW-00449,2025-06-26,18-02-2027,300,10.75,TRUE
+pantoprazole 250mg, PharmaCare ,Pantoprazole, ANTIBIOTIC,RAW-00450,"Apr 04, 2026","Jun 06, 2028",120,397.32,no
+ibuprofen 20mg,mediONE,Ibuprofen, ANTIBIOTIC,RAW-00451,"Nov 02, 2025","Oct 14, 2027",5,73.85,False
+Paracetamol 250mg,primeHEALTH,Paracetamol,vitamin,RAW-00452,2026/07/13,"Dec 10, 2027",300,564.69,False
+Cetirizine 650mg,EverCare,Cetirizine,Antacid,RAW-00453,2026-04-13,2028-06-21,5,249.63,Yes
+Atorvastatin 10mg,novaLIFE,Atorvastatin,vitamin,RAW-00454,2025/11/18,not-a-date,0,660.85,Yes
+metformin 20mg,mediONE,Metformin,Antacid,RAW-00455,2026/09/01,2028-07-17,300,288.12,Yes
+omeprazole 10mg,EverCare,Omeprazole,Antacid,RAW-00456,2025/06/24,20-05-2028,50,41.44,TRUE
+paracetamol 10mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-00457,2026/06/10,13-08-2028,300,abc,Yes
+pantoprazole 650mg,EverCare,Pantoprazole, ANTIBIOTIC,RAW-00458,"Mar 17, 2026",25-07-2027,0,547.4,TRUE
+diclofenac 500mg,mediONE,Diclofenac, ANTIBIOTIC,RAW-00459,2026/03/08,"Jun 09, 2027",300,315.13,no
+pantoprazole 10mg,novaLIFE,Pantoprazole,analgesic,RAW-00460,04-10-2025,"Jun 11, 2027",5,663.58,Yes
+paracetamol 500mg,primeHEALTH,Paracetamol,vitamin,RAW-00461,12-08-2025,"Aug 15, 2027",300,618.32,no
+metformin 10mg,mediONE,Metformin,analgesic,RAW-00462,2026/11/18,"Jan 04, 2029",50,617.76,TRUE
+pantoprazole 10mg, PharmaCare ,Pantoprazole, ANTIBIOTIC,RAW-00463,2026/02/24,2027-07-11,300,698.1,TRUE
+losartan 500mg,primeHEALTH,Losartan,Antacid,RAW-00464,14/01/2026,2028-08-29,0,477.49,TRUE
+  Ibuprofen 500mg,EverCare,Ibuprofen,analgesic,RAW-00465,2026-10-27,,300,753.56,Yes
+pantoprazole 20mg,novaLIFE,Pantoprazole,Antacid,RAW-00466,"Jul 20, 2026",2028/12/01,5,629.13,Yes
+losartan 10mg,primeHEALTH,Losartan,Antacid,RAW-00467,2026-02-20,18-09-2028,0,65.52,TRUE
+pantoprazole 650mg,EverCare,Pantoprazole,vitamin,RAW-00468,01/06/2026,26/02/2028,5,106.5,y
+losartan 250mg,mediONE,Losartan,vitamin,RAW-00469,04/09/2025,2027-01-24,300,701.74,Yes
+levothyroxine 250mg,primeHEALTH,Levothyroxine,vitamin,RAW-00470,"Oct 27, 2025",26-09-2028,300,,False
+pantoprazole 250mg,novaLIFE,Pantoprazole,vitamin,RAW-00471,2025-05-26,"Nov 08, 2027",300,329.44,Yes
+amoxicillin 20mg,mediONE,Amoxicillin,vitamin,RAW-00472,17/12/2025,not-a-date,50,167.19,TRUE
+azITHROMYCIN 10mg, PharmaCare ,Azithromycin,analgesic,RAW-00473,2026/08/13,"Oct 13, 2027",120,134.55,no
+omeprazole 10mg,novaLIFE,Omeprazole,analgesic,RAW-00474,27-09-2026,30-07-2028,120,24.61,Yes
+Cetirizine 250mg,mediONE,Cetirizine,analgesic,RAW-00475,28/04/2026,2028/08/24,300,525.62,False
+losartan 250mg,mediONE,Losartan,Antacid,RAW-00476,2025-08-05,2028-07-05,5,,False
+Atorvastatin 500mg,primeHEALTH,Atorvastatin,Antacid,RAW-00477,"Sep 26, 2026",2027-01-27,300,725.96,TRUE
+ PARACETAMOL  20mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-00478,"May 21, 2025",13/02/2029,300,66.27,no
+azITHROMYCIN 650mg,primeHEALTH,Azithromycin, ANTIBIOTIC,RAW-00479,2025-05-13,2027/06/17,0,572.65,False
+ PARACETAMOL  250mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-00480,23/11/2026,2027/01/10,120,715.09,no
+losartan 650mg,EverCare,Losartan,analgesic,RAW-00481,13-06-2025,12/06/2027,0,648.31,TRUE
+Cetirizine 250mg,EverCare,Cetirizine, ANTIBIOTIC,RAW-00482,"May 08, 2025",2027/02/08,300,687.4,no
+  Ibuprofen 250mg,mediONE,Ibuprofen,analgesic,RAW-00483,16-05-2026,not-a-date,120,152.19,TRUE
+ibuprofen 10mg,mediONE,Ibuprofen,vitamin,RAW-00484,2026/03/18,"Jan 12, 2029",0,166.54,Yes
+ PARACETAMOL  500mg, PharmaCare ,Paracetamol,analgesic,RAW-00485,01/09/2025,"Sep 09, 2027",50,108.02,False
+ PARACETAMOL  500mg, PharmaCare ,Paracetamol,analgesic,RAW-00485,01/09/2025,"Sep 09, 2027",50,108.02,False
+pantoprazole 500mg,EverCare,Pantoprazole,vitamin,RAW-00486,11/11/2025,"Dec 25, 2026",0,139.0,False
+amoxicillin 500mg,EverCare,Amoxicillin,analgesic,RAW-00487,19-08-2025,19-07-2028,5,38.56,no
+ PARACETAMOL  10mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-00488,2025/08/18,27-11-2028,50,712.7,y
+pantoprazole 500mg,novaLIFE,Pantoprazole,analgesic,RAW-00489,"Sep 03, 2026","Mar 28, 2028",5,754.92,no
+ibuprofen 650mg,primeHEALTH,Ibuprofen,analgesic,RAW-00490,"Sep 12, 2025",07/06/2028,0,49.36,y
+Cetirizine 10mg, PharmaCare ,Cetirizine, ANTIBIOTIC,RAW-00491,22-08-2026,2027-06-14,0,371.89,TRUE
+ibuprofen 250mg,primeHEALTH,Ibuprofen,vitamin,RAW-00492,14/11/2026,19/08/2027,300,31.73,False
+Paracetamol 650mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-00493,2025-08-12,2026-10-12,50,273.97,y
+levothyroxine 650mg,mediONE,Levothyroxine,Antacid,RAW-00494,05-10-2026,31-08-2028,0,424.16,no
+losartan 20mg,primeHEALTH,Losartan, ANTIBIOTIC,RAW-00495,23/09/2026,11/12/2028,50,111.07,TRUE
+amoxicillin 650mg,mediONE,Amoxicillin,vitamin,RAW-00496,2025/07/03,2027-07-21,50,456.29,y
+levothyroxine 650mg, PharmaCare ,Levothyroxine,Antacid,RAW-00497,2025-08-25,2029-01-07,120,357.71,Yes
+Paracetamol 650mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-00498,"Aug 08, 2026",02/03/2028,300,30.19,TRUE
+Cetirizine 10mg,novaLIFE,Cetirizine,vitamin,RAW-00499,2026/11/09,2026-12-14,5,472.46,TRUE
+losartan 650mg,novaLIFE,Losartan, ANTIBIOTIC,RAW-00500,21-07-2025,2028/09/23,120,514.85,no
+omeprazole 650mg, PharmaCare ,Omeprazole,Antacid,RAW-00501,08/02/2026,28/11/2026,120,560.58,no
+pantoprazole 500mg,EverCare,Pantoprazole,analgesic,RAW-00502,18-06-2026,22-11-2026,120,174.2,TRUE
+Paracetamol 650mg, PharmaCare ,Paracetamol,vitamin,RAW-00503,28-08-2025,2027/03/26,0,454.48,no
+paracetamol 20mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-00504,2025/06/29,02-10-2028,50,681.2,False
+amoxicillin 250mg,primeHEALTH,Amoxicillin,Antacid,RAW-00505,2025-07-28,2027/03/02,0,758.38,TRUE
+paracetamol 20mg,mediONE,Paracetamol,vitamin,RAW-00506,15/05/2026,26-05-2027,0,406.46,False
+amoxicillin 20mg,novaLIFE,Amoxicillin,Antacid,RAW-00507,25-06-2025,23-08-2028,120,341.82,TRUE
+omeprazole 20mg,primeHEALTH,Omeprazole,vitamin,RAW-00508,02/09/2026,"Jan 08, 2028",50,657.92,y
+Atorvastatin 250mg,primeHEALTH,Atorvastatin,analgesic,RAW-00509,2026-07-06,2028/02/09,0,535.7,False
+losartan 650mg,novaLIFE,Losartan,vitamin,RAW-00510,2025-10-02,2028/01/27,5,750.73,TRUE
+pantoprazole 20mg,primeHEALTH,Pantoprazole,analgesic,RAW-00511,23-01-2026,"Nov 06, 2028",0,277.15,False
+Paracetamol 10mg,novaLIFE,Paracetamol,vitamin,RAW-00512,2026/03/25,,120,69.39,False
+pantoprazole 650mg, PharmaCare ,Pantoprazole,analgesic,RAW-00513,31/07/2025,2029-01-25,300,abc,TRUE
+omeprazole 500mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-00514,30/11/2025,17-07-2027,50,269.58,Yes
+Atorvastatin 500mg, PharmaCare ,Atorvastatin,analgesic,RAW-00515,23/05/2025,30-08-2027,50,526.24,y
+  Ibuprofen 650mg,EverCare,Ibuprofen,analgesic,RAW-00516,"Jul 22, 2025",2027-03-26,300,177.69,False
+levothyroxine 250mg,EverCare,Levothyroxine,Antacid,RAW-00517,03/08/2026,"Oct 28, 2026",50,403.32,TRUE
+paracetamol 250mg,mediONE,Paracetamol,vitamin,RAW-00518,2026-04-17,20/09/2028,50,125.89,Yes
+paracetamol 10mg,novaLIFE,Paracetamol,analgesic,RAW-00519,2025-09-15,,300,427.48,TRUE
+losartan 250mg,mediONE,Losartan, ANTIBIOTIC,RAW-00520,24-08-2026,18/06/2028,5,322.86,y
+amoxicillin 650mg,mediONE,Amoxicillin, ANTIBIOTIC,RAW-00521,19/06/2026,2028/12/18,300,739.43,TRUE
+Paracetamol 20mg,primeHEALTH,Paracetamol,analgesic,RAW-00522,26/11/2026,20/01/2027,120,534.55,TRUE
+Cetirizine 10mg, PharmaCare ,Cetirizine,vitamin,RAW-00523,25-04-2026,2027-12-02,50,108.18,TRUE
+metformin 250mg,primeHEALTH,Metformin, ANTIBIOTIC,RAW-00524,2026/09/07,"Feb 06, 2027",300,621.47,False
+  Ibuprofen 10mg,primeHEALTH,Ibuprofen,analgesic,RAW-00525,"May 21, 2026","Jan 09, 2029",50,898.86,False
+metformin 250mg,novaLIFE,Metformin, ANTIBIOTIC,RAW-00526,2026/07/31,2027/11/25,5,877.93,False
+ PARACETAMOL  500mg,primeHEALTH,Paracetamol,vitamin,RAW-00527,2025/09/22,2027/07/23,120,603.34,TRUE
+Paracetamol 10mg,mediONE,Paracetamol,analgesic,RAW-00528,"Aug 12, 2026","Feb 24, 2028",5,,Yes
+Paracetamol 10mg,primeHEALTH,Paracetamol,vitamin,RAW-00529,31/12/2025,2028/07/08,0,472.75,TRUE
+losartan 10mg,mediONE,Losartan,vitamin,RAW-00530,2025-07-16,18-04-2028,300,857.8,False
+omeprazole 650mg,primeHEALTH,Omeprazole, ANTIBIOTIC,RAW-00531,10-11-2025,2026-11-16,50,156.09,False
+omeprazole 250mg, PharmaCare ,Omeprazole,analgesic,RAW-00532,"Apr 27, 2025",2028/08/16,300,510.41,TRUE
+omeprazole 20mg,novaLIFE,Omeprazole,Antacid,RAW-00533,2025/11/09,07-10-2027,0,124.1,Yes
+diclofenac 650mg, PharmaCare ,Diclofenac, ANTIBIOTIC,RAW-00534,06/11/2025,not-a-date,50,60.24,TRUE
+Atorvastatin 250mg,primeHEALTH,Atorvastatin,vitamin,RAW-00535,24-09-2026,05-02-2027,300,420.21,Yes
+azITHROMYCIN 10mg, PharmaCare ,Azithromycin,Antacid,RAW-00536,"Nov 08, 2026",2027/11/01,300,444.64,y
+diclofenac 650mg,novaLIFE,Diclofenac,Antacid,RAW-00537,2026-06-13,"Oct 18, 2027",0,486.89,TRUE
+Atorvastatin 10mg,EverCare,Atorvastatin,vitamin,RAW-00538,"Apr 13, 2026",2027/01/13,50,514.12,no
+amoxicillin 250mg,EverCare,Amoxicillin,vitamin,RAW-00539,2026/01/25,"Aug 14, 2027",50,368.05,no
+levothyroxine 250mg,EverCare,Levothyroxine,vitamin,RAW-00540,2025/06/20,"May 23, 2028",120,577.75,Yes
+metformin 500mg,mediONE,Metformin, ANTIBIOTIC,RAW-00541,"Nov 22, 2025",14/06/2027,50,375.13,TRUE
+pantoprazole 650mg,novaLIFE,Pantoprazole,vitamin,RAW-00542,"Jun 19, 2026",17/06/2028,0,34.66,y
+Cetirizine 10mg,EverCare,Cetirizine, ANTIBIOTIC,RAW-00543,2026-10-24,17/07/2027,-5,257.22,False
+diclofenac 250mg,novaLIFE,Diclofenac,analgesic,RAW-00544,"Oct 05, 2026",04-01-2027,0,372.24,no
+ibuprofen 250mg,novaLIFE,Ibuprofen,vitamin,RAW-00545,2025-04-25,2027/02/11,300,839.08,no
+Atorvastatin 250mg,mediONE,Atorvastatin, ANTIBIOTIC,RAW-00546,14/01/2026,"May 31, 2028",5,204.03,TRUE
+omeprazole 10mg, PharmaCare ,Omeprazole,Antacid,RAW-00547,15/03/2026,"Dec 07, 2026",0,387.17,TRUE
+omeprazole 650mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-00548,19-01-2026,,300,668.11,y
+Cetirizine 650mg,primeHEALTH,Cetirizine,Antacid,RAW-00549,24-11-2025,2028-09-11,5,355.74,Yes
+levothyroxine 500mg,mediONE,Levothyroxine,vitamin,RAW-00550,"Jan 30, 2026","Mar 24, 2027",120,253.89,False
+levothyroxine 650mg,EverCare,Levothyroxine,Antacid,RAW-00551,"Sep 24, 2025",2029-01-27,50,323.15,Yes
+diclofenac 250mg,EverCare,Diclofenac,analgesic,RAW-00552,2026-05-26,29/12/2028,-5,281.94,no
+ibuprofen 20mg, PharmaCare ,Ibuprofen,Antacid,RAW-00553,20/07/2026,"Sep 12, 2028",50,787.42,y
+pantoprazole 650mg, PharmaCare ,Pantoprazole,analgesic,RAW-00554,2026-02-15,09-12-2027,120,797.06,y
+losartan 20mg,EverCare,Losartan,Antacid,RAW-00555,10/04/2026,27/01/2028,5,560.02,Yes
+amoxicillin 500mg,primeHEALTH,Amoxicillin,analgesic,RAW-00556,29/04/2025,not-a-date,120,836.17,no
+ibuprofen 650mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-00557,"Feb 09, 2026",06/11/2027,5,895.73,no
+Cetirizine 500mg,primeHEALTH,Cetirizine,analgesic,RAW-00558,2026-11-01,06/07/2027,5,619.0,False
+Paracetamol 650mg,mediONE,Paracetamol,analgesic,RAW-00559,19-10-2025,"Oct 10, 2028",300,94.8,no
+omeprazole 650mg,novaLIFE,Omeprazole, ANTIBIOTIC,RAW-00560,2026/10/15,,120,361.28,Yes
+Atorvastatin 500mg,primeHEALTH,Atorvastatin, ANTIBIOTIC,RAW-00561,09-03-2026,27-02-2028,5,642.13,Yes
+amoxicillin 250mg,EverCare,Amoxicillin,Antacid,RAW-00562,2026/07/23,11-02-2029,120,790.47,TRUE
+Cetirizine 500mg, PharmaCare ,Cetirizine, ANTIBIOTIC,RAW-00563,2026-01-11,26/02/2028,120,142.27,False
+  Ibuprofen 500mg, PharmaCare ,Ibuprofen,analgesic,RAW-00564,09-08-2025,2028-02-29,300,448.76,Yes
+ibuprofen 650mg,EverCare,Ibuprofen,analgesic,RAW-00565,2026/05/30,2028/11/16,300,531.25,y
+Paracetamol 10mg,mediONE,Paracetamol,vitamin,RAW-00566,13-09-2026,2028-03-04,0,883.39,y
+levothyroxine 250mg,EverCare,Levothyroxine,analgesic,RAW-00567,03-01-2026,"Jan 02, 2027",120,860.13,Yes
+losartan 20mg,mediONE,Losartan,analgesic,RAW-00568,2025/08/24,2028/10/29,0,261.83,y
+Cetirizine 250mg,novaLIFE,Cetirizine, ANTIBIOTIC,RAW-00569,2025-10-18,"Jun 13, 2027",5,703.75,TRUE
+omeprazole 10mg,primeHEALTH,Omeprazole,vitamin,RAW-00570,"Jan 17, 2026",19/06/2028,0,466.26,False
+  Ibuprofen 20mg,primeHEALTH,Ibuprofen,analgesic,RAW-00571,2025-09-23,not-a-date,50,396.35,y
+amoxicillin 10mg,novaLIFE,Amoxicillin,vitamin,RAW-00572,"Apr 15, 2026",10/10/2028,300,476.96,Yes
+levothyroxine 10mg,EverCare,Levothyroxine,analgesic,RAW-00573,2026-01-27,18-02-2027,300,516.0,y
+ PARACETAMOL  20mg,EverCare,Paracetamol,analgesic,RAW-00574,2025-09-21,2028/01/29,50,82.77,False
+Paracetamol 500mg,primeHEALTH,Paracetamol,Antacid,RAW-00575,24-10-2025,,50,654.44,no
+ibuprofen 500mg,primeHEALTH,Ibuprofen,analgesic,RAW-00576,2026-09-11,20-06-2028,0,25.94,no
+losartan 10mg,novaLIFE,Losartan,vitamin,RAW-00577,16-08-2025,2028/08/14,50,876.79,Yes
+Paracetamol 500mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-00578,"Nov 16, 2026",2029-01-23,5,196.21,y
+ibuprofen 250mg,primeHEALTH,Ibuprofen,vitamin,RAW-00579,"Jan 26, 2026","Mar 11, 2027",0,145.66,Yes
+pantoprazole 10mg,primeHEALTH,Pantoprazole,vitamin,RAW-00580,"Mar 27, 2026","May 16, 2028",0,764.39,y
+Atorvastatin 20mg,primeHEALTH,Atorvastatin, ANTIBIOTIC,RAW-00581,2026-02-06,,300,554.23,y
+paracetamol 10mg,EverCare,Paracetamol,Antacid,RAW-00582,"Apr 19, 2025",15-12-2026,120,114.08,False
+paracetamol 10mg,EverCare,Paracetamol,Antacid,RAW-00582,"Apr 19, 2025",15-12-2026,120,114.08,False
+paracetamol 500mg,novaLIFE,Paracetamol,vitamin,RAW-00583,09/02/2026,03-02-2028,300,819.07,TRUE
+azITHROMYCIN 10mg,mediONE,Azithromycin,vitamin,RAW-00584,30/09/2025,30-08-2028,5,261.39,no
+ibuprofen 500mg,mediONE,Ibuprofen,analgesic,RAW-00585,15-07-2025,not-a-date,120,196.4,TRUE
+amoxicillin 500mg,mediONE,Amoxicillin, ANTIBIOTIC,RAW-00586,"Jun 05, 2026",2028-03-09,50,559.63,TRUE
+amoxicillin 650mg,mediONE,Amoxicillin,vitamin,RAW-00587,"Oct 14, 2026",03-05-2028,300,102.69,Yes
+ PARACETAMOL  20mg, PharmaCare ,Paracetamol,Antacid,RAW-00588,"Aug 18, 2026",2026/11/22,0,820.78,y
+omeprazole 250mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-00589,"Jun 26, 2026",18/09/2027,5,380.02,TRUE
+  Ibuprofen 20mg, PharmaCare ,Ibuprofen,vitamin,RAW-00590,08/06/2026,not-a-date,120,601.85,no
+diclofenac 10mg,mediONE,Diclofenac,analgesic,RAW-00591,2025-10-03,2028/01/23,50,403.9,TRUE
+amoxicillin 10mg,EverCare,Amoxicillin,Antacid,RAW-00592,"Jun 15, 2026",2027-11-17,5,61.45,False
+levothyroxine 20mg, PharmaCare ,Levothyroxine,vitamin,RAW-00593,"Jan 23, 2026",28-08-2027,-5,479.73,no
+levothyroxine 20mg,primeHEALTH,Levothyroxine, ANTIBIOTIC,RAW-00594,2025/09/04,"Jan 19, 2029",50,488.32,y
+  Ibuprofen 500mg,EverCare,Ibuprofen,Antacid,RAW-00595,27/08/2026,2027/08/26,5,,TRUE
+azITHROMYCIN 10mg,mediONE,Azithromycin,analgesic,RAW-00596,2025-07-01,not-a-date,50,461.67,False
+  Ibuprofen 20mg,novaLIFE,Ibuprofen,Antacid,RAW-00597,2026/11/25,2027/06/09,300,218.12,no
+azITHROMYCIN 10mg,mediONE,Azithromycin, ANTIBIOTIC,RAW-00598,"Jun 16, 2025",26-01-2027,5,331.53,False
+ PARACETAMOL  250mg,EverCare,Paracetamol,vitamin,RAW-00599,28-09-2026,"Feb 21, 2027",0,478.37,y
+omeprazole 10mg,primeHEALTH,Omeprazole, ANTIBIOTIC,RAW-00600,2025/09/06,"Feb 24, 2028",5,441.44,y
+ PARACETAMOL  500mg,primeHEALTH,Paracetamol,analgesic,RAW-00601,2025-08-21,13/11/2028,50,115.7,TRUE
+Atorvastatin 650mg, PharmaCare ,Atorvastatin, ANTIBIOTIC,RAW-00602,2026/10/20,08-02-2027,50,442.47,False
+paracetamol 650mg,mediONE,Paracetamol,vitamin,RAW-00603,"Feb 13, 2026","Jan 26, 2029",-5,70.13,y
+  Ibuprofen 20mg,primeHEALTH,Ibuprofen,vitamin,RAW-00604,"Aug 24, 2025","Dec 19, 2028",300,133.28,no
+pantoprazole 650mg,mediONE,Pantoprazole,vitamin,RAW-00605,31-08-2026,2028/08/21,5,311.71,Yes
+pantoprazole 500mg,EverCare,Pantoprazole,analgesic,RAW-00606,2026/11/05,03-01-2029,0,85.79,y
+ibuprofen 10mg,EverCare,Ibuprofen,vitamin,RAW-00607,2025-07-04,2027/02/11,0,193.17,y
+Atorvastatin 650mg,novaLIFE,Atorvastatin,vitamin,RAW-00608,15-10-2025,2028-02-26,5,775.09,Yes
+ PARACETAMOL  250mg, PharmaCare ,Paracetamol,analgesic,RAW-00609,2025/05/25,07/03/2027,0,857.43,TRUE
+Paracetamol 250mg,mediONE,Paracetamol,analgesic,RAW-00610,02/10/2026,20-01-2027,50,848.0,no
+diclofenac 20mg,EverCare,Diclofenac,vitamin,RAW-00611,2026-04-02,2028/11/19,0,293.32,False
+paracetamol 10mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-00612,05-04-2026,30-10-2026,300,229.22,y
+Cetirizine 10mg, PharmaCare ,Cetirizine,vitamin,RAW-00613,2026/09/06,06/03/2028,5,886.92,False
+paracetamol 250mg,novaLIFE,Paracetamol,Antacid,RAW-00614,"Aug 12, 2025",07-07-2028,5,abc,TRUE
+pantoprazole 500mg, PharmaCare ,Pantoprazole,Antacid,RAW-00615,"Jun 26, 2025",2027/03/25,50,631.6,no
+Atorvastatin 20mg,novaLIFE,Atorvastatin,Antacid,RAW-00616,09/01/2026,26-09-2027,120,599.43,False
+Atorvastatin 650mg,primeHEALTH,Atorvastatin,vitamin,RAW-00617,"Nov 14, 2026",2027-02-24,0,608.71,y
+ PARACETAMOL  250mg,primeHEALTH,Paracetamol,Antacid,RAW-00618,"May 28, 2025",,120,324.17,no
+pantoprazole 250mg,novaLIFE,Pantoprazole, ANTIBIOTIC,RAW-00619,2026-07-26,"Apr 26, 2027",-5,684.99,y
+losartan 650mg, PharmaCare ,Losartan,analgesic,RAW-00620,18/04/2026,28-02-2028,120,639.2,False
+ PARACETAMOL  650mg, PharmaCare ,Paracetamol,analgesic,RAW-00621,2025/04/27,2027/04/03,300,546.65,no
+azITHROMYCIN 250mg,EverCare,Azithromycin,Antacid,RAW-00622,2026/07/23,16/05/2028,50,613.4,False
+paracetamol 10mg,primeHEALTH,Paracetamol,vitamin,RAW-00623,08-10-2026,"Sep 06, 2027",120,615.35,y
+diclofenac 250mg, PharmaCare ,Diclofenac,Antacid,RAW-00624,2026-04-15,,300,14.59,y
+diclofenac 250mg,mediONE,Diclofenac,analgesic,RAW-00625,"Apr 13, 2026",2027-12-18,5,286.62,False
+diclofenac 250mg,EverCare,Diclofenac, ANTIBIOTIC,RAW-00626,2025-12-23,2027-06-21,50,741.25,y
+Atorvastatin 10mg,mediONE,Atorvastatin, ANTIBIOTIC,RAW-00627,2026-08-25,2028-05-25,0,345.88,False
+paracetamol 650mg,primeHEALTH,Paracetamol,analgesic,RAW-00628,2025/09/14,,300,766.44,False
+ibuprofen 20mg,mediONE,Ibuprofen,vitamin,RAW-00629,2026/11/20,"Jan 29, 2028",300,589.32,TRUE
+Atorvastatin 500mg,EverCare,Atorvastatin, ANTIBIOTIC,RAW-00630,2026/08/12,not-a-date,0,758.29,TRUE
+amoxicillin 10mg,primeHEALTH,Amoxicillin,Antacid,RAW-00631,26-07-2025,09/01/2028,0,287.38,y
+levothyroxine 20mg, PharmaCare ,Levothyroxine,analgesic,RAW-00632,04/07/2026,2027/08/23,50,470.74,y
+pantoprazole 20mg,primeHEALTH,Pantoprazole,vitamin,RAW-00633,2026/10/06,29/04/2027,5,313.98,TRUE
+pantoprazole 20mg,mediONE,Pantoprazole,vitamin,RAW-00634,30/04/2025,02-07-2028,5,789.73,Yes
+losartan 500mg,primeHEALTH,Losartan, ANTIBIOTIC,RAW-00635,2026-04-09,17/05/2027,50,344.56,TRUE
+paracetamol 250mg,novaLIFE,Paracetamol,analgesic,RAW-00636,2025-11-29,,50,571.89,no
+ibuprofen 650mg, PharmaCare ,Ibuprofen,Antacid,RAW-00637,2026-06-05,06/07/2027,300,184.43,Yes
+pantoprazole 500mg,novaLIFE,Pantoprazole, ANTIBIOTIC,RAW-00638,2025/11/07,01-02-2027,50,338.98,y
+levothyroxine 10mg,primeHEALTH,Levothyroxine,Antacid,RAW-00639,25-09-2026,not-a-date,5,180.6,y
+Cetirizine 500mg,mediONE,Cetirizine,Antacid,RAW-00640,14/10/2026,03/06/2028,50,301.64,y
+Atorvastatin 10mg,EverCare,Atorvastatin,Antacid,RAW-00641,"Apr 30, 2026","Dec 22, 2028",300,462.67,y
+omeprazole 500mg,EverCare,Omeprazole,analgesic,RAW-00642,05/01/2026,"Apr 01, 2028",120,527.26,no
+levothyroxine 500mg,novaLIFE,Levothyroxine,Antacid,RAW-00643,2025/08/25,20/11/2027,120,842.59,Yes
+Paracetamol 250mg,primeHEALTH,Paracetamol,vitamin,RAW-00644,"Feb 01, 2026",06/10/2027,120,309.37,False
+amoxicillin 10mg,mediONE,Amoxicillin,Antacid,RAW-00645,2026/01/10,05/11/2026,50,329.59,y
+metformin 250mg,novaLIFE,Metformin,Antacid,RAW-00646,20-02-2026,2027-01-19,0,307.04,TRUE
+ibuprofen 20mg,novaLIFE,Ibuprofen,vitamin,RAW-00647,"Jul 12, 2026",2028/11/19,0,260.84,y
+diclofenac 250mg,primeHEALTH,Diclofenac, ANTIBIOTIC,RAW-00648,2025/08/04,28/11/2028,5,676.73,y
+diclofenac 20mg,primeHEALTH,Diclofenac, ANTIBIOTIC,RAW-00649,"Aug 08, 2025",26-01-2028,50,391.63,False
+pantoprazole 20mg,novaLIFE,Pantoprazole,Antacid,RAW-00650,31/10/2026,24/05/2028,0,596.37,False
+Cetirizine 10mg,novaLIFE,Cetirizine,vitamin,RAW-00651,"May 29, 2025",2028-06-03,0,146.79,no
+Cetirizine 250mg, PharmaCare ,Cetirizine,analgesic,RAW-00652,2025/06/01,2028-02-09,120,281.13,no
+paracetamol 20mg,EverCare,Paracetamol,analgesic,RAW-00653,"Jul 18, 2025",,120,217.41,Yes
+amoxicillin 20mg,mediONE,Amoxicillin,vitamin,RAW-00654,19/11/2026,"Dec 05, 2027",0,382.39,no
+pantoprazole 500mg,EverCare,Pantoprazole,vitamin,RAW-00655,17-01-2026,"Oct 06, 2028",300,532.87,no
+paracetamol 500mg,primeHEALTH,Paracetamol,vitamin,RAW-00656,"Aug 31, 2025",,5,820.17,y
+paracetamol 250mg, PharmaCare ,Paracetamol,vitamin,RAW-00657,09/02/2026,21-01-2028,50,742.85,no
+levothyroxine 20mg, PharmaCare ,Levothyroxine, ANTIBIOTIC,RAW-00658,14-09-2025,15/08/2028,0,851.66,y
+  Ibuprofen 250mg,novaLIFE,Ibuprofen,vitamin,RAW-00659,"Apr 22, 2026",2027/12/06,50,103.65,no
+  Ibuprofen 500mg,primeHEALTH,Ibuprofen,vitamin,RAW-00660,30-06-2025,,-5,611.3,False
+pantoprazole 500mg,primeHEALTH,Pantoprazole,vitamin,RAW-00661,2025-10-20,,5,676.32,Yes
+metformin 500mg, PharmaCare ,Metformin,Antacid,RAW-00662,2025-09-08,28-01-2029,5,550.22,y
+azITHROMYCIN 10mg, PharmaCare ,Azithromycin,analgesic,RAW-00663,2026/06/11,,50,328.7,no
+omeprazole 250mg,mediONE,Omeprazole,vitamin,RAW-00664,13/06/2025,2028-10-13,50,542.4,no
+amoxicillin 500mg,mediONE,Amoxicillin, ANTIBIOTIC,RAW-00665,2026-05-10,not-a-date,0,181.02,no
+azITHROMYCIN 500mg,primeHEALTH,Azithromycin,vitamin,RAW-00666,2026-10-16,29-01-2027,5,841.55,no
+ibuprofen 250mg,mediONE,Ibuprofen,Antacid,RAW-00667,2025/11/30,"Oct 26, 2026",0,418.31,TRUE
+paracetamol 250mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-00668,21-04-2026,2028/12/04,0,714.22,Yes
+Atorvastatin 650mg,mediONE,Atorvastatin,Antacid,RAW-00669,2025-10-29,08/12/2028,50,603.07,y
+levothyroxine 20mg,mediONE,Levothyroxine,Antacid,RAW-00670,28/08/2025,27/07/2028,0,558.55,False
+diclofenac 500mg,mediONE,Diclofenac, ANTIBIOTIC,RAW-00671,2026/09/10,,50,344.42,False
+azITHROMYCIN 650mg,mediONE,Azithromycin, ANTIBIOTIC,RAW-00672,16-07-2026,2028-07-31,120,266.73,TRUE
+ibuprofen 500mg, PharmaCare ,Ibuprofen,vitamin,RAW-00673,2025/05/27,,5,629.69,TRUE
+Paracetamol 10mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-00674,2026-11-24,,5,892.89,no
+Atorvastatin 20mg,primeHEALTH,Atorvastatin, ANTIBIOTIC,RAW-00675,2026/05/05,"Dec 30, 2026",50,185.81,no
+  Ibuprofen 650mg,primeHEALTH,Ibuprofen,vitamin,RAW-00676,19/04/2025,22/07/2028,120,875.57,False
+omeprazole 10mg,primeHEALTH,Omeprazole,analgesic,RAW-00677,01-07-2025,28/12/2027,120,abc,y
+metformin 500mg,primeHEALTH,Metformin,analgesic,RAW-00678,13-05-2025,"Jul 01, 2027",120,510.31,no
+azITHROMYCIN 10mg,primeHEALTH,Azithromycin,vitamin,RAW-00679,"May 14, 2026",2027-04-23,-5,655.56,False
+azITHROMYCIN 10mg,primeHEALTH,Azithromycin,vitamin,RAW-00679,"May 14, 2026",2027-04-23,-5,655.56,False
+azITHROMYCIN 650mg,EverCare,Azithromycin, ANTIBIOTIC,RAW-00680,02/11/2025,2028/07/28,0,120.78,False
+  Ibuprofen 650mg, PharmaCare ,Ibuprofen,vitamin,RAW-00681,2025-06-27,22-07-2028,120,664.74,TRUE
+losartan 250mg, PharmaCare ,Losartan,analgesic,RAW-00682,2026-07-02,20/01/2028,300,599.72,Yes
+losartan 10mg,novaLIFE,Losartan,vitamin,RAW-00683,2025/10/19,2027/01/01,120,389.92,TRUE
+azITHROMYCIN 10mg, PharmaCare ,Azithromycin,vitamin,RAW-00684,31-08-2026,not-a-date,50,249.43,Yes
+Paracetamol 10mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-00685,29/11/2026,not-a-date,120,592.52,TRUE
+Paracetamol 500mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-00686,12-05-2026,2028-03-08,5,62.49,False
+omeprazole 20mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-00687,"Aug 11, 2026",2027-03-30,120,67.19,False
+losartan 250mg,mediONE,Losartan,analgesic,RAW-00688,21/11/2026,,0,712.39,y
+diclofenac 250mg,novaLIFE,Diclofenac,Antacid,RAW-00689,11-11-2025,28-11-2028,120,547.89,TRUE
+pantoprazole 500mg,mediONE,Pantoprazole,vitamin,RAW-00690,"Nov 26, 2025",2027/11/02,50,727.58,no
+paracetamol 20mg,EverCare,Paracetamol,vitamin,RAW-00691,28/07/2026,24/07/2027,300,784.17,Yes
+losartan 650mg,EverCare,Losartan,analgesic,RAW-00692,13-11-2026,26-11-2026,5,366.15,False
+levothyroxine 10mg,EverCare,Levothyroxine,analgesic,RAW-00693,20/08/2026,2027/08/07,5,789.85,False
+diclofenac 250mg,EverCare,Diclofenac, ANTIBIOTIC,RAW-00694,26/01/2026,"Apr 24, 2028",120,439.13,no
+Paracetamol 250mg, PharmaCare ,Paracetamol,Antacid,RAW-00695,"Aug 14, 2026",2028-10-12,50,692.01,Yes
+losartan 500mg,EverCare,Losartan,analgesic,RAW-00696,01-06-2025,2028-02-26,50,839.28,False
+levothyroxine 10mg,novaLIFE,Levothyroxine, ANTIBIOTIC,RAW-00697,2025-05-04,01/01/2028,0,109.13,y
+amoxicillin 500mg,primeHEALTH,Amoxicillin,Antacid,RAW-00698,14-01-2026,2028-05-23,300,763.94,no
+metformin 20mg,novaLIFE,Metformin, ANTIBIOTIC,RAW-00699,"Apr 17, 2026",not-a-date,-5,291.17,False
+Paracetamol 20mg,novaLIFE,Paracetamol,vitamin,RAW-00700,13/02/2026,2028-08-22,50,622.85,False
+  Ibuprofen 10mg, PharmaCare ,Ibuprofen,analgesic,RAW-00701,01/10/2026,17/09/2027,5,841.65,False
+azITHROMYCIN 10mg,primeHEALTH,Azithromycin,Antacid,RAW-00702,"Jan 28, 2026",16/08/2028,300,385.97,False
+ PARACETAMOL  20mg,mediONE,Paracetamol,Antacid,RAW-00703,"Feb 14, 2026",2027/04/28,5,714.24,no
+Atorvastatin 500mg,EverCare,Atorvastatin,analgesic,RAW-00704,04/09/2025,05/08/2027,5,18.13,False
+Cetirizine 500mg,EverCare,Cetirizine,Antacid,RAW-00705,2026/10/04,not-a-date,5,114.44,False
+Paracetamol 10mg, PharmaCare ,Paracetamol,vitamin,RAW-00706,2026-03-25,,120,540.58,False
+pantoprazole 10mg,EverCare,Pantoprazole, ANTIBIOTIC,RAW-00707,2026-02-22,09-01-2028,-5,118.63,y
+Atorvastatin 20mg,primeHEALTH,Atorvastatin,Antacid,RAW-00708,2025/07/27,2028-11-12,5,899.96,no
+ PARACETAMOL  650mg,EverCare,Paracetamol,vitamin,RAW-00709,2026-09-26,2029/01/02,0,737.54,y
+pantoprazole 20mg, PharmaCare ,Pantoprazole, ANTIBIOTIC,RAW-00710,2025-05-28,2028-12-28,5,808.87,y
+omeprazole 650mg,mediONE,Omeprazole,analgesic,RAW-00711,2026-07-28,,5,238.52,y
+  Ibuprofen 650mg,novaLIFE,Ibuprofen,vitamin,RAW-00712,22/05/2025,2028-08-14,0,472.3,y
+omeprazole 650mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-00713,2025-06-13,2027/10/06,5,599.73,no
+Paracetamol 650mg,primeHEALTH,Paracetamol,analgesic,RAW-00714,2026/04/24,2028/06/18,50,658.9,TRUE
+  Ibuprofen 10mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-00715,16-06-2026,04-01-2027,5,72.8,y
+losartan 20mg, PharmaCare ,Losartan,analgesic,RAW-00716,16-06-2026,17-03-2027,120,867.98,Yes
+metformin 250mg, PharmaCare ,Metformin,Antacid,RAW-00717,2025-05-18,2027-09-13,50,140.23,Yes
+Cetirizine 500mg,mediONE,Cetirizine,Antacid,RAW-00718,2025/11/08,2028-12-20,50,728.05,TRUE
+metformin 650mg,EverCare,Metformin,vitamin,RAW-00719,"Aug 21, 2026",03-04-2027,120,727.42,y
+Paracetamol 650mg,mediONE,Paracetamol,Antacid,RAW-00720,21/11/2026,10/10/2028,5,664.53,y
+Cetirizine 10mg, PharmaCare ,Cetirizine,Antacid,RAW-00721,2026-05-27,"Oct 08, 2027",50,473.33,TRUE
+Cetirizine 650mg,novaLIFE,Cetirizine,vitamin,RAW-00722,2026-08-30,28/12/2026,5,85.28,False
+losartan 20mg,mediONE,Losartan,vitamin,RAW-00723,2026/07/14,2028/03/21,120,-10,TRUE
+ibuprofen 20mg,EverCare,Ibuprofen,Antacid,RAW-00724,2026-10-18,2027/04/01,5,757.07,False
+omeprazole 10mg,mediONE,Omeprazole,Antacid,RAW-00725,09-06-2026,03-02-2027,5,767.19,False
+  Ibuprofen 650mg,EverCare,Ibuprofen,analgesic,RAW-00726,"Apr 26, 2026",,120,281.29,y
+pantoprazole 10mg, PharmaCare ,Pantoprazole,vitamin,RAW-00727,03-10-2026,"Jul 02, 2028",50,321.25,Yes
+ PARACETAMOL  10mg, PharmaCare ,Paracetamol,Antacid,RAW-00728,15/07/2025,2028/04/04,120,443.8,False
+Cetirizine 650mg,primeHEALTH,Cetirizine, ANTIBIOTIC,RAW-00729,28/01/2026,2027/04/15,0,594.09,TRUE
+azITHROMYCIN 10mg,novaLIFE,Azithromycin,analgesic,RAW-00730,25/11/2026,06/10/2028,50,361.15,no
+omeprazole 650mg,primeHEALTH,Omeprazole,vitamin,RAW-00731,01/08/2026,"Apr 26, 2028",5,690.31,Yes
+ PARACETAMOL  250mg,primeHEALTH,Paracetamol,analgesic,RAW-00732,"Jul 24, 2026",2028-03-06,5,748.55,False
+  Ibuprofen 650mg, PharmaCare ,Ibuprofen,Antacid,RAW-00733,2025-07-21,not-a-date,300,465.0,TRUE
+azITHROMYCIN 500mg,EverCare,Azithromycin, ANTIBIOTIC,RAW-00734,17/09/2025,2028-10-03,300,177.92,Yes
+Paracetamol 10mg,primeHEALTH,Paracetamol,vitamin,RAW-00735,2026/10/22,25/04/2027,300,779.27,TRUE
+azITHROMYCIN 500mg,novaLIFE,Azithromycin,Antacid,RAW-00736,"Apr 17, 2026",2028-02-13,0,249.63,no
+amoxicillin 250mg,EverCare,Amoxicillin,analgesic,RAW-00737,"May 28, 2026",,50,430.13,no
+  Ibuprofen 10mg,novaLIFE,Ibuprofen,Antacid,RAW-00738,2025/11/23,2027-02-02,300,125.97,y
+Atorvastatin 650mg,mediONE,Atorvastatin,analgesic,RAW-00739,2026/04/01,2027/05/14,0,670.9,no
+ibuprofen 10mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-00740,2026-08-21,,50,432.04,no
+ibuprofen 10mg,primeHEALTH,Ibuprofen,analgesic,RAW-00741,"May 16, 2025",2028/11/26,50,648.42,False
+metformin 20mg, PharmaCare ,Metformin,vitamin,RAW-00742,"Nov 08, 2026",18/07/2027,300,875.5,y
+pantoprazole 20mg, PharmaCare ,Pantoprazole,analgesic,RAW-00743,15/09/2026,2028/11/17,120,251.63,y
+ibuprofen 20mg,novaLIFE,Ibuprofen,Antacid,RAW-00744,2026/11/21,2028/12/28,300,768.7,Yes
+Paracetamol 500mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-00745,15/10/2026,2027-08-05,50,250.69,y
+ PARACETAMOL  250mg,EverCare,Paracetamol,Antacid,RAW-00746,10-12-2025,23-10-2027,300,128.91,Yes
+losartan 250mg,EverCare,Losartan,analgesic,RAW-00747,"Dec 01, 2025",24/07/2027,0,881.1,TRUE
+pantoprazole 20mg,primeHEALTH,Pantoprazole, ANTIBIOTIC,RAW-00748,"May 15, 2025",06/01/2028,5,728.88,no
+azITHROMYCIN 10mg, PharmaCare ,Azithromycin,vitamin,RAW-00749,18/11/2025,2028-02-13,120,777.49,TRUE
+paracetamol 650mg, PharmaCare ,Paracetamol,vitamin,RAW-00750,"Jun 17, 2026","Jan 25, 2029",5,74.12,Yes
+azITHROMYCIN 20mg,mediONE,Azithromycin,analgesic,RAW-00751,13/07/2026,2029-01-15,120,107.93,no
+diclofenac 250mg,mediONE,Diclofenac,Antacid,RAW-00752,2026-03-01,2028/07/14,-5,862.28,no
+Paracetamol 10mg,novaLIFE,Paracetamol,analgesic,RAW-00753,2025-05-03,23/01/2029,120,59.73,Yes
+ PARACETAMOL  20mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-00754,"Jan 31, 2026",not-a-date,120,821.83,False
+Paracetamol 650mg, PharmaCare ,Paracetamol,analgesic,RAW-00755,10-02-2026,"Sep 10, 2028",0,891.78,TRUE
+ PARACETAMOL  20mg, PharmaCare ,Paracetamol,vitamin,RAW-00756,2025/12/24,not-a-date,0,548.01,TRUE
+Atorvastatin 500mg,primeHEALTH,Atorvastatin,Antacid,RAW-00757,21-09-2025,24-08-2028,50,102.49,Yes
+diclofenac 250mg,primeHEALTH,Diclofenac,analgesic,RAW-00758,2026-07-01,10-03-2027,120,709.14,y
+Cetirizine 650mg,primeHEALTH,Cetirizine,vitamin,RAW-00759,"Jul 05, 2026",not-a-date,5,323.82,False
+Atorvastatin 650mg,EverCare,Atorvastatin, ANTIBIOTIC,RAW-00760,"Jul 12, 2026",10/08/2028,300,485.06,Yes
+Atorvastatin 10mg,mediONE,Atorvastatin,Antacid,RAW-00761,2025/06/09,20/09/2028,5,190.92,False
+Paracetamol 250mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-00762,30/09/2026,15/10/2027,5,500.84,no
+paracetamol 500mg,mediONE,Paracetamol,analgesic,RAW-00763,2026/08/02,30/09/2028,0,387.99,Yes
+omeprazole 20mg,primeHEALTH,Omeprazole, ANTIBIOTIC,RAW-00764,22/06/2026,,0,21.11,False
+azITHROMYCIN 500mg,mediONE,Azithromycin,Antacid,RAW-00765,2025-06-08,"Aug 13, 2027",50,583.91,no
+paracetamol 250mg,EverCare,Paracetamol,Antacid,RAW-00766,06/06/2026,"Oct 22, 2026",120,748.27,False
+levothyroxine 500mg,mediONE,Levothyroxine, ANTIBIOTIC,RAW-00767,"Feb 25, 2026","Mar 28, 2028",5,366.36,no
+pantoprazole 20mg,novaLIFE,Pantoprazole,vitamin,RAW-00768,12/09/2026,"Feb 02, 2028",120,156.69,TRUE
+ PARACETAMOL  250mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-00769,2026/09/12,16-12-2028,-5,492.0,Yes
+diclofenac 650mg,EverCare,Diclofenac,vitamin,RAW-00770,2026-05-22,2028-07-25,0,512.67,Yes
+amoxicillin 250mg,novaLIFE,Amoxicillin,vitamin,RAW-00771,18-01-2026,,50,455.19,no
+azITHROMYCIN 250mg,primeHEALTH,Azithromycin,analgesic,RAW-00772,26-12-2025,2028/11/08,5,abc,no
+Paracetamol 10mg,EverCare,Paracetamol,Antacid,RAW-00773,"Sep 11, 2026",14/01/2027,5,153.33,no
+amoxicillin 650mg,EverCare,Amoxicillin,analgesic,RAW-00774,27/11/2025,2027-12-26,120,897.34,y
+losartan 10mg, PharmaCare ,Losartan,Antacid,RAW-00775,23/08/2026,06-03-2027,0,414.78,Yes
+  Ibuprofen 20mg,novaLIFE,Ibuprofen,vitamin,RAW-00776,23/11/2025,22/12/2026,120,431.2,Yes
+  Ibuprofen 20mg,novaLIFE,Ibuprofen,vitamin,RAW-00776,23/11/2025,22/12/2026,120,431.2,Yes
+Atorvastatin 10mg,novaLIFE,Atorvastatin,Antacid,RAW-00777,21-10-2026,"Jul 31, 2027",300,124.8,Yes
+losartan 10mg,EverCare,Losartan,analgesic,RAW-00778,30/06/2025,2028-09-08,0,227.89,Yes
+  Ibuprofen 10mg,primeHEALTH,Ibuprofen,vitamin,RAW-00779,2026-06-21,24/12/2026,120,320.55,Yes
+Paracetamol 250mg, PharmaCare ,Paracetamol,vitamin,RAW-00780,2025-10-20,"May 03, 2027",50,547.89,TRUE
+omeprazole 250mg,primeHEALTH,Omeprazole,analgesic,RAW-00781,21-05-2025,04/02/2028,50,889.15,False
+omeprazole 500mg,primeHEALTH,Omeprazole,analgesic,RAW-00782,06-10-2026,"Nov 03, 2026",5,71.64,False
+pantoprazole 10mg,novaLIFE,Pantoprazole, ANTIBIOTIC,RAW-00783,11/06/2025,03/07/2027,0,391.4,TRUE
+Cetirizine 10mg,primeHEALTH,Cetirizine,analgesic,RAW-00784,2025/08/01,21/12/2028,120,626.68,y
+ibuprofen 250mg,primeHEALTH,Ibuprofen,Antacid,RAW-00785,2026-07-05,31-01-2029,-5,841.1,False
+  Ibuprofen 20mg, PharmaCare ,Ibuprofen,vitamin,RAW-00786,2026/11/27,09/02/2029,300,204.57,no
+Atorvastatin 10mg,novaLIFE,Atorvastatin,analgesic,RAW-00787,"Apr 23, 2026",2027/04/24,50,24.41,False
+Cetirizine 10mg,primeHEALTH,Cetirizine,Antacid,RAW-00788,05/12/2025,"Apr 18, 2028",50,166.47,y
+Atorvastatin 500mg,mediONE,Atorvastatin,analgesic,RAW-00789,2025-05-24,"Jul 29, 2027",300,816.24,Yes
+losartan 250mg,primeHEALTH,Losartan,analgesic,RAW-00790,05-10-2025,not-a-date,300,98.73,False
+ibuprofen 500mg,primeHEALTH,Ibuprofen,vitamin,RAW-00791,"Aug 22, 2025",05/02/2027,0,716.44,Yes
+amoxicillin 500mg,primeHEALTH,Amoxicillin,analgesic,RAW-00792,2025-06-29,15-08-2028,120,13.7,Yes
+Paracetamol 650mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-00793,2025/06/17,16-06-2028,300,225.23,False
+pantoprazole 250mg, PharmaCare ,Pantoprazole,vitamin,RAW-00794,17/09/2025,"Jul 23, 2028",5,293.13,Yes
+azITHROMYCIN 500mg,novaLIFE,Azithromycin, ANTIBIOTIC,RAW-00795,02-07-2025,not-a-date,120,568.31,no
+ PARACETAMOL  250mg,mediONE,Paracetamol,vitamin,RAW-00796,2026-11-04,2028/07/15,300,829.33,no
+omeprazole 650mg,primeHEALTH,Omeprazole,Antacid,RAW-00797,2026-05-23,26-05-2027,5,728.32,TRUE
+ PARACETAMOL  500mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-00798,2026-11-07,2028-05-26,300,136.23,Yes
+omeprazole 650mg,primeHEALTH,Omeprazole,vitamin,RAW-00799,02-05-2026,2028-02-25,120,77.92,False
+diclofenac 500mg,novaLIFE,Diclofenac,vitamin,RAW-00800,2026/05/30,2027/04/11,0,315.1,y
+metformin 250mg, PharmaCare ,Metformin, ANTIBIOTIC,RAW-00801,21-06-2026,2027-06-28,0,471.02,Yes
+levothyroxine 500mg,mediONE,Levothyroxine,Antacid,RAW-00802,2026/10/31,2027-05-24,5,438.6,TRUE
+omeprazole 10mg,novaLIFE,Omeprazole,vitamin,RAW-00803,2025-09-10,24/11/2027,5,799.71,y
+diclofenac 20mg,novaLIFE,Diclofenac,analgesic,RAW-00804,2026/01/15,"May 09, 2027",120,674.9,False
+Cetirizine 500mg,primeHEALTH,Cetirizine,Antacid,RAW-00805,2025/04/29,2028-07-19,0,235.23,y
+amoxicillin 10mg,mediONE,Amoxicillin, ANTIBIOTIC,RAW-00806,31-10-2026,not-a-date,120,328.39,TRUE
+Paracetamol 650mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-00807,2026/07/28,,50,515.05,Yes
+Cetirizine 650mg,mediONE,Cetirizine,vitamin,RAW-00808,"Apr 27, 2026",2027/01/24,300,728.61,TRUE
+pantoprazole 650mg, PharmaCare ,Pantoprazole,Antacid,RAW-00809,2026/05/12,"Jan 09, 2029",50,120.44,False
+ibuprofen 20mg,primeHEALTH,Ibuprofen,analgesic,RAW-00810,2026/11/09,2028/07/31,120,759.06,y
+paracetamol 650mg,novaLIFE,Paracetamol,vitamin,RAW-00811,2026-11-14,,120,254.46,y
+diclofenac 650mg,mediONE,Diclofenac,Antacid,RAW-00812,2025/07/13,17-11-2027,120,580.58,Yes
+paracetamol 500mg,novaLIFE,Paracetamol,analgesic,RAW-00813,2026-10-13,2027-03-02,120,88.33,TRUE
+levothyroxine 250mg,primeHEALTH,Levothyroxine,Antacid,RAW-00814,09/08/2026,,50,555.35,no
+Atorvastatin 10mg,EverCare,Atorvastatin, ANTIBIOTIC,RAW-00815,2026/07/31,2027/03/11,120,604.73,False
+losartan 10mg,novaLIFE,Losartan, ANTIBIOTIC,RAW-00816,16/02/2026,"Oct 28, 2028",50,643.13,Yes
+ PARACETAMOL  10mg, PharmaCare ,Paracetamol,Antacid,RAW-00817,30-09-2026,27/08/2028,120,103.04,False
+losartan 500mg,EverCare,Losartan, ANTIBIOTIC,RAW-00818,"Jul 02, 2025",not-a-date,50,412.66,no
+ PARACETAMOL  650mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-00819,2025-09-23,2027/08/21,5,105.38,False
+Paracetamol 650mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-00820,01/11/2026,"Apr 06, 2028",0,84.82,False
+metformin 10mg,primeHEALTH,Metformin, ANTIBIOTIC,RAW-00821,28-06-2025,05-01-2028,0,661.48,no
+Cetirizine 500mg, PharmaCare ,Cetirizine,analgesic,RAW-00822,2026-02-21,2028/02/28,0,863.48,Yes
+Atorvastatin 650mg,primeHEALTH,Atorvastatin,vitamin,RAW-00823,"Mar 31, 2026",,5,632.57,Yes
+ibuprofen 650mg,mediONE,Ibuprofen,analgesic,RAW-00824,11/07/2025,23/12/2028,50,266.3,y
+levothyroxine 20mg,primeHEALTH,Levothyroxine, ANTIBIOTIC,RAW-00825,2025-07-30,14/09/2028,0,305.62,False
+Cetirizine 650mg,EverCare,Cetirizine,analgesic,RAW-00826,"Nov 09, 2026",2027-07-08,0,872.89,no
+omeprazole 250mg,mediONE,Omeprazole,analgesic,RAW-00827,15-10-2026,13-05-2028,300,681.94,TRUE
+omeprazole 10mg,novaLIFE,Omeprazole,Antacid,RAW-00828,2025/12/06,"Jul 01, 2027",120,abc,y
+omeprazole 250mg, PharmaCare ,Omeprazole,Antacid,RAW-00829,"Feb 27, 2026",2028-10-25,120,596.84,Yes
+ibuprofen 20mg,EverCare,Ibuprofen,vitamin,RAW-00830,2025/09/15,2028-11-11,120,869.25,no
+  Ibuprofen 650mg,EverCare,Ibuprofen,analgesic,RAW-00831,"Dec 26, 2025",12-12-2027,0,634.63,False
+Atorvastatin 650mg, PharmaCare ,Atorvastatin,Antacid,RAW-00832,2026/02/08,not-a-date,-5,140.95,y
+losartan 500mg,EverCare,Losartan,analgesic,RAW-00833,2026-01-24,16-12-2026,-5,261.89,False
+  Ibuprofen 250mg,EverCare,Ibuprofen, ANTIBIOTIC,RAW-00834,2025-09-16,2029-02-11,5,262.11,TRUE
+Paracetamol 500mg,primeHEALTH,Paracetamol,vitamin,RAW-00835,"Sep 14, 2025",01-01-2027,120,231.37,Yes
+levothyroxine 650mg, PharmaCare ,Levothyroxine,Antacid,RAW-00836,25/01/2026,2027/04/06,50,133.87,False
+metformin 500mg,primeHEALTH,Metformin,analgesic,RAW-00837,26/01/2026,2027/08/11,120,344.61,y
+omeprazole 650mg,primeHEALTH,Omeprazole,analgesic,RAW-00838,2025/07/03,09-10-2028,120,865.69,Yes
+diclofenac 10mg,EverCare,Diclofenac,Antacid,RAW-00839,2026-09-01,01-07-2028,300,123.27,False
+Paracetamol 10mg,mediONE,Paracetamol,Antacid,RAW-00840,2026/11/24,2028/11/30,0,250.46,Yes
+pantoprazole 650mg,mediONE,Pantoprazole, ANTIBIOTIC,RAW-00841,2025/04/30,2027-09-15,300,668.03,no
+metformin 10mg,primeHEALTH,Metformin, ANTIBIOTIC,RAW-00842,2026-07-14,01/09/2028,50,843.51,Yes
+paracetamol 500mg,mediONE,Paracetamol,analgesic,RAW-00843,30-07-2026,21/06/2027,0,405.0,False
+omeprazole 500mg,primeHEALTH,Omeprazole, ANTIBIOTIC,RAW-00844,2026-04-04,22-04-2028,120,559.27,no
+Paracetamol 500mg,EverCare,Paracetamol,vitamin,RAW-00845,09-06-2026,2028/09/26,120,604.11,TRUE
+Cetirizine 10mg,mediONE,Cetirizine,Antacid,RAW-00846,2026-08-13,"Jan 21, 2029",50,512.15,y
+omeprazole 250mg,EverCare,Omeprazole, ANTIBIOTIC,RAW-00847,02-12-2025,"Feb 02, 2028",5,771.7,y
+Cetirizine 20mg, PharmaCare ,Cetirizine,Antacid,RAW-00848,27-09-2026,15-03-2027,300,646.51,False
+ PARACETAMOL  10mg, PharmaCare ,Paracetamol,Antacid,RAW-00849,2025/11/10,22/06/2028,300,477.64,y
+amoxicillin 20mg,mediONE,Amoxicillin,vitamin,RAW-00850,"Oct 13, 2025",,-5,216.22,TRUE
+diclofenac 500mg,mediONE,Diclofenac,analgesic,RAW-00851,2026/04/02,not-a-date,120,383.85,TRUE
+ PARACETAMOL  250mg,primeHEALTH,Paracetamol,vitamin,RAW-00852,17/09/2026,2027/10/29,0,295.83,y
+metformin 500mg, PharmaCare ,Metformin,analgesic,RAW-00853,2026/05/14,02-01-2028,5,480.39,Yes
+losartan 250mg,EverCare,Losartan,analgesic,RAW-00854,06-05-2026,,0,373.14,no
+losartan 20mg,EverCare,Losartan, ANTIBIOTIC,RAW-00855,2025-07-10,2027/05/11,300,560.45,False
+Cetirizine 10mg,EverCare,Cetirizine,Antacid,RAW-00856,2026-09-19,2027/02/18,0,55.82,no
+pantoprazole 650mg,EverCare,Pantoprazole, ANTIBIOTIC,RAW-00857,2026/03/18,2027-10-12,5,76.55,y
+metformin 650mg,primeHEALTH,Metformin,Antacid,RAW-00858,18/10/2025,2028-04-22,50,38.72,TRUE
+levothyroxine 250mg,EverCare,Levothyroxine,analgesic,RAW-00859,11-07-2026,24-01-2029,0,74.89,Yes
+Cetirizine 20mg, PharmaCare ,Cetirizine,Antacid,RAW-00860,"Sep 09, 2026",13/02/2028,0,451.97,False
+  Ibuprofen 500mg,EverCare,Ibuprofen,vitamin,RAW-00861,2026-11-09,06/11/2026,120,666.75,False
+diclofenac 10mg,novaLIFE,Diclofenac,Antacid,RAW-00862,25/07/2026,2027/12/22,120,557.93,TRUE
+Cetirizine 250mg,mediONE,Cetirizine, ANTIBIOTIC,RAW-00863,2026-04-01,2028-06-04,300,891.94,Yes
+paracetamol 500mg,primeHEALTH,Paracetamol,vitamin,RAW-00864,2025-09-07,24-11-2026,5,125.45,Yes
+ PARACETAMOL  650mg,novaLIFE,Paracetamol,Antacid,RAW-00865,23/05/2025,02-10-2028,5,279.42,y
+levothyroxine 650mg,novaLIFE,Levothyroxine,analgesic,RAW-00866,08/01/2026,2028-03-09,120,563.47,no
+pantoprazole 20mg,primeHEALTH,Pantoprazole,vitamin,RAW-00867,2026-04-08,29/04/2028,5,219.24,Yes
+omeprazole 250mg,primeHEALTH,Omeprazole,vitamin,RAW-00868,2026-02-27,08-11-2027,0,770.57,False
+Cetirizine 10mg,EverCare,Cetirizine,Antacid,RAW-00869,2026-10-16,03/11/2027,300,281.58,y
+diclofenac 650mg,primeHEALTH,Diclofenac,analgesic,RAW-00870,2026-03-07,07/06/2028,50,563.16,y
+Cetirizine 650mg, PharmaCare ,Cetirizine, ANTIBIOTIC,RAW-00871,2025-06-01,2028/05/19,50,349.35,TRUE
+diclofenac 650mg,novaLIFE,Diclofenac,Antacid,RAW-00872,04-09-2026,2028/12/08,300,557.84,y
+paracetamol 250mg,primeHEALTH,Paracetamol,analgesic,RAW-00873,20-01-2026,04-09-2027,120,401.52,False
+paracetamol 250mg,primeHEALTH,Paracetamol,analgesic,RAW-00873,20-01-2026,04-09-2027,120,401.52,False
+losartan 20mg,primeHEALTH,Losartan, ANTIBIOTIC,RAW-00874,21-04-2026,2028-05-26,300,858.43,TRUE
+  Ibuprofen 10mg, PharmaCare ,Ibuprofen,vitamin,RAW-00875,2026/07/23,07/04/2027,0,592.59,TRUE
+paracetamol 20mg,novaLIFE,Paracetamol,analgesic,RAW-00876,2026/04/11,,50,24.35,no
+amoxicillin 250mg,primeHEALTH,Amoxicillin,analgesic,RAW-00877,"Sep 12, 2026",2027/02/03,5,340.51,TRUE
+Paracetamol 250mg,EverCare,Paracetamol,analgesic,RAW-00878,31/12/2025,14-10-2027,50,876.42,TRUE
+paracetamol 650mg,EverCare,Paracetamol,Antacid,RAW-00879,30/06/2026,2026-11-06,50,704.98,False
+pantoprazole 20mg, PharmaCare ,Pantoprazole,vitamin,RAW-00880,2026/10/28,"Mar 13, 2027",0,863.18,Yes
+pantoprazole 20mg,novaLIFE,Pantoprazole, ANTIBIOTIC,RAW-00881,09-10-2026,2028/08/16,50,754.05,no
+diclofenac 650mg,novaLIFE,Diclofenac,analgesic,RAW-00882,08-04-2026,2028-11-15,120,793.4,y
+metformin 250mg, PharmaCare ,Metformin, ANTIBIOTIC,RAW-00883,"Nov 25, 2025",21/06/2028,120,746.76,y
+losartan 500mg,EverCare,Losartan,vitamin,RAW-00884,09/03/2026,25-09-2027,120,885.09,no
+levothyroxine 10mg,mediONE,Levothyroxine,vitamin,RAW-00885,2026-11-15,13-12-2027,120,122.49,no
+ PARACETAMOL  500mg,novaLIFE,Paracetamol,analgesic,RAW-00886,21-06-2025,"Nov 12, 2027",120,224.88,TRUE
+Atorvastatin 20mg,primeHEALTH,Atorvastatin,vitamin,RAW-00887,12-08-2026,2026-11-26,50,820.5,False
+azITHROMYCIN 500mg,primeHEALTH,Azithromycin,vitamin,RAW-00888,27-05-2026,2028/06/05,0,339.19,False
+Paracetamol 20mg,EverCare,Paracetamol,vitamin,RAW-00889,17-02-2026,18/01/2027,50,470.73,TRUE
+Cetirizine 650mg,mediONE,Cetirizine,Antacid,RAW-00890,01-06-2026,22/11/2026,50,557.77,no
+ PARACETAMOL  650mg, PharmaCare ,Paracetamol,Antacid,RAW-00891,23/02/2026,28/05/2027,50,680.59,Yes
+ibuprofen 20mg,primeHEALTH,Ibuprofen,analgesic,RAW-00892,28-06-2025,2026/11/08,300,183.67,no
+  Ibuprofen 20mg,mediONE,Ibuprofen,vitamin,RAW-00893,"Sep 20, 2025",27/03/2028,50,647.46,False
+  Ibuprofen 250mg,mediONE,Ibuprofen,Antacid,RAW-00894,13/07/2026,2028-10-29,0,207.97,y
+amoxicillin 650mg,mediONE,Amoxicillin,Antacid,RAW-00895,23/08/2025,2028-03-19,50,44.14,y
+losartan 250mg, PharmaCare ,Losartan,vitamin,RAW-00896,22/11/2026,"Jun 02, 2028",5,246.1,False
+  Ibuprofen 500mg,primeHEALTH,Ibuprofen, ANTIBIOTIC,RAW-00897,11/05/2026,2027/01/09,5,-10,Yes
+Cetirizine 650mg,novaLIFE,Cetirizine,vitamin,RAW-00898,"Nov 06, 2025",08-06-2027,5,758.22,False
+Atorvastatin 650mg, PharmaCare ,Atorvastatin,vitamin,RAW-00899,2025-05-23,17/01/2027,50,407.98,no
+omeprazole 650mg,EverCare,Omeprazole,vitamin,RAW-00900,06/08/2026,22/11/2027,120,778.97,Yes
+  Ibuprofen 650mg,primeHEALTH,Ibuprofen,vitamin,RAW-00901,"Jun 29, 2025","Dec 20, 2028",50,292.68,False
+  Ibuprofen 250mg,EverCare,Ibuprofen, ANTIBIOTIC,RAW-00902,2026/03/01,23-05-2027,0,374.73,no
+diclofenac 250mg,novaLIFE,Diclofenac,Antacid,RAW-00903,2025/12/28,2028-04-15,0,90.32,Yes
+losartan 250mg,novaLIFE,Losartan, ANTIBIOTIC,RAW-00904,17-06-2025,11/04/2028,300,648.86,TRUE
+Cetirizine 500mg,primeHEALTH,Cetirizine,analgesic,RAW-00905,13/05/2025,2026-10-24,300,364.16,TRUE
+  Ibuprofen 250mg,primeHEALTH,Ibuprofen, ANTIBIOTIC,RAW-00906,09-04-2026,14/09/2028,0,346.29,Yes
+ PARACETAMOL  250mg, PharmaCare ,Paracetamol,analgesic,RAW-00907,2025/07/02,"Nov 29, 2028",-5,492.11,False
+ibuprofen 20mg,novaLIFE,Ibuprofen,vitamin,RAW-00908,"Jan 15, 2026",2027/12/20,50,190.37,TRUE
+Cetirizine 250mg,primeHEALTH,Cetirizine,vitamin,RAW-00909,17-04-2026,07-05-2028,300,350.34,y
+azITHROMYCIN 250mg,novaLIFE,Azithromycin,Antacid,RAW-00910,24/08/2025,"Nov 05, 2026",120,511.21,Yes
+ PARACETAMOL  20mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-00911,2026-06-10,2028/02/24,5,755.88,False
+  Ibuprofen 10mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-00912,2026/01/16,11/02/2029,300,785.57,False
+metformin 10mg,mediONE,Metformin,analgesic,RAW-00913,"Jan 14, 2026",09-06-2027,120,774.2,Yes
+Cetirizine 500mg,primeHEALTH,Cetirizine,vitamin,RAW-00914,17/11/2026,2028-11-15,120,111.16,y
+omeprazole 500mg,novaLIFE,Omeprazole,Antacid,RAW-00915,2025/05/19,20-10-2026,50,793.4,TRUE
+Atorvastatin 500mg,primeHEALTH,Atorvastatin, ANTIBIOTIC,RAW-00916,09-07-2026,11/09/2028,50,233.6,no
+Paracetamol 20mg,mediONE,Paracetamol,Antacid,RAW-00917,02/08/2025,,5,894.05,no
+azITHROMYCIN 250mg,EverCare,Azithromycin, ANTIBIOTIC,RAW-00918,29-05-2025,2027-01-15,300,321.9,Yes
+levothyroxine 500mg,novaLIFE,Levothyroxine, ANTIBIOTIC,RAW-00919,2026-02-22,2027/12/21,50,368.91,y
+Paracetamol 250mg,novaLIFE,Paracetamol,Antacid,RAW-00920,2026/04/23,2027/07/07,300,691.79,False
+ibuprofen 500mg,mediONE,Ibuprofen,Antacid,RAW-00921,2026-11-28,2027-05-20,300,156.69,Yes
+Paracetamol 20mg,primeHEALTH,Paracetamol,vitamin,RAW-00922,06-09-2025,06-02-2028,0,359.99,TRUE
+pantoprazole 20mg,EverCare,Pantoprazole,vitamin,RAW-00923,"Jan 10, 2026",21/06/2028,50,757.49,TRUE
+losartan 250mg,novaLIFE,Losartan,vitamin,RAW-00924,08/05/2025,08-08-2028,50,695.96,y
+metformin 500mg,novaLIFE,Metformin,Antacid,RAW-00925,2025-11-04,2028-11-14,50,15.0,TRUE
+levothyroxine 650mg,novaLIFE,Levothyroxine,Antacid,RAW-00926,2025-07-04,23-06-2028,50,364.48,y
+pantoprazole 250mg,EverCare,Pantoprazole,analgesic,RAW-00927,2025-08-05,"Jul 19, 2028",120,586.32,TRUE
+paracetamol 20mg,mediONE,Paracetamol,Antacid,RAW-00928,2026-06-27,10/04/2027,0,577.36,y
+  Ibuprofen 500mg,novaLIFE,Ibuprofen,analgesic,RAW-00929,"Nov 13, 2026",29-08-2028,5,532.29,False
+pantoprazole 250mg,novaLIFE,Pantoprazole, ANTIBIOTIC,RAW-00930,2026/09/25,2028/11/28,50,404.62,False
+Paracetamol 250mg,primeHEALTH,Paracetamol,analgesic,RAW-00931,2026-01-16,2027-10-05,300,86.62,Yes
+Paracetamol 250mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-00932,24-05-2026,2028-07-13,0,343.33,no
+azITHROMYCIN 500mg,primeHEALTH,Azithromycin, ANTIBIOTIC,RAW-00933,17/01/2026,,5,512.89,TRUE
+levothyroxine 500mg,EverCare,Levothyroxine,vitamin,RAW-00934,02/06/2026,"Jul 03, 2027",120,333.62,Yes
+pantoprazole 20mg,novaLIFE,Pantoprazole, ANTIBIOTIC,RAW-00935,01-11-2025,15/05/2028,120,731.71,y
+metformin 650mg, PharmaCare ,Metformin,vitamin,RAW-00936,30/08/2026,14-05-2027,50,112.62,False
+Atorvastatin 650mg,mediONE,Atorvastatin, ANTIBIOTIC,RAW-00937,"Nov 14, 2025",2028/08/15,50,570.23,False
+amoxicillin 650mg,EverCare,Amoxicillin,vitamin,RAW-00938,2026/08/20,12-10-2027,300,29.36,y
+azITHROMYCIN 10mg,novaLIFE,Azithromycin,analgesic,RAW-00939,18/10/2025,17-06-2027,300,613.91,y
+ PARACETAMOL  10mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-00940,2025/09/20,"May 24, 2028",5,830.89,no
+Paracetamol 650mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-00941,06/10/2026,23/08/2027,120,419.92,TRUE
+  Ibuprofen 250mg,novaLIFE,Ibuprofen,analgesic,RAW-00942,"May 25, 2026","May 07, 2027",5,504.26,no
+amoxicillin 250mg,mediONE,Amoxicillin,vitamin,RAW-00943,05/08/2025,18/11/2027,120,638.54,TRUE
+diclofenac 500mg,EverCare,Diclofenac,analgesic,RAW-00944,17/10/2025,"Jul 27, 2027",300,444.6,y
+Paracetamol 500mg, PharmaCare ,Paracetamol,vitamin,RAW-00945,18/11/2025,2028-03-07,120,584.56,Yes
+ibuprofen 650mg,primeHEALTH,Ibuprofen,vitamin,RAW-00946,2025-09-11,not-a-date,5,263.62,TRUE
+Cetirizine 500mg,primeHEALTH,Cetirizine,analgesic,RAW-00947,16/06/2026,2028-03-23,0,662.08,TRUE
+Paracetamol 20mg,primeHEALTH,Paracetamol,Antacid,RAW-00948,2025-06-29,2028-01-19,120,58.52,y
+diclofenac 10mg,primeHEALTH,Diclofenac,vitamin,RAW-00949,2025-07-04,07-02-2028,50,169.17,no
+paracetamol 650mg,mediONE,Paracetamol,analgesic,RAW-00950,"Mar 11, 2026",2029/01/20,120,423.64,False
+amoxicillin 250mg,novaLIFE,Amoxicillin,vitamin,RAW-00951,2025-11-17,21-09-2027,0,169.07,False
+amoxicillin 650mg,mediONE,Amoxicillin, ANTIBIOTIC,RAW-00952,25/10/2026,2027-10-11,120,84.8,False
+Cetirizine 650mg,novaLIFE,Cetirizine,Antacid,RAW-00953,2025-12-12,2028/09/15,300,46.17,no
+Atorvastatin 250mg,novaLIFE,Atorvastatin,analgesic,RAW-00954,"Nov 04, 2025",2028-10-22,50,29.92,Yes
+diclofenac 500mg,EverCare,Diclofenac,vitamin,RAW-00955,25/04/2025,2027/08/17,5,53.46,False
+  Ibuprofen 500mg,primeHEALTH,Ibuprofen, ANTIBIOTIC,RAW-00956,2026-02-20,2026/11/26,5,252.68,False
+losartan 500mg, PharmaCare ,Losartan,analgesic,RAW-00957,2026/02/22,15-06-2028,5,abc,TRUE
+azITHROMYCIN 20mg,novaLIFE,Azithromycin,Antacid,RAW-00958,16-08-2025,2028/07/22,120,506.31,TRUE
+pantoprazole 10mg,mediONE,Pantoprazole,analgesic,RAW-00959,"Jun 28, 2026","Nov 09, 2028",5,237.57,y
+amoxicillin 250mg, PharmaCare ,Amoxicillin, ANTIBIOTIC,RAW-00960,2026/05/02,05-04-2028,50,425.97,TRUE
+Atorvastatin 10mg,EverCare,Atorvastatin, ANTIBIOTIC,RAW-00961,"Oct 01, 2025",03-11-2026,120,344.0,y
+pantoprazole 250mg,primeHEALTH,Pantoprazole,vitamin,RAW-00962,23-08-2026,2027-05-15,5,692.52,no
+Cetirizine 20mg, PharmaCare ,Cetirizine,vitamin,RAW-00963,"Feb 18, 2026",2027-10-17,50,483.93,False
+  Ibuprofen 10mg, PharmaCare ,Ibuprofen,analgesic,RAW-00964,"Jun 23, 2026","Apr 10, 2027",300,689.01,y
+losartan 10mg,mediONE,Losartan,vitamin,RAW-00965,2025-09-28,2028-07-23,5,457.99,TRUE
+Atorvastatin 500mg,primeHEALTH,Atorvastatin, ANTIBIOTIC,RAW-00966,13/06/2026,2028-02-06,0,796.33,False
+amoxicillin 500mg,EverCare,Amoxicillin,vitamin,RAW-00967,"Jun 04, 2026",09/10/2028,50,37.49,no
+losartan 20mg,novaLIFE,Losartan, ANTIBIOTIC,RAW-00968,02/09/2025,03/01/2029,300,725.28,False
+azITHROMYCIN 250mg,primeHEALTH,Azithromycin,Antacid,RAW-00969,2026/11/23,"Sep 08, 2028",120,72.63,Yes
+azITHROMYCIN 20mg,mediONE,Azithromycin,Antacid,RAW-00970,"Jun 02, 2025","Jan 03, 2028",0,364.57,y
+azITHROMYCIN 20mg,mediONE,Azithromycin,Antacid,RAW-00970,"Jun 02, 2025","Jan 03, 2028",0,364.57,y
+losartan 10mg, PharmaCare ,Losartan,Antacid,RAW-00971,"Sep 18, 2025",25/01/2027,300,109.49,TRUE
+Paracetamol 500mg, PharmaCare ,Paracetamol,Antacid,RAW-00972,24-07-2025,18-01-2027,0,641.08,TRUE
+azITHROMYCIN 10mg,EverCare,Azithromycin,Antacid,RAW-00973,2025-12-27,26-09-2028,300,134.62,no
+levothyroxine 650mg,primeHEALTH,Levothyroxine,Antacid,RAW-00974,02/05/2025,05-08-2027,5,281.22,no
+Paracetamol 20mg,EverCare,Paracetamol,analgesic,RAW-00975,04-02-2026,01/07/2027,-5,279.63,TRUE
+azITHROMYCIN 20mg,EverCare,Azithromycin,Antacid,RAW-00976,"Jun 19, 2025",05/07/2028,5,455.97,False
+losartan 500mg,novaLIFE,Losartan, ANTIBIOTIC,RAW-00977,11/06/2025,"Feb 18, 2028",-5,314.71,no
+  Ibuprofen 20mg,EverCare,Ibuprofen, ANTIBIOTIC,RAW-00978,31/07/2026,"Oct 11, 2027",0,762.71,TRUE
+losartan 250mg,EverCare,Losartan,analgesic,RAW-00979,2025-10-18,2027/09/13,300,763.48,False
+Atorvastatin 20mg, PharmaCare ,Atorvastatin,analgesic,RAW-00980,2026/03/22,04/01/2029,5,648.47,TRUE
+metformin 650mg, PharmaCare ,Metformin, ANTIBIOTIC,RAW-00981,2026/08/29,2028-10-30,5,64.17,y
+omeprazole 10mg,mediONE,Omeprazole,vitamin,RAW-00982,22/08/2026,2028-12-19,0,113.6,Yes
+metformin 20mg,primeHEALTH,Metformin, ANTIBIOTIC,RAW-00983,2026/04/24,2027/08/14,-5,815.44,y
+diclofenac 10mg,novaLIFE,Diclofenac,Antacid,RAW-00984,30-11-2026,2027/12/01,5,440.12,y
+ibuprofen 650mg,primeHEALTH,Ibuprofen,analgesic,RAW-00985,22-02-2026,09-03-2028,0,851.67,y
+omeprazole 10mg,EverCare,Omeprazole, ANTIBIOTIC,RAW-00986,16/06/2026,"Nov 27, 2028",0,404.45,Yes
+diclofenac 500mg,EverCare,Diclofenac, ANTIBIOTIC,RAW-00987,2026/04/26,19-08-2027,120,277.05,no
+amoxicillin 500mg,EverCare,Amoxicillin,vitamin,RAW-00988,2026/05/18,23/12/2028,300,299.86,False
+diclofenac 650mg,novaLIFE,Diclofenac,vitamin,RAW-00989,10-04-2026,06-02-2028,50,325.0,False
+Atorvastatin 10mg, PharmaCare ,Atorvastatin,vitamin,RAW-00990,29-09-2025,,0,324.71,Yes
+pantoprazole 500mg,novaLIFE,Pantoprazole, ANTIBIOTIC,RAW-00991,01/05/2026,30-06-2027,0,713.92,y
+metformin 10mg,EverCare,Metformin,vitamin,RAW-00992,2026-02-23,not-a-date,50,847.93,False
+azITHROMYCIN 10mg,EverCare,Azithromycin,Antacid,RAW-00993,"Mar 20, 2026",2028/06/23,0,315.0,TRUE
+ PARACETAMOL  10mg,EverCare,Paracetamol,Antacid,RAW-00994,2026/07/16,25-12-2026,120,787.82,no
+metformin 250mg,mediONE,Metformin, ANTIBIOTIC,RAW-00995,2025-09-08,2028/05/19,50,737.41,TRUE
+pantoprazole 650mg,novaLIFE,Pantoprazole,Antacid,RAW-00996,2025/08/31,18/05/2027,5,306.38,Yes
+Paracetamol 250mg,novaLIFE,Paracetamol,analgesic,RAW-00997,2025/10/06,"Jan 13, 2029",300,890.78,False
+paracetamol 20mg,EverCare,Paracetamol,analgesic,RAW-00998,2025/12/31,26-02-2028,0,513.12,no
+diclofenac 20mg,primeHEALTH,Diclofenac,Antacid,RAW-00999,"Sep 02, 2026",2028/02/02,5,692.73,False
+levothyroxine 500mg,primeHEALTH,Levothyroxine,analgesic,RAW-01000,"Dec 27, 2025",,50,705.19,y
+  Ibuprofen 250mg,EverCare,Ibuprofen,Antacid,RAW-01001,2025/10/27,,120,771.46,False
+losartan 500mg,mediONE,Losartan,analgesic,RAW-01002,21/04/2025,2028/10/12,5,171.61,y
+amoxicillin 250mg, PharmaCare ,Amoxicillin,Antacid,RAW-01003,2025-12-30,03/06/2027,5,251.26,no
+levothyroxine 10mg,primeHEALTH,Levothyroxine, ANTIBIOTIC,RAW-01004,27/07/2026,2027-10-30,5,407.66,False
+Atorvastatin 250mg,primeHEALTH,Atorvastatin,Antacid,RAW-01005,27-08-2026,2028/03/12,0,196.58,False
+ibuprofen 500mg,primeHEALTH,Ibuprofen,vitamin,RAW-01006,"Aug 30, 2026","Oct 14, 2027",0,24.37,Yes
+amoxicillin 650mg,primeHEALTH,Amoxicillin,analgesic,RAW-01007,17-01-2026,29-12-2027,0,731.05,TRUE
+paracetamol 500mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01008,21-03-2026,20/10/2026,5,688.44,TRUE
+Atorvastatin 10mg, PharmaCare ,Atorvastatin,analgesic,RAW-01009,"Jun 22, 2026",2027/04/07,5,833.21,no
+  Ibuprofen 10mg,mediONE,Ibuprofen, ANTIBIOTIC,RAW-01010,"Nov 13, 2025",2027/07/09,0,801.05,Yes
+metformin 10mg,mediONE,Metformin,vitamin,RAW-01011,"Jun 11, 2025",2027-01-21,5,889.49,False
+pantoprazole 20mg,novaLIFE,Pantoprazole,Antacid,RAW-01012,2025/09/06,2028-06-19,120,238.61,Yes
+omeprazole 10mg,mediONE,Omeprazole,vitamin,RAW-01013,25-04-2025,2027/05/23,5,83.15,y
+ PARACETAMOL  500mg,EverCare,Paracetamol,Antacid,RAW-01014,13/04/2026,27-10-2028,120,472.73,TRUE
+Cetirizine 650mg,mediONE,Cetirizine, ANTIBIOTIC,RAW-01015,05/07/2026,"Nov 15, 2026",5,22.75,False
+amoxicillin 250mg,primeHEALTH,Amoxicillin,Antacid,RAW-01016,2025/04/24,28/09/2027,300,893.5,False
+ PARACETAMOL  650mg,mediONE,Paracetamol,Antacid,RAW-01017,2025/06/22,21/09/2027,120,416.12,TRUE
+ PARACETAMOL  650mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-01018,20-09-2025,19/04/2028,120,117.05,TRUE
+omeprazole 10mg, PharmaCare ,Omeprazole,analgesic,RAW-01019,13/05/2025,2027/01/03,300,757.61,TRUE
+metformin 20mg,EverCare,Metformin, ANTIBIOTIC,RAW-01020,28-06-2026,2028/04/06,300,215.08,no
+ PARACETAMOL  500mg,mediONE,Paracetamol,vitamin,RAW-01021,13-04-2026,18/11/2028,300,189.95,False
+levothyroxine 20mg,EverCare,Levothyroxine,Antacid,RAW-01022,25/09/2025,02-02-2028,50,abc,y
+Atorvastatin 250mg, PharmaCare ,Atorvastatin,vitamin,RAW-01023,01/10/2026,03/03/2027,5,728.22,False
+Cetirizine 20mg,EverCare,Cetirizine, ANTIBIOTIC,RAW-01024,16/05/2026,2027-10-04,50,367.28,False
+Paracetamol 650mg,EverCare,Paracetamol,vitamin,RAW-01025,30/12/2025,,50,696.78,False
+  Ibuprofen 250mg,mediONE,Ibuprofen,vitamin,RAW-01026,25-05-2025,19/01/2028,50,855.04,Yes
+losartan 10mg,EverCare,Losartan,Antacid,RAW-01027,20/09/2025,"Oct 06, 2028",5,88.83,False
+pantoprazole 10mg,novaLIFE,Pantoprazole,Antacid,RAW-01028,"Sep 25, 2025",,50,661.87,TRUE
+amoxicillin 250mg,primeHEALTH,Amoxicillin,Antacid,RAW-01029,2026-11-17,not-a-date,5,207.04,False
+metformin 20mg,mediONE,Metformin,analgesic,RAW-01030,2025-04-30,"Mar 25, 2028",0,716.3,no
+amoxicillin 20mg,EverCare,Amoxicillin,analgesic,RAW-01031,"Sep 25, 2025",2028-10-15,120,520.28,False
+losartan 250mg,novaLIFE,Losartan,Antacid,RAW-01032,23-04-2026,04-11-2026,120,658.86,TRUE
+ibuprofen 650mg,EverCare,Ibuprofen,Antacid,RAW-01033,"Aug 31, 2025","Sep 08, 2027",50,152.93,TRUE
+diclofenac 500mg,mediONE,Diclofenac,vitamin,RAW-01034,07-07-2025,17-09-2027,5,282.19,y
+omeprazole 500mg, PharmaCare ,Omeprazole,Antacid,RAW-01035,2025-11-04,"Oct 04, 2028",120,681.75,Yes
+ibuprofen 20mg,mediONE,Ibuprofen, ANTIBIOTIC,RAW-01036,2026-01-17,2028/09/27,300,364.19,Yes
+azITHROMYCIN 20mg,novaLIFE,Azithromycin,analgesic,RAW-01037,12-10-2025,09-03-2027,120,352.86,no
+omeprazole 250mg, PharmaCare ,Omeprazole, ANTIBIOTIC,RAW-01038,24/03/2026,24-08-2028,-5,628.62,False
+losartan 500mg,primeHEALTH,Losartan,vitamin,RAW-01039,2026/07/05,,0,440.11,y
+Atorvastatin 500mg,novaLIFE,Atorvastatin,Antacid,RAW-01040,04-10-2025,2028/03/25,300,881.43,False
+amoxicillin 650mg, PharmaCare ,Amoxicillin, ANTIBIOTIC,RAW-01041,2026-04-04,2027-10-11,5,746.43,y
+azITHROMYCIN 10mg,EverCare,Azithromycin, ANTIBIOTIC,RAW-01042,"May 31, 2025",2029/01/14,50,584.02,TRUE
+Atorvastatin 250mg,EverCare,Atorvastatin,analgesic,RAW-01043,16-08-2025,2028/03/03,5,abc,False
+pantoprazole 500mg, PharmaCare ,Pantoprazole,vitamin,RAW-01044,26/09/2026,16-12-2026,0,446.82,False
+  Ibuprofen 20mg,EverCare,Ibuprofen,Antacid,RAW-01045,2026-01-23,2028/05/16,5,882.36,y
+paracetamol 650mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-01046,31/07/2026,2026/12/22,120,661.98,Yes
+losartan 10mg,primeHEALTH,Losartan, ANTIBIOTIC,RAW-01047,31-07-2026,"Jan 15, 2027",120,349.35,no
+ PARACETAMOL  650mg,novaLIFE,Paracetamol,analgesic,RAW-01048,02-12-2025,25-12-2027,5,188.54,False
+diclofenac 250mg,mediONE,Diclofenac,analgesic,RAW-01049,2025-06-12,2028-06-22,0,94.99,TRUE
+Cetirizine 650mg,EverCare,Cetirizine,vitamin,RAW-01050,02/11/2026,2028/05/14,0,177.75,y
+ibuprofen 650mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-01051,"Aug 23, 2026",2027/03/18,5,638.67,Yes
+Atorvastatin 250mg, PharmaCare ,Atorvastatin, ANTIBIOTIC,RAW-01052,2025-05-29,2028-12-31,50,105.92,False
+ibuprofen 20mg,mediONE,Ibuprofen,analgesic,RAW-01053,25-06-2026,"Sep 21, 2027",300,707.82,no
+amoxicillin 500mg,primeHEALTH,Amoxicillin,analgesic,RAW-01054,2026/03/30,25/02/2028,0,825.78,Yes
+losartan 650mg, PharmaCare ,Losartan,vitamin,RAW-01055,09/06/2025,2028/09/29,300,261.48,TRUE
+losartan 10mg,EverCare,Losartan,vitamin,RAW-01056,13-10-2025,"Jan 03, 2027",-5,509.52,False
+diclofenac 650mg,EverCare,Diclofenac, ANTIBIOTIC,RAW-01057,05-10-2026,22/11/2026,50,675.59,Yes
+metformin 250mg,primeHEALTH,Metformin, ANTIBIOTIC,RAW-01058,2026/10/13,09/11/2027,300,744.6,TRUE
+losartan 250mg, PharmaCare ,Losartan,vitamin,RAW-01059,25/04/2026,not-a-date,5,74.94,y
+losartan 20mg, PharmaCare ,Losartan,Antacid,RAW-01060,15/11/2026,,0,14.22,False
+pantoprazole 500mg,primeHEALTH,Pantoprazole,Antacid,RAW-01061,15/11/2025,2027-11-26,300,604.99,TRUE
+Cetirizine 250mg,EverCare,Cetirizine,analgesic,RAW-01062,"Oct 01, 2025",01-11-2027,5,444.51,Yes
+azITHROMYCIN 10mg,mediONE,Azithromycin, ANTIBIOTIC,RAW-01063,2026/07/22,2027-05-27,0,714.16,TRUE
+Paracetamol 650mg, PharmaCare ,Paracetamol,analgesic,RAW-01064,2025/10/19,31-07-2027,50,116.27,False
+ibuprofen 500mg,mediONE,Ibuprofen,analgesic,RAW-01065,18/06/2025,"Feb 03, 2028",5,355.38,False
+Atorvastatin 650mg, PharmaCare ,Atorvastatin,Antacid,RAW-01066,2025-09-08,2028/01/06,300,178.18,y
+paracetamol 500mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-01067,16-12-2025,24/06/2027,5,60.22,y
+paracetamol 500mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-01067,16-12-2025,24/06/2027,5,60.22,y
+ PARACETAMOL  500mg,EverCare,Paracetamol,Antacid,RAW-01068,2026/05/26,"Sep 19, 2027",-5,760.65,no
+Paracetamol 20mg, PharmaCare ,Paracetamol,Antacid,RAW-01069,09-01-2026,,120,25.54,Yes
+Paracetamol 250mg,EverCare,Paracetamol,analgesic,RAW-01070,05/04/2026,,-5,354.9,Yes
+Atorvastatin 20mg,novaLIFE,Atorvastatin,vitamin,RAW-01071,"Sep 16, 2026",,120,583.86,no
+losartan 10mg, PharmaCare ,Losartan, ANTIBIOTIC,RAW-01072,19-03-2026,"Jul 23, 2028",5,792.71,no
+Cetirizine 650mg,EverCare,Cetirizine, ANTIBIOTIC,RAW-01073,"Jun 19, 2026","Nov 01, 2026",5,375.23,no
+pantoprazole 650mg,novaLIFE,Pantoprazole,Antacid,RAW-01074,01-05-2026,"Dec 16, 2027",120,355.71,False
+Paracetamol 20mg,primeHEALTH,Paracetamol,Antacid,RAW-01075,04-05-2026,09/10/2028,300,422.4,no
+Cetirizine 500mg,EverCare,Cetirizine,vitamin,RAW-01076,2025-08-06,not-a-date,50,860.6,no
+ibuprofen 650mg, PharmaCare ,Ibuprofen,vitamin,RAW-01077,2025/05/15,"Aug 16, 2028",120,404.25,no
+  Ibuprofen 20mg, PharmaCare ,Ibuprofen,vitamin,RAW-01078,24-06-2026,21/05/2028,50,782.55,y
+levothyroxine 20mg,novaLIFE,Levothyroxine,analgesic,RAW-01079,05-06-2025,2026-11-16,0,-10,TRUE
+ibuprofen 500mg,primeHEALTH,Ibuprofen,Antacid,RAW-01080,26/04/2026,17-12-2026,50,747.15,TRUE
+  Ibuprofen 250mg,EverCare,Ibuprofen,vitamin,RAW-01081,04-05-2025,15/03/2027,300,374.62,no
+ PARACETAMOL  500mg,mediONE,Paracetamol,Antacid,RAW-01082,"Sep 01, 2025",not-a-date,120,434.42,y
+Atorvastatin 500mg,mediONE,Atorvastatin, ANTIBIOTIC,RAW-01083,29/08/2025,2028/02/26,50,798.98,y
+  Ibuprofen 10mg,mediONE,Ibuprofen,Antacid,RAW-01084,2026/06/30,not-a-date,5,295.42,False
+paracetamol 20mg,mediONE,Paracetamol,vitamin,RAW-01085,29-09-2025,19-10-2027,50,814.81,no
+paracetamol 500mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01086,2026/01/21,28-12-2027,120,306.3,Yes
+azITHROMYCIN 20mg,primeHEALTH,Azithromycin,Antacid,RAW-01087,11-11-2026,"May 03, 2027",0,250.55,y
+pantoprazole 10mg,mediONE,Pantoprazole,vitamin,RAW-01088,2025-10-10,23-02-2027,300,260.66,TRUE
+pantoprazole 20mg,mediONE,Pantoprazole, ANTIBIOTIC,RAW-01089,2026/08/06,,0,167.63,no
+diclofenac 250mg,EverCare,Diclofenac,analgesic,RAW-01090,14/09/2026,,-5,784.44,y
+losartan 10mg,mediONE,Losartan, ANTIBIOTIC,RAW-01091,2025-12-27,2027/01/27,5,674.0,Yes
+paracetamol 10mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-01092,"Apr 06, 2026",2028-10-14,300,737.62,TRUE
+azITHROMYCIN 20mg,EverCare,Azithromycin, ANTIBIOTIC,RAW-01093,2026-09-29,2028-03-13,5,791.58,Yes
+ibuprofen 500mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-01094,"Jan 05, 2026",01/06/2027,300,376.93,TRUE
+pantoprazole 650mg,novaLIFE,Pantoprazole,analgesic,RAW-01095,2026/03/29,11-08-2028,5,65.88,False
+ PARACETAMOL  10mg,mediONE,Paracetamol,Antacid,RAW-01096,18-11-2026,2028-08-31,50,548.9,False
+amoxicillin 10mg,novaLIFE,Amoxicillin,vitamin,RAW-01097,"Nov 16, 2025","Nov 30, 2028",5,161.79,False
+amoxicillin 10mg, PharmaCare ,Amoxicillin,Antacid,RAW-01098,"Aug 13, 2025","Jan 29, 2028",120,31.79,no
+Cetirizine 650mg,primeHEALTH,Cetirizine, ANTIBIOTIC,RAW-01099,16-11-2026,25/01/2029,5,24.59,TRUE
+ibuprofen 250mg,primeHEALTH,Ibuprofen,vitamin,RAW-01100,09/07/2025,2027/08/17,5,654.12,False
+losartan 250mg,primeHEALTH,Losartan, ANTIBIOTIC,RAW-01101,"Dec 04, 2025",18-12-2026,300,219.29,False
+paracetamol 650mg,novaLIFE,Paracetamol,Antacid,RAW-01102,21/06/2026,2027/08/25,0,481.38,TRUE
+Atorvastatin 10mg, PharmaCare ,Atorvastatin,Antacid,RAW-01103,"Sep 27, 2026",,5,300.32,TRUE
+metformin 650mg,EverCare,Metformin, ANTIBIOTIC,RAW-01104,26/12/2025,18-02-2027,300,213.74,False
+Atorvastatin 10mg,primeHEALTH,Atorvastatin,Antacid,RAW-01105,2026-11-11,"Jan 16, 2027",300,481.02,False
+Cetirizine 500mg,EverCare,Cetirizine,vitamin,RAW-01106,2026/02/21,2027-10-18,5,301.22,no
+diclofenac 650mg,EverCare,Diclofenac,analgesic,RAW-01107,07-01-2026,2027/08/28,5,584.8,Yes
+azITHROMYCIN 500mg,novaLIFE,Azithromycin,Antacid,RAW-01108,12/06/2025,27/07/2027,120,768.9,no
+  Ibuprofen 250mg,primeHEALTH,Ibuprofen,vitamin,RAW-01109,2026/11/01,"Nov 29, 2028",120,893.75,no
+Atorvastatin 10mg,novaLIFE,Atorvastatin, ANTIBIOTIC,RAW-01110,2026/01/13,not-a-date,50,549.82,no
+amoxicillin 250mg,primeHEALTH,Amoxicillin,analgesic,RAW-01111,"Jul 27, 2026",,120,290.59,TRUE
+Cetirizine 500mg,EverCare,Cetirizine,analgesic,RAW-01112,31/12/2025,2028-11-27,50,515.99,False
+ PARACETAMOL  250mg,novaLIFE,Paracetamol,Antacid,RAW-01113,2026-07-10,29/03/2028,5,330.68,False
+amoxicillin 250mg,mediONE,Amoxicillin, ANTIBIOTIC,RAW-01114,"Jul 14, 2025",2026/12/13,120,497.81,no
+ PARACETAMOL  650mg,primeHEALTH,Paracetamol,analgesic,RAW-01115,2026-04-12,2028/08/01,-5,630.59,no
+diclofenac 500mg,mediONE,Diclofenac,Antacid,RAW-01116,"Jun 27, 2026",2027/02/28,120,606.53,Yes
+losartan 10mg,mediONE,Losartan,Antacid,RAW-01117,2025-05-16,,0,528.64,y
+levothyroxine 650mg,EverCare,Levothyroxine,Antacid,RAW-01118,27-06-2025,"Mar 28, 2027",300,,y
+amoxicillin 20mg,mediONE,Amoxicillin,Antacid,RAW-01119,"Oct 29, 2025",2027/05/05,5,241.7,Yes
+omeprazole 20mg, PharmaCare ,Omeprazole, ANTIBIOTIC,RAW-01120,2025/06/24,08/05/2027,120,671.1,TRUE
+pantoprazole 500mg,mediONE,Pantoprazole, ANTIBIOTIC,RAW-01121,24/01/2026,05/12/2026,50,31.19,TRUE
+ibuprofen 10mg,EverCare,Ibuprofen,Antacid,RAW-01122,29/10/2025,"Jan 22, 2028",5,437.36,Yes
+Atorvastatin 250mg,primeHEALTH,Atorvastatin, ANTIBIOTIC,RAW-01123,2026-11-30,2028-07-06,50,280.07,Yes
+amoxicillin 500mg,mediONE,Amoxicillin,analgesic,RAW-01124,19-05-2026,08-11-2028,120,274.75,no
+  Ibuprofen 10mg, PharmaCare ,Ibuprofen,vitamin,RAW-01125,2026/05/05,2028-07-23,120,110.2,y
+  Ibuprofen 650mg,primeHEALTH,Ibuprofen,analgesic,RAW-01126,2026-11-07,2028-02-14,5,363.81,False
+Cetirizine 10mg,novaLIFE,Cetirizine,vitamin,RAW-01127,04/10/2025,2026/10/24,0,789.97,TRUE
+paracetamol 650mg,primeHEALTH,Paracetamol,vitamin,RAW-01128,22/05/2026,2028-01-12,0,753.5,Yes
+  Ibuprofen 650mg,EverCare,Ibuprofen, ANTIBIOTIC,RAW-01129,01-09-2026,"Jan 21, 2028",50,340.43,TRUE
+Cetirizine 500mg,primeHEALTH,Cetirizine,analgesic,RAW-01130,2025/10/15,01-10-2027,120,372.96,TRUE
+levothyroxine 500mg,mediONE,Levothyroxine,Antacid,RAW-01131,2025/12/25,"Aug 01, 2028",300,156.21,no
+Atorvastatin 650mg, PharmaCare ,Atorvastatin,vitamin,RAW-01132,2025-05-26,11/11/2028,300,736.47,False
+levothyroxine 250mg, PharmaCare ,Levothyroxine, ANTIBIOTIC,RAW-01133,05-07-2025,2028-03-26,50,601.53,False
+ PARACETAMOL  650mg,primeHEALTH,Paracetamol,analgesic,RAW-01134,13/11/2025,2027/11/19,120,322.51,False
+Paracetamol 500mg,primeHEALTH,Paracetamol,Antacid,RAW-01135,30/11/2026,2028-03-10,0,282.83,y
+losartan 250mg,mediONE,Losartan,analgesic,RAW-01136,19-05-2026,,0,746.61,False
+ PARACETAMOL  10mg,EverCare,Paracetamol,vitamin,RAW-01137,2025/11/29,2026/10/21,120,280.37,y
+paracetamol 10mg,EverCare,Paracetamol,analgesic,RAW-01138,"Oct 29, 2026",2027-10-05,120,351.54,y
+Atorvastatin 650mg,mediONE,Atorvastatin, ANTIBIOTIC,RAW-01139,2025-07-16,2027-11-04,0,493.92,False
+Cetirizine 650mg, PharmaCare ,Cetirizine,vitamin,RAW-01140,2026-03-28,2028-02-03,300,770.63,Yes
+losartan 500mg,EverCare,Losartan,analgesic,RAW-01141,02-11-2026,2028-01-09,120,512.89,y
+ PARACETAMOL  20mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01142,2025-07-16,16-01-2028,0,304.96,no
+omeprazole 10mg, PharmaCare ,Omeprazole, ANTIBIOTIC,RAW-01143,20-03-2026,,5,49.05,y
+pantoprazole 10mg,EverCare,Pantoprazole,analgesic,RAW-01144,"Apr 10, 2026",2029-01-15,5,881.13,False
+amoxicillin 10mg,primeHEALTH,Amoxicillin,vitamin,RAW-01145,2026-11-09,20-09-2028,0,39.85,Yes
+ PARACETAMOL  650mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-01146,29/11/2025,13/03/2028,5,154.18,False
+losartan 20mg,mediONE,Losartan, ANTIBIOTIC,RAW-01147,13/11/2025,2028-02-12,5,113.11,no
+  Ibuprofen 500mg,EverCare,Ibuprofen,analgesic,RAW-01148,26-10-2025,,0,602.66,no
+amoxicillin 500mg,EverCare,Amoxicillin,analgesic,RAW-01149,27/07/2025,"Apr 22, 2027",5,355.19,no
+pantoprazole 20mg,primeHEALTH,Pantoprazole,Antacid,RAW-01150,05/07/2026,"Dec 19, 2026",0,229.89,TRUE
+Cetirizine 250mg,novaLIFE,Cetirizine,vitamin,RAW-01151,"Sep 14, 2025",,120,,y
+pantoprazole 500mg,primeHEALTH,Pantoprazole,analgesic,RAW-01152,"Jul 23, 2026",2028/12/28,5,473.92,y
+paracetamol 10mg,primeHEALTH,Paracetamol,Antacid,RAW-01153,24-09-2026,01/10/2028,0,360.01,y
+Atorvastatin 650mg,EverCare,Atorvastatin, ANTIBIOTIC,RAW-01154,"Jan 19, 2026",2028/02/04,300,831.87,TRUE
+ PARACETAMOL  10mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-01155,15-12-2025,2028-07-03,50,788.53,TRUE
+levothyroxine 500mg,EverCare,Levothyroxine,vitamin,RAW-01156,30/04/2025,20/08/2027,300,257.88,y
+levothyroxine 500mg,EverCare,Levothyroxine, ANTIBIOTIC,RAW-01157,2026-02-01,12-09-2028,300,720.25,TRUE
+losartan 500mg,novaLIFE,Losartan,vitamin,RAW-01158,2026/05/04,20-07-2028,120,358.55,TRUE
+Paracetamol 650mg,novaLIFE,Paracetamol,vitamin,RAW-01159,"Sep 18, 2026",2027/10/31,0,732.67,y
+Atorvastatin 650mg,mediONE,Atorvastatin,vitamin,RAW-01160,"Jun 25, 2025",02-05-2027,120,445.71,False
+amoxicillin 250mg,novaLIFE,Amoxicillin, ANTIBIOTIC,RAW-01161,2026-07-10,2027-10-16,0,498.16,False
+ibuprofen 250mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-01162,29/04/2025,,300,262.93,y
+Atorvastatin 20mg, PharmaCare ,Atorvastatin,vitamin,RAW-01163,02/03/2026,08/10/2027,300,688.49,y
+Atorvastatin 250mg, PharmaCare ,Atorvastatin,vitamin,RAW-01164,19/06/2026,not-a-date,50,120.86,no
+Atorvastatin 250mg, PharmaCare ,Atorvastatin,vitamin,RAW-01164,19/06/2026,not-a-date,50,120.86,no
+omeprazole 20mg,EverCare,Omeprazole,vitamin,RAW-01165,"Jun 14, 2026",24-05-2027,5,397.32,no
+ibuprofen 250mg,mediONE,Ibuprofen,Antacid,RAW-01166,08/09/2026,"Jan 08, 2028",120,678.12,False
+Cetirizine 20mg,mediONE,Cetirizine,vitamin,RAW-01167,15/12/2025,2028/03/05,120,341.94,False
+ibuprofen 500mg,mediONE,Ibuprofen, ANTIBIOTIC,RAW-01168,2026-01-13,18/07/2027,5,791.18,False
+azITHROMYCIN 250mg,primeHEALTH,Azithromycin,analgesic,RAW-01169,"Oct 28, 2025","Oct 14, 2027",-5,406.34,TRUE
+amoxicillin 500mg,EverCare,Amoxicillin, ANTIBIOTIC,RAW-01170,2026-02-28,"Jul 04, 2027",5,584.06,False
+amoxicillin 250mg,novaLIFE,Amoxicillin,analgesic,RAW-01171,2026/04/10,not-a-date,0,502.01,TRUE
+omeprazole 500mg,EverCare,Omeprazole,analgesic,RAW-01172,03/02/2026,31-12-2027,5,287.32,Yes
+Atorvastatin 250mg, PharmaCare ,Atorvastatin,analgesic,RAW-01173,23/04/2025,22/12/2028,120,806.48,y
+azITHROMYCIN 250mg, PharmaCare ,Azithromycin, ANTIBIOTIC,RAW-01174,2026/09/23,13/07/2027,120,338.35,no
+ibuprofen 250mg,primeHEALTH,Ibuprofen, ANTIBIOTIC,RAW-01175,01/01/2026,03-12-2028,0,806.41,Yes
+omeprazole 500mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-01176,18/07/2026,25-06-2028,50,414.9,y
+diclofenac 250mg,primeHEALTH,Diclofenac,vitamin,RAW-01177,2026/09/23,2027-02-27,300,613.0,False
+losartan 20mg,primeHEALTH,Losartan, ANTIBIOTIC,RAW-01178,2025-12-03,"May 24, 2028",300,158.54,no
+ PARACETAMOL  20mg,novaLIFE,Paracetamol,vitamin,RAW-01179,19/11/2025,2027/02/06,120,342.52,Yes
+ibuprofen 10mg, PharmaCare ,Ibuprofen,vitamin,RAW-01180,03-07-2026,06/06/2028,50,136.66,False
+Cetirizine 10mg,mediONE,Cetirizine,Antacid,RAW-01181,11-08-2025,"May 08, 2027",0,139.53,Yes
+amoxicillin 10mg,mediONE,Amoxicillin,vitamin,RAW-01182,2025-10-31,2027-12-28,50,500.93,TRUE
+amoxicillin 500mg,mediONE,Amoxicillin,analgesic,RAW-01183,2026/01/17,2027-03-29,5,509.82,no
+losartan 20mg,novaLIFE,Losartan,Antacid,RAW-01184,2025-11-15,,300,563.38,y
+Atorvastatin 250mg,mediONE,Atorvastatin, ANTIBIOTIC,RAW-01185,"Sep 08, 2025",2027/12/28,300,514.05,TRUE
+losartan 10mg,mediONE,Losartan,Antacid,RAW-01186,2026-03-02,29/11/2028,120,206.01,no
+ibuprofen 10mg,mediONE,Ibuprofen,analgesic,RAW-01187,27/04/2025,06/01/2029,300,825.3,Yes
+  Ibuprofen 10mg,novaLIFE,Ibuprofen,vitamin,RAW-01188,24-09-2026,"Mar 29, 2027",120,315.04,y
+metformin 20mg,EverCare,Metformin, ANTIBIOTIC,RAW-01189,27/12/2025,2027/09/10,300,258.28,Yes
+Cetirizine 10mg,novaLIFE,Cetirizine,analgesic,RAW-01190,25/02/2026,15-03-2028,120,536.61,y
+ibuprofen 500mg,primeHEALTH,Ibuprofen,Antacid,RAW-01191,21-03-2026,2027-03-16,300,670.85,Yes
+ibuprofen 500mg, PharmaCare ,Ibuprofen,vitamin,RAW-01192,"Jul 26, 2025",2028-08-19,0,735.4,Yes
+amoxicillin 650mg, PharmaCare ,Amoxicillin,Antacid,RAW-01193,01/08/2026,"Feb 21, 2028",120,370.73,y
+diclofenac 500mg,mediONE,Diclofenac, ANTIBIOTIC,RAW-01194,2025/12/21,2027/09/10,0,83.26,False
+omeprazole 250mg,novaLIFE,Omeprazole,analgesic,RAW-01195,2026-06-28,"Oct 13, 2026",5,760.79,no
+levothyroxine 650mg, PharmaCare ,Levothyroxine, ANTIBIOTIC,RAW-01196,"Dec 27, 2025",not-a-date,0,556.78,False
+ PARACETAMOL  650mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-01197,2026/02/05,2028-04-01,50,421.48,Yes
+omeprazole 20mg,novaLIFE,Omeprazole,Antacid,RAW-01198,15-04-2026,"Nov 12, 2026",5,731.14,False
+Cetirizine 500mg,mediONE,Cetirizine, ANTIBIOTIC,RAW-01199,2026-01-18,14/05/2027,5,62.29,False
+Paracetamol 500mg,EverCare,Paracetamol,Antacid,RAW-01200,16/09/2026,16-09-2027,120,119.13,False
+losartan 250mg,primeHEALTH,Losartan, ANTIBIOTIC,RAW-01201,"Nov 23, 2025",25-04-2027,0,725.23,False
+losartan 10mg,EverCare,Losartan, ANTIBIOTIC,RAW-01202,2026-01-03,23-01-2029,120,862.68,no
+  Ibuprofen 10mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-01203,27/08/2026,18/09/2027,5,547.49,False
+paracetamol 250mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-01204,26/11/2025,2029/01/07,0,696.7,no
+amoxicillin 20mg,mediONE,Amoxicillin,vitamin,RAW-01205,2026/02/23,2028/04/04,300,695.04,y
+  Ibuprofen 20mg,mediONE,Ibuprofen,vitamin,RAW-01206,"Aug 20, 2025",,120,868.93,False
+levothyroxine 20mg,mediONE,Levothyroxine, ANTIBIOTIC,RAW-01207,2025/04/24,2027/08/29,50,590.33,TRUE
+Cetirizine 650mg,mediONE,Cetirizine,analgesic,RAW-01208,26-11-2026,21/11/2026,120,12.0,y
+pantoprazole 20mg,primeHEALTH,Pantoprazole, ANTIBIOTIC,RAW-01209,2025/09/30,,50,600.35,y
+  Ibuprofen 250mg,primeHEALTH,Ibuprofen,analgesic,RAW-01210,04-04-2026,2027/11/13,5,188.23,no
+omeprazole 250mg,primeHEALTH,Omeprazole, ANTIBIOTIC,RAW-01211,21/08/2026,16-11-2028,50,379.86,TRUE
+ PARACETAMOL  650mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01212,2026-01-18,2028/09/18,0,787.17,TRUE
+Paracetamol 250mg,mediONE,Paracetamol,Antacid,RAW-01213,2025-08-25,2028/03/06,0,556.79,TRUE
+Paracetamol 10mg,mediONE,Paracetamol,analgesic,RAW-01214,21/05/2026,2027-06-24,300,716.05,no
+amoxicillin 500mg,primeHEALTH,Amoxicillin,analgesic,RAW-01215,2025/06/14,10/04/2028,50,abc,False
+ibuprofen 500mg,primeHEALTH,Ibuprofen,vitamin,RAW-01216,"May 20, 2026",2028/02/18,0,672.74,TRUE
+losartan 650mg,novaLIFE,Losartan,Antacid,RAW-01217,"May 11, 2026","Nov 17, 2026",300,889.02,Yes
+amoxicillin 10mg,EverCare,Amoxicillin,Antacid,RAW-01218,2026-09-04,2027/01/17,0,431.35,y
+diclofenac 250mg, PharmaCare ,Diclofenac,Antacid,RAW-01219,"Jan 10, 2026","Apr 12, 2028",0,277.18,no
+  Ibuprofen 650mg,mediONE,Ibuprofen,Antacid,RAW-01220,05-10-2025,06-04-2028,50,372.12,no
+azITHROMYCIN 250mg,novaLIFE,Azithromycin,Antacid,RAW-01221,2026-07-13,2028/06/19,50,877.43,no
+Atorvastatin 500mg,mediONE,Atorvastatin,Antacid,RAW-01222,2026/09/11,21-07-2027,300,822.55,TRUE
+ PARACETAMOL  10mg,mediONE,Paracetamol,analgesic,RAW-01223,2026-10-20,2027-12-15,50,131.83,False
+paracetamol 10mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-01224,26/11/2025,28-01-2027,300,230.34,y
+azITHROMYCIN 250mg,EverCare,Azithromycin,Antacid,RAW-01225,2026/11/13,26/10/2028,300,373.04,no
+omeprazole 20mg,novaLIFE,Omeprazole, ANTIBIOTIC,RAW-01226,"Apr 01, 2026",,120,479.73,y
+Cetirizine 20mg,mediONE,Cetirizine,vitamin,RAW-01227,2026/02/09,2028-07-03,50,452.93,no
+azITHROMYCIN 650mg, PharmaCare ,Azithromycin,analgesic,RAW-01228,2026-07-22,2029/01/21,5,45.78,False
+Paracetamol 500mg,mediONE,Paracetamol,Antacid,RAW-01229,20/02/2026,2028-05-21,0,22.25,False
+Paracetamol 500mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-01230,27/07/2026,"Sep 08, 2027",300,404.64,False
+amoxicillin 500mg,mediONE,Amoxicillin,vitamin,RAW-01231,2026/03/27,"Jul 18, 2027",0,151.16,TRUE
+ibuprofen 10mg,EverCare,Ibuprofen,analgesic,RAW-01232,2026/08/09,04-03-2027,120,431.18,False
+amoxicillin 650mg,primeHEALTH,Amoxicillin, ANTIBIOTIC,RAW-01233,2026-04-15,14-09-2028,120,437.51,no
+losartan 10mg,EverCare,Losartan,Antacid,RAW-01234,2025-11-02,2028/04/27,5,651.91,TRUE
+pantoprazole 20mg, PharmaCare ,Pantoprazole, ANTIBIOTIC,RAW-01235,"Jan 17, 2026",2026-10-31,0,261.7,y
+paracetamol 500mg, PharmaCare ,Paracetamol,analgesic,RAW-01236,10-11-2026,2028/09/16,50,-10,False
+  Ibuprofen 650mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-01237,10-05-2026,2028/08/26,50,429.95,Yes
+pantoprazole 650mg,mediONE,Pantoprazole,analgesic,RAW-01238,2025/11/30,2027/06/14,5,510.57,no
+ibuprofen 10mg,EverCare,Ibuprofen,vitamin,RAW-01239,17/10/2026,2027/12/07,0,890.9,no
+azITHROMYCIN 500mg,novaLIFE,Azithromycin,vitamin,RAW-01240,21/04/2026,17-11-2026,-5,117.05,Yes
+amoxicillin 500mg, PharmaCare ,Amoxicillin,analgesic,RAW-01241,"Aug 01, 2026",not-a-date,300,569.91,TRUE
+metformin 500mg, PharmaCare ,Metformin,Antacid,RAW-01242,2026-11-24,24/02/2028,50,458.29,False
+azITHROMYCIN 650mg,mediONE,Azithromycin,Antacid,RAW-01243,30/11/2025,02/05/2028,-5,568.21,no
+pantoprazole 500mg,mediONE,Pantoprazole,vitamin,RAW-01244,05/04/2026,30/10/2028,5,272.55,y
+Paracetamol 250mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01245,"Aug 02, 2026",21/10/2028,50,394.32,False
+paracetamol 500mg, PharmaCare ,Paracetamol,analgesic,RAW-01246,12/11/2025,,120,690.33,False
+ PARACETAMOL  10mg,EverCare,Paracetamol,Antacid,RAW-01247,"Apr 10, 2026",30-03-2027,300,482.47,no
+pantoprazole 20mg,novaLIFE,Pantoprazole,Antacid,RAW-01248,2025/06/03,"May 19, 2027",300,406.12,no
+levothyroxine 250mg, PharmaCare ,Levothyroxine,analgesic,RAW-01249,14/05/2026,2027/10/30,0,112.66,y
+pantoprazole 250mg, PharmaCare ,Pantoprazole, ANTIBIOTIC,RAW-01250,06/05/2025,2028/08/06,5,170.02,Yes
+metformin 20mg,novaLIFE,Metformin,Antacid,RAW-01251,2025/05/23,2027/06/15,50,93.25,no
+pantoprazole 500mg, PharmaCare ,Pantoprazole,vitamin,RAW-01252,2026-10-16,15/02/2029,5,89.55,False
+azITHROMYCIN 20mg,mediONE,Azithromycin,analgesic,RAW-01253,2026-09-09,"Sep 05, 2027",50,310.54,Yes
+pantoprazole 250mg,primeHEALTH,Pantoprazole,Antacid,RAW-01254,2026-09-06,2028/11/24,5,726.78,y
+paracetamol 500mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-01255,2025-12-04,2028-08-29,300,679.75,y
+pantoprazole 500mg,novaLIFE,Pantoprazole,analgesic,RAW-01256,19-04-2025,"Aug 01, 2027",0,743.68,False
+omeprazole 250mg,primeHEALTH,Omeprazole,Antacid,RAW-01257,29-06-2025,2026-11-06,0,798.36,Yes
+amoxicillin 20mg,EverCare,Amoxicillin, ANTIBIOTIC,RAW-01258,22-02-2026,"Nov 29, 2027",5,719.95,TRUE
+losartan 250mg,primeHEALTH,Losartan,analgesic,RAW-01259,"Nov 21, 2025",2027/04/03,0,45.04,no
+ibuprofen 10mg,novaLIFE,Ibuprofen,analgesic,RAW-01260,2025-05-08,2027-10-09,300,67.42,False
+  Ibuprofen 20mg,EverCare,Ibuprofen,vitamin,RAW-01261,"Jul 26, 2026",2028-04-04,50,582.96,no
+  Ibuprofen 20mg,EverCare,Ibuprofen,vitamin,RAW-01261,"Jul 26, 2026",2028-04-04,50,582.96,no
+metformin 500mg,mediONE,Metformin, ANTIBIOTIC,RAW-01262,"Nov 08, 2025",2027/04/21,120,147.83,y
+losartan 650mg, PharmaCare ,Losartan,Antacid,RAW-01263,2026/06/09,01-08-2028,5,abc,False
+ibuprofen 250mg,primeHEALTH,Ibuprofen, ANTIBIOTIC,RAW-01264,17-01-2026,2027-06-25,0,269.55,TRUE
+diclofenac 650mg,novaLIFE,Diclofenac, ANTIBIOTIC,RAW-01265,2026-10-18,26/12/2028,50,618.03,Yes
+omeprazole 10mg, PharmaCare ,Omeprazole,analgesic,RAW-01266,19-01-2026,24-07-2027,300,827.07,no
+metformin 20mg,mediONE,Metformin,Antacid,RAW-01267,2025-06-17,20-07-2027,5,750.26,TRUE
+losartan 250mg,EverCare,Losartan,Antacid,RAW-01268,2026-02-05,20/05/2027,50,478.33,False
+azITHROMYCIN 500mg,mediONE,Azithromycin,analgesic,RAW-01269,2026/07/09,2027-01-11,120,651.91,no
+ibuprofen 20mg,mediONE,Ibuprofen,vitamin,RAW-01270,2026-08-29,"May 01, 2027",120,899.5,Yes
+ PARACETAMOL  20mg,EverCare,Paracetamol,analgesic,RAW-01271,2025-07-01,"Sep 11, 2027",300,703.23,no
+ibuprofen 250mg,mediONE,Ibuprofen, ANTIBIOTIC,RAW-01272,"Oct 31, 2026","Sep 18, 2027",5,476.24,TRUE
+omeprazole 10mg, PharmaCare ,Omeprazole,vitamin,RAW-01273,05-03-2026,2029/01/30,120,795.23,y
+diclofenac 650mg,EverCare,Diclofenac,Antacid,RAW-01274,2026-07-16,28-12-2026,0,578.97,y
+  Ibuprofen 500mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-01275,08/04/2026,11-02-2028,300,897.27,no
+Atorvastatin 20mg,mediONE,Atorvastatin,Antacid,RAW-01276,01/07/2025,"Jun 13, 2027",50,92.08,y
+metformin 10mg,primeHEALTH,Metformin,vitamin,RAW-01277,2026-10-18,2028-07-17,50,842.68,y
+azITHROMYCIN 250mg, PharmaCare ,Azithromycin,Antacid,RAW-01278,"Aug 03, 2026",2027-12-21,5,59.29,False
+levothyroxine 20mg, PharmaCare ,Levothyroxine,analgesic,RAW-01279,01/09/2026,2028-11-30,120,846.88,no
+  Ibuprofen 650mg,primeHEALTH,Ibuprofen,vitamin,RAW-01280,"Dec 01, 2025",,300,519.12,y
+losartan 500mg,EverCare,Losartan,analgesic,RAW-01281,2026/04/29,08-02-2029,0,280.57,False
+diclofenac 500mg, PharmaCare ,Diclofenac,Antacid,RAW-01282,2025/12/15,2028/02/11,300,51.05,Yes
+paracetamol 250mg,EverCare,Paracetamol,analgesic,RAW-01283,16-11-2025,2028-09-20,0,893.94,TRUE
+Atorvastatin 500mg,EverCare,Atorvastatin,vitamin,RAW-01284,2026/11/14,17-01-2028,5,542.09,y
+diclofenac 10mg, PharmaCare ,Diclofenac,Antacid,RAW-01285,2026/01/31,2028/07/29,120,474.77,False
+losartan 20mg, PharmaCare ,Losartan, ANTIBIOTIC,RAW-01286,21/03/2026,2028-05-11,300,516.84,Yes
+Paracetamol 500mg,EverCare,Paracetamol,analgesic,RAW-01287,2026/02/02,"Dec 13, 2028",300,58.75,False
+Paracetamol 10mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-01288,02-08-2026,2027-12-12,5,285.46,y
+levothyroxine 650mg,novaLIFE,Levothyroxine,analgesic,RAW-01289,26-03-2026,26/03/2028,300,754.01,False
+levothyroxine 250mg, PharmaCare ,Levothyroxine,vitamin,RAW-01290,2026/07/08,2028/05/12,0,765.58,TRUE
+metformin 500mg, PharmaCare ,Metformin,analgesic,RAW-01291,2025/09/12,2027/01/14,120,571.01,False
+diclofenac 10mg,mediONE,Diclofenac,Antacid,RAW-01292,22/08/2026,12/09/2028,300,309.8,TRUE
+Cetirizine 20mg,mediONE,Cetirizine, ANTIBIOTIC,RAW-01293,"Jul 01, 2026",03-01-2029,50,46.1,no
+paracetamol 250mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-01294,2025-06-22,"Nov 15, 2027",0,881.89,Yes
+losartan 500mg,novaLIFE,Losartan,analgesic,RAW-01295,23-12-2025,2029-01-31,0,59.83,y
+ PARACETAMOL  650mg,primeHEALTH,Paracetamol,vitamin,RAW-01296,06/10/2026,11/12/2028,300,528.39,Yes
+azITHROMYCIN 650mg, PharmaCare ,Azithromycin,analgesic,RAW-01297,"Apr 19, 2026",2027-07-14,120,260.54,no
+azITHROMYCIN 10mg,primeHEALTH,Azithromycin,vitamin,RAW-01298,"Oct 05, 2025",12/06/2028,300,673.82,Yes
+Paracetamol 20mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-01299,23/09/2026,2027-07-07,300,243.89,False
+ibuprofen 250mg,primeHEALTH,Ibuprofen,analgesic,RAW-01300,"Jul 18, 2026",28-08-2027,5,825.08,y
+levothyroxine 250mg, PharmaCare ,Levothyroxine,analgesic,RAW-01301,"Aug 12, 2025",,5,79.95,Yes
+ibuprofen 10mg,primeHEALTH,Ibuprofen,analgesic,RAW-01302,01/04/2026,26-08-2028,120,879.03,no
+omeprazole 250mg, PharmaCare ,Omeprazole,vitamin,RAW-01303,21-05-2025,2027/07/08,5,297.49,y
+paracetamol 250mg,EverCare,Paracetamol,analgesic,RAW-01304,15/09/2025,04/12/2026,50,364.54,False
+azITHROMYCIN 10mg,primeHEALTH,Azithromycin, ANTIBIOTIC,RAW-01305,2025-06-23,2027-04-20,-5,92.12,no
+  Ibuprofen 20mg,primeHEALTH,Ibuprofen, ANTIBIOTIC,RAW-01306,"Sep 27, 2025",22-04-2028,120,621.23,no
+pantoprazole 20mg,EverCare,Pantoprazole,vitamin,RAW-01307,2026-03-27,21/03/2028,50,311.24,False
+diclofenac 20mg,primeHEALTH,Diclofenac,vitamin,RAW-01308,22/05/2025,"Dec 23, 2027",0,633.1,False
+metformin 500mg, PharmaCare ,Metformin,Antacid,RAW-01309,15-11-2026,"Oct 13, 2026",0,162.14,no
+ PARACETAMOL  10mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-01310,2025-11-21,,120,621.21,y
+losartan 500mg,EverCare,Losartan,Antacid,RAW-01311,17/09/2026,02-03-2027,120,859.85,False
+Atorvastatin 20mg,novaLIFE,Atorvastatin,analgesic,RAW-01312,2025/05/25,2028-04-22,5,43.63,no
+losartan 20mg,EverCare,Losartan,Antacid,RAW-01313,2025/09/13,14-06-2028,50,275.34,y
+metformin 250mg,novaLIFE,Metformin, ANTIBIOTIC,RAW-01314,05/09/2026,2028/01/16,0,402.85,y
+Cetirizine 10mg,mediONE,Cetirizine,analgesic,RAW-01315,"Oct 27, 2025",15/04/2028,-5,254.66,False
+Atorvastatin 20mg, PharmaCare ,Atorvastatin, ANTIBIOTIC,RAW-01316,14-07-2025,2027/03/13,120,649.5,y
+Atorvastatin 500mg, PharmaCare ,Atorvastatin, ANTIBIOTIC,RAW-01317,13-07-2025,2026/11/19,300,,Yes
+azITHROMYCIN 650mg,mediONE,Azithromycin,analgesic,RAW-01318,2026-10-31,"Oct 15, 2027",300,416.41,no
+  Ibuprofen 20mg,EverCare,Ibuprofen,vitamin,RAW-01319,03/06/2026,26-09-2027,5,359.92,no
+amoxicillin 20mg, PharmaCare ,Amoxicillin, ANTIBIOTIC,RAW-01320,2026/02/02,20/06/2027,300,712.69,y
+levothyroxine 250mg,primeHEALTH,Levothyroxine, ANTIBIOTIC,RAW-01321,17-12-2025,2027-07-04,50,687.73,False
+Paracetamol 20mg,novaLIFE,Paracetamol,analgesic,RAW-01322,08/06/2026,05/06/2028,5,551.06,y
+ PARACETAMOL  20mg,mediONE,Paracetamol,Antacid,RAW-01323,"Oct 26, 2025","Nov 06, 2026",120,507.23,TRUE
+pantoprazole 650mg,EverCare,Pantoprazole,analgesic,RAW-01324,2026-04-15,,300,611.13,False
+Atorvastatin 10mg,mediONE,Atorvastatin,analgesic,RAW-01325,15-06-2026,,50,249.53,no
+Cetirizine 650mg, PharmaCare ,Cetirizine,Antacid,RAW-01326,2026/09/01,2028-01-18,50,202.77,no
+pantoprazole 10mg,mediONE,Pantoprazole,Antacid,RAW-01327,31/07/2025,2028-03-31,120,292.42,Yes
+  Ibuprofen 250mg,EverCare,Ibuprofen,vitamin,RAW-01328,2026/10/25,"Apr 10, 2027",300,118.59,Yes
+Atorvastatin 500mg,novaLIFE,Atorvastatin,vitamin,RAW-01329,29/07/2025,,5,478.84,no
+levothyroxine 650mg,primeHEALTH,Levothyroxine,vitamin,RAW-01330,2025/05/09,"Jan 16, 2029",50,529.37,False
+  Ibuprofen 650mg,EverCare,Ibuprofen,vitamin,RAW-01331,12-06-2026,03-10-2028,50,312.19,TRUE
+diclofenac 20mg,primeHEALTH,Diclofenac,Antacid,RAW-01332,2026-02-09,19-02-2027,0,733.05,no
+levothyroxine 250mg, PharmaCare ,Levothyroxine,analgesic,RAW-01333,21/10/2026,,50,531.83,no
+losartan 250mg, PharmaCare ,Losartan,vitamin,RAW-01334,2026/01/01,20/12/2026,-5,40.07,no
+losartan 250mg,primeHEALTH,Losartan, ANTIBIOTIC,RAW-01335,"Feb 13, 2026",2028/03/26,120,895.64,no
+Cetirizine 10mg, PharmaCare ,Cetirizine,Antacid,RAW-01336,05-09-2025,"Aug 06, 2027",0,762.91,no
+ PARACETAMOL  20mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01337,21/04/2026,2027/04/06,0,179.48,y
+Paracetamol 250mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-01338,22/01/2026,"Dec 10, 2026",0,379.68,y
+omeprazole 650mg, PharmaCare ,Omeprazole,Antacid,RAW-01339,"Nov 06, 2026","Dec 04, 2028",0,167.48,False
+amoxicillin 650mg,novaLIFE,Amoxicillin, ANTIBIOTIC,RAW-01340,2025/11/24,"Jul 10, 2027",5,848.5,Yes
+metformin 10mg,primeHEALTH,Metformin,analgesic,RAW-01341,"Nov 04, 2025",30/04/2028,120,783.44,no
+ PARACETAMOL  10mg,mediONE,Paracetamol,Antacid,RAW-01342,24/04/2026,25/12/2028,300,861.45,no
+Paracetamol 20mg,EverCare,Paracetamol,analgesic,RAW-01343,29-04-2025,"May 18, 2027",0,721.47,no
+metformin 20mg,EverCare,Metformin, ANTIBIOTIC,RAW-01344,06-07-2026,30-03-2027,5,771.57,y
+  Ibuprofen 650mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-01345,2025-09-29,"Oct 22, 2028",120,729.34,y
+amoxicillin 650mg,EverCare,Amoxicillin,vitamin,RAW-01346,2026-03-16,"Dec 12, 2028",0,407.68,no
+Atorvastatin 500mg,EverCare,Atorvastatin,vitamin,RAW-01347,2025-09-06,,5,540.35,no
+omeprazole 650mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-01348,12-07-2026,2028/05/04,5,,False
+azITHROMYCIN 250mg,primeHEALTH,Azithromycin,vitamin,RAW-01349,18-05-2025,2026-11-18,300,731.64,no
+azITHROMYCIN 650mg,mediONE,Azithromycin, ANTIBIOTIC,RAW-01350,2025-06-22,2027/06/10,0,831.07,TRUE
+  Ibuprofen 500mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-01351,29/10/2025,2029/01/22,300,419.59,y
+levothyroxine 250mg,mediONE,Levothyroxine,Antacid,RAW-01352,07/11/2026,2028/07/30,300,600.97,False
+  Ibuprofen 20mg,mediONE,Ibuprofen, ANTIBIOTIC,RAW-01353,2026/05/17,,0,893.04,False
+ PARACETAMOL  20mg,primeHEALTH,Paracetamol,vitamin,RAW-01354,"Aug 05, 2026",29/11/2026,0,115.09,no
+paracetamol 250mg,mediONE,Paracetamol,analgesic,RAW-01355,"Aug 31, 2026",not-a-date,0,170.83,no
+azITHROMYCIN 650mg,primeHEALTH,Azithromycin,vitamin,RAW-01356,07-06-2025,22/06/2027,5,518.98,no
+metformin 250mg, PharmaCare ,Metformin,analgesic,RAW-01357,2026-05-31,22-08-2028,0,708.65,TRUE
+paracetamol 20mg, PharmaCare ,Paracetamol,Antacid,RAW-01358,"Oct 22, 2025",03-03-2027,300,883.97,no
+paracetamol 20mg, PharmaCare ,Paracetamol,Antacid,RAW-01358,"Oct 22, 2025",03-03-2027,300,883.97,no
+paracetamol 20mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01359,2026/05/16,21-10-2027,0,665.03,y
+amoxicillin 500mg,primeHEALTH,Amoxicillin,Antacid,RAW-01360,2025/07/10,2028-12-13,120,255.16,TRUE
+metformin 650mg, PharmaCare ,Metformin,analgesic,RAW-01361,30/10/2025,21/02/2027,50,800.41,False
+levothyroxine 250mg,EverCare,Levothyroxine,analgesic,RAW-01362,"Sep 24, 2025",30/06/2028,300,63.67,Yes
+Cetirizine 10mg,novaLIFE,Cetirizine,Antacid,RAW-01363,08-11-2026,21/02/2027,300,812.0,no
+pantoprazole 250mg,primeHEALTH,Pantoprazole,vitamin,RAW-01364,2026/04/17,2027-07-30,0,abc,False
+amoxicillin 10mg, PharmaCare ,Amoxicillin, ANTIBIOTIC,RAW-01365,19-01-2026,"Oct 25, 2027",50,388.4,False
+pantoprazole 250mg,mediONE,Pantoprazole,analgesic,RAW-01366,2026-07-13,"Jun 25, 2027",0,62.86,no
+paracetamol 10mg,mediONE,Paracetamol,analgesic,RAW-01367,2025/05/12,"Jan 14, 2028",0,387.19,Yes
+diclofenac 650mg,primeHEALTH,Diclofenac,analgesic,RAW-01368,29/08/2025,not-a-date,0,636.83,y
+paracetamol 10mg,novaLIFE,Paracetamol,Antacid,RAW-01369,2025/08/24,not-a-date,5,872.21,TRUE
+omeprazole 650mg, PharmaCare ,Omeprazole,Antacid,RAW-01370,2026/05/10,2027-04-08,0,abc,y
+losartan 650mg,novaLIFE,Losartan, ANTIBIOTIC,RAW-01371,30/08/2025,2027/12/24,0,509.52,y
+Cetirizine 500mg,EverCare,Cetirizine,analgesic,RAW-01372,2025/09/06,"Feb 15, 2029",120,80.25,no
+pantoprazole 500mg,novaLIFE,Pantoprazole,Antacid,RAW-01373,2025/08/01,,50,388.75,Yes
+diclofenac 250mg,mediONE,Diclofenac,Antacid,RAW-01374,2026/08/03,,120,234.56,no
+metformin 20mg,mediONE,Metformin,Antacid,RAW-01375,22/09/2026,09-05-2028,50,897.76,Yes
+  Ibuprofen 20mg,primeHEALTH,Ibuprofen,vitamin,RAW-01376,05/07/2025,,300,837.04,Yes
+ibuprofen 10mg,primeHEALTH,Ibuprofen,analgesic,RAW-01377,07/09/2025,"Jan 21, 2029",300,100.83,no
+omeprazole 650mg, PharmaCare ,Omeprazole,Antacid,RAW-01378,2026/10/11,17-05-2028,5,398.84,y
+levothyroxine 250mg, PharmaCare ,Levothyroxine,analgesic,RAW-01379,31/08/2025,18-12-2026,120,860.62,False
+paracetamol 20mg,mediONE,Paracetamol,Antacid,RAW-01380,2025-08-16,16/04/2028,120,150.94,y
+diclofenac 250mg,EverCare,Diclofenac,vitamin,RAW-01381,04/04/2026,2028/09/28,300,893.82,Yes
+ PARACETAMOL  10mg,mediONE,Paracetamol,vitamin,RAW-01382,08-11-2026,2028/04/13,50,462.31,TRUE
+metformin 500mg,EverCare,Metformin,Antacid,RAW-01383,"Jun 19, 2026",16-01-2028,5,401.91,Yes
+metformin 500mg, PharmaCare ,Metformin, ANTIBIOTIC,RAW-01384,"Sep 28, 2026",2027/07/03,120,603.26,y
+ PARACETAMOL  650mg,primeHEALTH,Paracetamol,Antacid,RAW-01385,14/10/2025,not-a-date,0,464.7,y
+losartan 10mg,primeHEALTH,Losartan,analgesic,RAW-01386,06-05-2025,"Mar 14, 2027",120,899.15,Yes
+Atorvastatin 650mg,primeHEALTH,Atorvastatin, ANTIBIOTIC,RAW-01387,10/04/2026,2027-07-02,120,390.16,False
+  Ibuprofen 20mg,primeHEALTH,Ibuprofen, ANTIBIOTIC,RAW-01388,08-05-2025,"Oct 20, 2028",120,774.5,Yes
+levothyroxine 20mg,EverCare,Levothyroxine,vitamin,RAW-01389,2025-09-25,2027/07/27,300,245.7,TRUE
+omeprazole 20mg,novaLIFE,Omeprazole, ANTIBIOTIC,RAW-01390,"Jan 15, 2026",2028-01-08,50,136.68,TRUE
+metformin 20mg,EverCare,Metformin, ANTIBIOTIC,RAW-01391,2026/07/25,,5,366.12,Yes
+levothyroxine 10mg,primeHEALTH,Levothyroxine,analgesic,RAW-01392,2026/07/13,"Nov 19, 2027",300,522.42,Yes
+ PARACETAMOL  650mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-01393,16/09/2026,2029-02-06,5,682.39,False
+ PARACETAMOL  500mg,EverCare,Paracetamol,analgesic,RAW-01394,"Apr 26, 2026",2027-12-02,5,236.52,TRUE
+diclofenac 250mg,novaLIFE,Diclofenac,analgesic,RAW-01395,14/06/2026,23-07-2027,50,96.65,TRUE
+  Ibuprofen 250mg,mediONE,Ibuprofen, ANTIBIOTIC,RAW-01396,29-04-2025,"Dec 14, 2026",120,838.91,y
+metformin 20mg,EverCare,Metformin, ANTIBIOTIC,RAW-01397,2025-05-20,2028/04/22,0,420.94,TRUE
+ PARACETAMOL  10mg,primeHEALTH,Paracetamol,Antacid,RAW-01398,2026/02/26,26/01/2027,300,361.12,False
+Atorvastatin 20mg,primeHEALTH,Atorvastatin,Antacid,RAW-01399,2026-03-21,"May 28, 2028",300,837.98,TRUE
+amoxicillin 20mg, PharmaCare ,Amoxicillin,analgesic,RAW-01400,"Mar 08, 2026",2029-01-10,300,543.21,TRUE
+ibuprofen 10mg,EverCare,Ibuprofen,vitamin,RAW-01401,16/10/2026,"Dec 22, 2026",0,540.45,False
+amoxicillin 500mg,mediONE,Amoxicillin,vitamin,RAW-01402,"Oct 06, 2025",04/08/2028,300,341.43,Yes
+paracetamol 250mg,primeHEALTH,Paracetamol,vitamin,RAW-01403,23-04-2025,27-02-2027,300,51.79,y
+Atorvastatin 10mg,novaLIFE,Atorvastatin,Antacid,RAW-01404,"Sep 15, 2025",01-12-2026,50,739.97,TRUE
+omeprazole 10mg, PharmaCare ,Omeprazole,analgesic,RAW-01405,"Dec 17, 2025",2026/11/09,50,868.63,no
+ibuprofen 650mg,novaLIFE,Ibuprofen,analgesic,RAW-01406,2026-03-11,05/11/2027,5,309.49,False
+losartan 650mg, PharmaCare ,Losartan, ANTIBIOTIC,RAW-01407,10-12-2025,2026-12-04,120,176.2,no
+diclofenac 10mg,primeHEALTH,Diclofenac,analgesic,RAW-01408,2025-09-18,"Feb 12, 2028",5,555.81,Yes
+Paracetamol 650mg,EverCare,Paracetamol,vitamin,RAW-01409,2026-08-20,not-a-date,300,233.57,Yes
+diclofenac 20mg,EverCare,Diclofenac, ANTIBIOTIC,RAW-01410,15/11/2026,not-a-date,120,450.14,Yes
+Paracetamol 20mg,primeHEALTH,Paracetamol,Antacid,RAW-01411,29/11/2025,2028-12-23,50,894.85,False
+ PARACETAMOL  500mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-01412,"Aug 09, 2026",04/12/2026,5,797.2,TRUE
+azITHROMYCIN 20mg,novaLIFE,Azithromycin,Antacid,RAW-01413,2025/10/31,2028-04-08,50,575.65,no
+  Ibuprofen 500mg,novaLIFE,Ibuprofen,analgesic,RAW-01414,2026-07-27,21/09/2028,50,679.66,False
+  Ibuprofen 650mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-01415,19/11/2025,01-02-2028,5,78.27,False
+  Ibuprofen 20mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-01416,"Jul 15, 2025",2028-07-07,120,226.18,no
+paracetamol 500mg,EverCare,Paracetamol,analgesic,RAW-01417,2025-05-11,11/09/2028,120,21.23,y
+diclofenac 10mg, PharmaCare ,Diclofenac,Antacid,RAW-01418,2026/03/23,29-06-2027,5,551.9,y
+pantoprazole 500mg,mediONE,Pantoprazole,analgesic,RAW-01419,"Mar 02, 2026",02-06-2027,50,,False
+omeprazole 20mg,novaLIFE,Omeprazole,Antacid,RAW-01420,10-02-2026,"Dec 18, 2026",5,236.41,False
+paracetamol 20mg,EverCare,Paracetamol,analgesic,RAW-01421,2026-04-29,2027-10-16,300,637.07,TRUE
+ibuprofen 20mg,EverCare,Ibuprofen,vitamin,RAW-01422,2026/07/27,2028/01/21,50,664.45,y
+metformin 500mg,primeHEALTH,Metformin, ANTIBIOTIC,RAW-01423,29-09-2026,"Aug 29, 2027",5,103.14,False
+ibuprofen 250mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-01424,2026/08/31,2028/06/14,120,165.78,no
+Atorvastatin 10mg,EverCare,Atorvastatin,vitamin,RAW-01425,2026-06-17,2027/06/11,5,886.94,False
+levothyroxine 500mg, PharmaCare ,Levothyroxine, ANTIBIOTIC,RAW-01426,29/04/2025,2027/04/05,0,505.77,Yes
+paracetamol 250mg,primeHEALTH,Paracetamol,vitamin,RAW-01427,2026-11-15,2027-04-08,-5,353.49,Yes
+levothyroxine 250mg,EverCare,Levothyroxine,analgesic,RAW-01428,28-06-2025,2028/06/13,120,118.32,no
+amoxicillin 10mg,mediONE,Amoxicillin,analgesic,RAW-01429,"Aug 27, 2026",21/10/2028,50,588.39,TRUE
+Cetirizine 20mg,mediONE,Cetirizine,analgesic,RAW-01430,2026-07-12,"Aug 23, 2027",300,611.89,no
+azITHROMYCIN 250mg,novaLIFE,Azithromycin,vitamin,RAW-01431,"Aug 19, 2025",28/11/2027,-5,258.26,Yes
+amoxicillin 250mg,primeHEALTH,Amoxicillin,Antacid,RAW-01432,14-10-2026,"Aug 25, 2028",0,815.44,Yes
+azITHROMYCIN 250mg,EverCare,Azithromycin,Antacid,RAW-01433,2026/04/14,"Oct 12, 2026",0,737.97,False
+paracetamol 20mg,primeHEALTH,Paracetamol,vitamin,RAW-01434,15/11/2026,08/05/2028,300,503.03,False
+Atorvastatin 10mg,primeHEALTH,Atorvastatin,vitamin,RAW-01435,2026/11/15,"Apr 15, 2028",300,513.52,Yes
+amoxicillin 250mg,mediONE,Amoxicillin, ANTIBIOTIC,RAW-01436,16/11/2025,24/12/2027,0,808.15,Yes
+ PARACETAMOL  500mg, PharmaCare ,Paracetamol,vitamin,RAW-01437,2025-09-15,01-12-2028,300,749.62,TRUE
+ PARACETAMOL  20mg,EverCare,Paracetamol,Antacid,RAW-01438,2026-11-25,18-05-2028,0,331.47,False
+omeprazole 10mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-01439,06-02-2026,28/08/2028,120,707.81,Yes
+Atorvastatin 20mg,EverCare,Atorvastatin,analgesic,RAW-01440,"Oct 14, 2025",31-12-2027,5,435.0,Yes
+diclofenac 650mg,mediONE,Diclofenac,Antacid,RAW-01441,"Nov 20, 2025",2027-02-23,50,341.84,y
+Paracetamol 250mg,mediONE,Paracetamol,analgesic,RAW-01442,"Jul 09, 2026","Oct 21, 2027",300,,no
+levothyroxine 650mg, PharmaCare ,Levothyroxine, ANTIBIOTIC,RAW-01443,2025/10/07,"Dec 04, 2026",5,779.42,y
+amoxicillin 650mg,primeHEALTH,Amoxicillin, ANTIBIOTIC,RAW-01444,2026-11-25,,300,623.07,no
+Cetirizine 250mg,EverCare,Cetirizine,analgesic,RAW-01445,2025-10-28,18-04-2028,-5,709.81,Yes
+Atorvastatin 650mg,mediONE,Atorvastatin,Antacid,RAW-01446,29/11/2026,2028-01-28,0,390.39,False
+paracetamol 20mg,mediONE,Paracetamol,vitamin,RAW-01447,14-07-2026,"Nov 13, 2026",120,615.63,Yes
+levothyroxine 20mg,EverCare,Levothyroxine,vitamin,RAW-01448,"Apr 22, 2025",08-05-2028,5,135.36,y
+metformin 20mg,mediONE,Metformin,vitamin,RAW-01449,2026-04-26,07-12-2027,50,430.27,y
+diclofenac 20mg,mediONE,Diclofenac,analgesic,RAW-01450,09-07-2026,06-05-2027,0,695.76,TRUE
+paracetamol 500mg, PharmaCare ,Paracetamol,Antacid,RAW-01451,"Dec 05, 2025",2028/08/20,5,804.24,TRUE
+metformin 500mg,primeHEALTH,Metformin,analgesic,RAW-01452,"Dec 20, 2025","Mar 15, 2027",120,881.32,False
+ibuprofen 20mg, PharmaCare ,Ibuprofen,Antacid,RAW-01453,18/05/2025,14-10-2028,300,496.97,False
+levothyroxine 650mg,novaLIFE,Levothyroxine,analgesic,RAW-01454,"Oct 11, 2025",2028-04-16,0,405.46,TRUE
+omeprazole 20mg,EverCare,Omeprazole,analgesic,RAW-01455,2025/12/22,"Oct 18, 2027",300,743.94,TRUE
+omeprazole 20mg,EverCare,Omeprazole,analgesic,RAW-01455,2025/12/22,"Oct 18, 2027",300,743.94,TRUE
+levothyroxine 650mg,EverCare,Levothyroxine,analgesic,RAW-01456,13/08/2026,,50,602.81,Yes
+ PARACETAMOL  250mg,primeHEALTH,Paracetamol,vitamin,RAW-01457,2025-08-14,2027-11-12,0,726.84,no
+Paracetamol 250mg, PharmaCare ,Paracetamol,analgesic,RAW-01458,2025-10-11,25/10/2027,50,84.01,no
+Paracetamol 10mg,mediONE,Paracetamol,analgesic,RAW-01459,13-01-2026,12-05-2028,0,abc,Yes
+amoxicillin 500mg,mediONE,Amoxicillin,vitamin,RAW-01460,2026-05-27,2027/10/01,300,399.87,False
+azITHROMYCIN 500mg, PharmaCare ,Azithromycin,analgesic,RAW-01461,2026-07-21,2028-04-26,300,583.08,Yes
+Cetirizine 650mg, PharmaCare ,Cetirizine,analgesic,RAW-01462,23/04/2026,2028-12-10,300,256.92,False
+paracetamol 20mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-01463,2026/02/12,,300,860.32,TRUE
+amoxicillin 500mg,primeHEALTH,Amoxicillin,analgesic,RAW-01464,2025-11-13,24/09/2027,120,62.8,False
+Atorvastatin 10mg, PharmaCare ,Atorvastatin,vitamin,RAW-01465,2025/05/19,,120,49.24,TRUE
+azITHROMYCIN 500mg,primeHEALTH,Azithromycin,vitamin,RAW-01466,"Apr 21, 2026",16-05-2028,50,28.25,False
+diclofenac 500mg,primeHEALTH,Diclofenac,Antacid,RAW-01467,23-12-2025,22/05/2027,0,199.14,no
+levothyroxine 10mg,EverCare,Levothyroxine, ANTIBIOTIC,RAW-01468,26/05/2026,2028/01/24,300,176.23,no
+  Ibuprofen 650mg,primeHEALTH,Ibuprofen,analgesic,RAW-01469,25-08-2026,,0,582.4,no
+paracetamol 20mg,primeHEALTH,Paracetamol,vitamin,RAW-01470,"May 10, 2025",16-03-2028,5,113.82,no
+diclofenac 500mg,EverCare,Diclofenac,vitamin,RAW-01471,24-11-2026,04-09-2028,120,790.05,y
+pantoprazole 500mg, PharmaCare ,Pantoprazole,vitamin,RAW-01472,02/09/2026,2028/11/03,50,51.32,Yes
+levothyroxine 500mg,EverCare,Levothyroxine, ANTIBIOTIC,RAW-01473,2025-08-19,27/03/2028,120,802.04,False
+ PARACETAMOL  250mg, PharmaCare ,Paracetamol,analgesic,RAW-01474,2025/12/13,2027/05/30,-5,633.38,no
+ PARACETAMOL  650mg,primeHEALTH,Paracetamol,analgesic,RAW-01475,2025-06-11,2028/03/28,0,513.33,y
+Cetirizine 500mg,primeHEALTH,Cetirizine,vitamin,RAW-01476,31/05/2025,2028/04/26,300,516.39,Yes
+Cetirizine 20mg,EverCare,Cetirizine, ANTIBIOTIC,RAW-01477,2025-06-19,,50,436.09,y
+Cetirizine 20mg,novaLIFE,Cetirizine,analgesic,RAW-01478,2026-06-25,"May 28, 2028",300,865.69,y
+Paracetamol 500mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-01479,30/07/2025,05/12/2026,300,123.44,Yes
+  Ibuprofen 250mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-01480,2026-02-19,23/07/2027,300,68.77,no
+azITHROMYCIN 250mg, PharmaCare ,Azithromycin, ANTIBIOTIC,RAW-01481,23/07/2026,,0,645.81,no
+azITHROMYCIN 10mg, PharmaCare ,Azithromycin,analgesic,RAW-01482,"Jul 09, 2025",2027-02-18,5,701.39,TRUE
+levothyroxine 250mg, PharmaCare ,Levothyroxine,vitamin,RAW-01483,"Oct 10, 2025",2027-04-30,0,715.81,False
+amoxicillin 10mg,mediONE,Amoxicillin,vitamin,RAW-01484,2026-08-24,28/05/2027,0,891.69,False
+  Ibuprofen 10mg,mediONE,Ibuprofen,Antacid,RAW-01485,20/10/2026,2027/03/22,300,850.26,y
+pantoprazole 650mg,mediONE,Pantoprazole,vitamin,RAW-01486,"Sep 23, 2026",16/11/2027,0,190.69,Yes
+metformin 250mg,mediONE,Metformin,vitamin,RAW-01487,20/11/2025,"Oct 23, 2027",120,680.3,False
+levothyroxine 500mg,novaLIFE,Levothyroxine,Antacid,RAW-01488,2026-09-05,"Jan 11, 2029",0,265.38,False
+Cetirizine 10mg,EverCare,Cetirizine,vitamin,RAW-01489,13/05/2026,21/06/2028,300,17.6,False
+ibuprofen 500mg, PharmaCare ,Ibuprofen,Antacid,RAW-01490,2026/06/11,2027-12-29,5,709.39,TRUE
+  Ibuprofen 500mg,EverCare,Ibuprofen,analgesic,RAW-01491,2026/08/19,2028-03-19,120,538.77,False
+Paracetamol 500mg, PharmaCare ,Paracetamol,Antacid,RAW-01492,16/01/2026,2028-10-08,300,244.67,no
+azITHROMYCIN 650mg,novaLIFE,Azithromycin, ANTIBIOTIC,RAW-01493,2025-08-16,20-04-2027,50,210.17,no
+ PARACETAMOL  250mg,primeHEALTH,Paracetamol,vitamin,RAW-01494,2025/11/21,"Apr 04, 2028",50,247.7,TRUE
+omeprazole 650mg, PharmaCare ,Omeprazole,vitamin,RAW-01495,23-08-2025,09-10-2028,50,330.84,y
+omeprazole 650mg, PharmaCare ,Omeprazole,Antacid,RAW-01496,24/10/2025,2028/10/25,120,66.59,Yes
+Paracetamol 650mg,mediONE,Paracetamol,Antacid,RAW-01497,11/02/2026,2028-04-11,300,282.65,False
+Atorvastatin 500mg, PharmaCare ,Atorvastatin,analgesic,RAW-01498,"Jan 04, 2026",2027/10/26,50,171.73,TRUE
+Paracetamol 500mg,mediONE,Paracetamol,Antacid,RAW-01499,2025/11/19,2028-06-04,120,734.14,y
+ibuprofen 500mg,mediONE,Ibuprofen,vitamin,RAW-01500,2026/06/22,2029-01-24,50,200.01,False
+ibuprofen 10mg,mediONE,Ibuprofen,vitamin,RAW-01501,2026/04/13,not-a-date,0,,TRUE
+levothyroxine 500mg,novaLIFE,Levothyroxine,Antacid,RAW-01502,08/07/2026,31-12-2026,120,839.95,no
+amoxicillin 650mg, PharmaCare ,Amoxicillin,analgesic,RAW-01503,2026/06/03,"Mar 11, 2028",120,452.53,False
+diclofenac 650mg,primeHEALTH,Diclofenac, ANTIBIOTIC,RAW-01504,02/07/2026,"Jan 09, 2028",300,616.95,False
+paracetamol 250mg,EverCare,Paracetamol,analgesic,RAW-01505,2026-02-18,2028-08-02,50,734.17,TRUE
+amoxicillin 20mg, PharmaCare ,Amoxicillin,analgesic,RAW-01506,15-10-2026,,120,168.58,no
+amoxicillin 10mg,mediONE,Amoxicillin, ANTIBIOTIC,RAW-01507,"May 15, 2026",not-a-date,-5,871.22,y
+diclofenac 250mg, PharmaCare ,Diclofenac,vitamin,RAW-01508,12/07/2025,15/11/2026,120,322.45,Yes
+Atorvastatin 500mg, PharmaCare ,Atorvastatin, ANTIBIOTIC,RAW-01509,20/04/2025,19/02/2028,50,323.5,no
+Paracetamol 10mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-01510,12-04-2026,2027/04/23,5,abc,no
+Paracetamol 500mg,EverCare,Paracetamol,vitamin,RAW-01511,2025-09-23,13-03-2028,120,817.58,y
+Paracetamol 10mg,primeHEALTH,Paracetamol,analgesic,RAW-01512,09/07/2025,2027/02/11,5,97.82,False
+ PARACETAMOL  650mg,primeHEALTH,Paracetamol,vitamin,RAW-01513,13-05-2025,2028/05/04,5,867.66,y
+pantoprazole 650mg, PharmaCare ,Pantoprazole, ANTIBIOTIC,RAW-01514,14/10/2025,"Sep 08, 2027",5,881.91,no
+levothyroxine 20mg,EverCare,Levothyroxine, ANTIBIOTIC,RAW-01515,13/11/2026,2028/11/21,5,891.45,no
+azITHROMYCIN 650mg,novaLIFE,Azithromycin,analgesic,RAW-01516,"Oct 12, 2025",,300,310.41,no
+pantoprazole 10mg,primeHEALTH,Pantoprazole,Antacid,RAW-01517,2026-03-25,,300,363.17,no
+paracetamol 10mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01518,"Jan 12, 2026",05-05-2028,300,22.06,no
+Cetirizine 250mg,novaLIFE,Cetirizine,Antacid,RAW-01519,"Jun 28, 2025","Aug 20, 2028",120,353.64,Yes
+amoxicillin 650mg,novaLIFE,Amoxicillin,analgesic,RAW-01520,2026-03-18,06/01/2029,0,391.03,y
+diclofenac 650mg, PharmaCare ,Diclofenac,Antacid,RAW-01521,"Dec 28, 2025",2026/10/28,0,344.62,y
+omeprazole 650mg,primeHEALTH,Omeprazole, ANTIBIOTIC,RAW-01522,2026-05-25,,5,-10,Yes
+Atorvastatin 10mg,primeHEALTH,Atorvastatin,vitamin,RAW-01523,"Aug 24, 2026",2028-08-18,0,518.7,y
+Atorvastatin 10mg,primeHEALTH,Atorvastatin,vitamin,RAW-01524,11/10/2025,,120,156.83,Yes
+diclofenac 20mg,EverCare,Diclofenac,vitamin,RAW-01525,2026/05/25,"Aug 08, 2028",0,311.82,False
+amoxicillin 500mg,primeHEALTH,Amoxicillin,Antacid,RAW-01526,02-05-2026,2028/09/11,50,546.33,no
+paracetamol 20mg,mediONE,Paracetamol,Antacid,RAW-01527,"Dec 23, 2025",15/02/2027,0,323.26,False
+  Ibuprofen 650mg,EverCare,Ibuprofen,vitamin,RAW-01528,"May 03, 2025",06-01-2029,0,abc,TRUE
+  Ibuprofen 20mg,mediONE,Ibuprofen,vitamin,RAW-01529,11/09/2025,2027/08/11,120,797.48,False
+levothyroxine 650mg,novaLIFE,Levothyroxine,Antacid,RAW-01530,20/09/2025,14-11-2026,0,-10,False
+ibuprofen 250mg,EverCare,Ibuprofen,Antacid,RAW-01531,31/10/2025,"May 11, 2028",120,107.82,y
+azITHROMYCIN 10mg, PharmaCare ,Azithromycin, ANTIBIOTIC,RAW-01532,"Apr 16, 2026",30-11-2026,0,321.29,False
+losartan 500mg,EverCare,Losartan,Antacid,RAW-01533,2025/09/20,30-12-2026,300,508.04,False
+amoxicillin 650mg,novaLIFE,Amoxicillin, ANTIBIOTIC,RAW-01534,03-10-2025,21-06-2027,50,848.47,TRUE
+diclofenac 250mg,novaLIFE,Diclofenac,Antacid,RAW-01535,2026/01/22,2027/11/20,300,550.64,False
+  Ibuprofen 500mg,EverCare,Ibuprofen, ANTIBIOTIC,RAW-01536,21/04/2025,04-12-2027,-5,754.73,no
+paracetamol 20mg,EverCare,Paracetamol,Antacid,RAW-01537,2025-12-29,2027/02/19,5,605.42,no
+Paracetamol 250mg,primeHEALTH,Paracetamol,analgesic,RAW-01538,"Nov 22, 2026",2028/11/27,0,112.48,TRUE
+  Ibuprofen 20mg, PharmaCare ,Ibuprofen,analgesic,RAW-01539,09/12/2025,"Jul 17, 2028",120,127.4,Yes
+paracetamol 650mg,mediONE,Paracetamol,analgesic,RAW-01540,19/02/2026,"Aug 18, 2027",5,208.87,TRUE
+ PARACETAMOL  500mg, PharmaCare ,Paracetamol,Antacid,RAW-01541,2026/08/05,26-01-2028,50,539.47,TRUE
+losartan 10mg,novaLIFE,Losartan,Antacid,RAW-01542,28/11/2026,2027-12-25,300,71.22,TRUE
+azITHROMYCIN 650mg, PharmaCare ,Azithromycin,Antacid,RAW-01543,20/10/2025,2027-01-05,300,52.77,no
+pantoprazole 10mg, PharmaCare ,Pantoprazole,Antacid,RAW-01544,"Jun 22, 2026",07/11/2028,5,417.19,no
+losartan 250mg,primeHEALTH,Losartan,analgesic,RAW-01545,2026-11-11,"Aug 20, 2028",120,626.9,y
+diclofenac 650mg,mediONE,Diclofenac,vitamin,RAW-01546,"Jul 09, 2026","Jul 25, 2027",0,726.2,TRUE
+ PARACETAMOL  10mg,novaLIFE,Paracetamol,analgesic,RAW-01547,06/03/2026,18-11-2026,50,213.26,no
+pantoprazole 20mg, PharmaCare ,Pantoprazole, ANTIBIOTIC,RAW-01548,16/02/2026,22/09/2027,50,680.96,no
+metformin 500mg,mediONE,Metformin, ANTIBIOTIC,RAW-01549,05/04/2026,,-5,520.52,Yes
+ibuprofen 250mg,primeHEALTH,Ibuprofen,Antacid,RAW-01550,2026-04-20,"Dec 03, 2027",0,390.72,False
+pantoprazole 10mg, PharmaCare ,Pantoprazole,Antacid,RAW-01551,08-07-2026,2028/06/26,50,676.07,no
+paracetamol 250mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01552,06-06-2026,2028/11/01,50,161.86,no
+paracetamol 250mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01552,06-06-2026,2028/11/01,50,161.86,no
+paracetamol 500mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-01553,26-05-2025,2026/12/19,0,648.75,Yes
+levothyroxine 650mg,mediONE,Levothyroxine,vitamin,RAW-01554,"Oct 02, 2026","Oct 19, 2028",50,496.35,TRUE
+pantoprazole 650mg,novaLIFE,Pantoprazole,analgesic,RAW-01555,"Oct 03, 2025",not-a-date,300,172.76,TRUE
+losartan 20mg,mediONE,Losartan, ANTIBIOTIC,RAW-01556,12/04/2026,05/01/2028,120,312.14,TRUE
+Atorvastatin 250mg, PharmaCare ,Atorvastatin, ANTIBIOTIC,RAW-01557,"Dec 14, 2025",2028/11/25,50,654.99,no
+losartan 500mg,EverCare,Losartan,vitamin,RAW-01558,2025/08/25,28/12/2026,0,51.96,Yes
+ibuprofen 650mg,primeHEALTH,Ibuprofen,Antacid,RAW-01559,2025-05-13,2028/11/09,0,54.04,no
+Atorvastatin 500mg,EverCare,Atorvastatin,Antacid,RAW-01560,2025-12-05,not-a-date,300,325.91,False
+ PARACETAMOL  500mg, PharmaCare ,Paracetamol,analgesic,RAW-01561,04-06-2026,"Feb 27, 2028",5,414.42,TRUE
+Paracetamol 500mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-01562,2026-08-07,31-10-2027,50,584.98,y
+pantoprazole 500mg,primeHEALTH,Pantoprazole,Antacid,RAW-01563,2026-05-07,08-08-2027,0,758.15,TRUE
+omeprazole 250mg,mediONE,Omeprazole,Antacid,RAW-01564,13/06/2026,,120,619.08,False
+omeprazole 650mg,novaLIFE,Omeprazole, ANTIBIOTIC,RAW-01565,"May 28, 2026",21/07/2028,300,378.56,False
+omeprazole 650mg,EverCare,Omeprazole,analgesic,RAW-01566,09/06/2026,2027/10/13,120,365.44,y
+Paracetamol 250mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-01567,2025-11-18,21/03/2027,0,832.41,no
+Atorvastatin 650mg, PharmaCare ,Atorvastatin,vitamin,RAW-01568,11/01/2026,2028/09/27,120,604.85,y
+azITHROMYCIN 650mg,mediONE,Azithromycin,Antacid,RAW-01569,2026-05-30,,50,564.92,no
+ibuprofen 250mg, PharmaCare ,Ibuprofen,analgesic,RAW-01570,2026-04-16,2028-11-27,300,767.38,no
+pantoprazole 500mg,mediONE,Pantoprazole,Antacid,RAW-01571,2026/08/26,2027-04-06,50,821.41,no
+pantoprazole 10mg,EverCare,Pantoprazole,Antacid,RAW-01572,23-05-2025,"Mar 05, 2028",0,528.74,y
+metformin 250mg,EverCare,Metformin,vitamin,RAW-01573,"Oct 28, 2025",19/08/2027,0,355.56,y
+omeprazole 500mg,novaLIFE,Omeprazole,analgesic,RAW-01574,2026/01/13,"Dec 13, 2028",50,365.37,False
+azITHROMYCIN 500mg, PharmaCare ,Azithromycin, ANTIBIOTIC,RAW-01575,2026-04-22,2027-04-13,120,169.35,TRUE
+azITHROMYCIN 250mg,EverCare,Azithromycin,analgesic,RAW-01576,2026-10-15,28-06-2028,0,442.18,False
+pantoprazole 20mg,EverCare,Pantoprazole,analgesic,RAW-01577,30/08/2025,"Nov 27, 2028",300,257.14,y
+azITHROMYCIN 500mg, PharmaCare ,Azithromycin,analgesic,RAW-01578,2026-08-09,2026-10-31,120,28.63,Yes
+amoxicillin 500mg,mediONE,Amoxicillin,Antacid,RAW-01579,18/06/2026,2027/04/27,0,,TRUE
+ibuprofen 20mg,EverCare,Ibuprofen, ANTIBIOTIC,RAW-01580,2026/04/04,12-10-2026,5,759.78,y
+paracetamol 250mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-01581,2025/08/26,"Sep 24, 2028",120,840.87,no
+levothyroxine 20mg,novaLIFE,Levothyroxine,analgesic,RAW-01582,2025/11/01,07/05/2027,120,84.14,False
+Paracetamol 10mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01583,22/08/2025,not-a-date,50,106.71,y
+diclofenac 500mg, PharmaCare ,Diclofenac,Antacid,RAW-01584,09/05/2026,2028/10/14,300,660.67,False
+azITHROMYCIN 20mg,mediONE,Azithromycin,vitamin,RAW-01585,27-09-2026,2027-09-09,120,94.53,y
+Paracetamol 250mg,primeHEALTH,Paracetamol,vitamin,RAW-01586,2025-05-28,10-08-2028,0,425.71,False
+levothyroxine 20mg,novaLIFE,Levothyroxine,Antacid,RAW-01587,"Aug 09, 2026","Jun 09, 2028",300,491.51,no
+azITHROMYCIN 250mg,EverCare,Azithromycin,Antacid,RAW-01588,2026/06/29,31-10-2027,120,689.71,Yes
+Paracetamol 650mg,novaLIFE,Paracetamol,vitamin,RAW-01589,2025-08-29,2028/07/03,5,208.93,False
+azITHROMYCIN 650mg,primeHEALTH,Azithromycin,Antacid,RAW-01590,2026-07-14,2028-06-24,120,559.43,False
+Atorvastatin 20mg,primeHEALTH,Atorvastatin,Antacid,RAW-01591,2025/10/21,2028-05-08,300,620.54,TRUE
+losartan 20mg,novaLIFE,Losartan,analgesic,RAW-01592,"Apr 25, 2025",2027-07-20,5,723.76,False
+ibuprofen 650mg,primeHEALTH,Ibuprofen,Antacid,RAW-01593,2025/08/18,17-07-2028,300,484.56,y
+paracetamol 650mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-01594,2026-02-07,2028/12/30,300,789.5,Yes
+Paracetamol 10mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-01595,11-07-2026,"Nov 20, 2026",300,64.47,y
+pantoprazole 650mg, PharmaCare ,Pantoprazole,analgesic,RAW-01596,28-11-2025,07/12/2028,-5,520.09,False
+  Ibuprofen 20mg, PharmaCare ,Ibuprofen,analgesic,RAW-01597,15/05/2025,"Jun 11, 2028",0,380.23,False
+diclofenac 650mg,primeHEALTH,Diclofenac,analgesic,RAW-01598,2026/11/17,,50,686.2,y
+amoxicillin 500mg,primeHEALTH,Amoxicillin,Antacid,RAW-01599,"Nov 13, 2026","Oct 12, 2027",300,513.15,False
+Atorvastatin 250mg,mediONE,Atorvastatin,analgesic,RAW-01600,2025-07-04,2028-10-18,300,378.86,no
+Cetirizine 650mg, PharmaCare ,Cetirizine,analgesic,RAW-01601,"Jul 28, 2026",,50,872.35,False
+  Ibuprofen 650mg, PharmaCare ,Ibuprofen,analgesic,RAW-01602,24-09-2025,25-11-2027,0,710.78,TRUE
+Atorvastatin 20mg,mediONE,Atorvastatin,analgesic,RAW-01603,10-09-2025,28-02-2027,5,771.05,no
+ibuprofen 650mg,novaLIFE,Ibuprofen,Antacid,RAW-01604,2025/09/06,"Jul 02, 2027",120,266.83,no
+Atorvastatin 10mg, PharmaCare ,Atorvastatin,Antacid,RAW-01605,31-12-2025,31/01/2029,50,-10,TRUE
+ibuprofen 250mg, PharmaCare ,Ibuprofen,analgesic,RAW-01606,2026-06-13,2028-06-12,-5,123.68,False
+ibuprofen 500mg,EverCare,Ibuprofen,Antacid,RAW-01607,13-08-2025,20-12-2027,300,559.56,y
+amoxicillin 500mg,mediONE,Amoxicillin,vitamin,RAW-01608,2026-05-29,19/08/2027,50,774.7,y
+amoxicillin 10mg,novaLIFE,Amoxicillin,Antacid,RAW-01609,2025/11/18,2028-01-13,0,576.69,Yes
+  Ibuprofen 10mg,primeHEALTH,Ibuprofen,Antacid,RAW-01610,2025-08-22,05/02/2028,5,135.62,False
+ PARACETAMOL  650mg,mediONE,Paracetamol,Antacid,RAW-01611,27/01/2026,"May 17, 2028",50,546.7,False
+metformin 20mg, PharmaCare ,Metformin, ANTIBIOTIC,RAW-01612,2026/10/30,2027/02/15,0,71.1,y
+Paracetamol 10mg,primeHEALTH,Paracetamol,vitamin,RAW-01613,23/10/2026,2028/03/12,300,717.02,Yes
+  Ibuprofen 20mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-01614,11-09-2025,2028-09-10,0,282.1,no
+omeprazole 20mg, PharmaCare ,Omeprazole,Antacid,RAW-01615,10-10-2026,not-a-date,0,620.15,False
+omeprazole 250mg,novaLIFE,Omeprazole, ANTIBIOTIC,RAW-01616,28/07/2025,02/11/2027,120,68.12,False
+Paracetamol 20mg,EverCare,Paracetamol,analgesic,RAW-01617,2025-04-20,"Oct 31, 2027",50,532.91,Yes
+paracetamol 20mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-01618,2025-05-12,2027/06/01,-5,751.07,Yes
+metformin 20mg,EverCare,Metformin,Antacid,RAW-01619,2025/10/07,04-08-2027,50,665.15,y
+azITHROMYCIN 10mg,novaLIFE,Azithromycin, ANTIBIOTIC,RAW-01620,2025/11/16,07-05-2028,120,641.88,Yes
+pantoprazole 20mg,mediONE,Pantoprazole, ANTIBIOTIC,RAW-01621,09-10-2026,"Dec 23, 2026",120,552.19,y
+metformin 500mg,novaLIFE,Metformin,Antacid,RAW-01622,2025-08-25,2028-01-27,300,825.15,TRUE
+diclofenac 500mg, PharmaCare ,Diclofenac,analgesic,RAW-01623,21/09/2025,2027/03/23,300,172.18,y
+metformin 650mg,EverCare,Metformin,analgesic,RAW-01624,12-09-2025,2027-02-04,300,447.6,TRUE
+Atorvastatin 250mg,EverCare,Atorvastatin,analgesic,RAW-01625,07-11-2026,2028/07/04,5,406.31,TRUE
+Paracetamol 20mg,novaLIFE,Paracetamol,analgesic,RAW-01626,"Sep 21, 2025",01/06/2028,50,747.86,Yes
+diclofenac 650mg,EverCare,Diclofenac,analgesic,RAW-01627,2026-05-15,2027-11-19,0,224.61,no
+pantoprazole 20mg,primeHEALTH,Pantoprazole,analgesic,RAW-01628,2026/07/25,08-02-2028,50,226.58,Yes
+azITHROMYCIN 20mg, PharmaCare ,Azithromycin,Antacid,RAW-01629,30/12/2025,2029-01-04,0,301.69,False
+ibuprofen 10mg,primeHEALTH,Ibuprofen,analgesic,RAW-01630,20/09/2026,2028/09/23,120,134.48,TRUE
+metformin 20mg,novaLIFE,Metformin,Antacid,RAW-01631,"Oct 16, 2025",13-05-2027,300,16.33,Yes
+amoxicillin 650mg, PharmaCare ,Amoxicillin,Antacid,RAW-01632,26-08-2025,07-01-2027,120,443.74,Yes
+ PARACETAMOL  10mg,primeHEALTH,Paracetamol,vitamin,RAW-01633,06/02/2026,2028/09/05,5,820.8,False
+paracetamol 500mg,EverCare,Paracetamol,analgesic,RAW-01634,"May 22, 2025","Dec 03, 2028",50,272.54,TRUE
+  Ibuprofen 250mg,novaLIFE,Ibuprofen, ANTIBIOTIC,RAW-01635,04-10-2025,,300,421.03,y
+pantoprazole 650mg,mediONE,Pantoprazole, ANTIBIOTIC,RAW-01636,"Oct 07, 2025",23-11-2026,0,508.59,no
+paracetamol 650mg,novaLIFE,Paracetamol,Antacid,RAW-01637,"Jul 07, 2026","May 12, 2027",300,244.33,Yes
+metformin 20mg,primeHEALTH,Metformin,vitamin,RAW-01638,"Apr 09, 2026",01/01/2029,300,719.59,TRUE
+azITHROMYCIN 20mg,novaLIFE,Azithromycin,Antacid,RAW-01639,27-11-2026,2027/04/06,50,463.14,Yes
+pantoprazole 500mg,mediONE,Pantoprazole,vitamin,RAW-01640,2025/12/29,18/01/2028,0,800.56,y
+ PARACETAMOL  250mg,EverCare,Paracetamol,analgesic,RAW-01641,2025/11/03,28-01-2029,0,852.93,False
+ibuprofen 20mg,novaLIFE,Ibuprofen,vitamin,RAW-01642,"Aug 06, 2025",14-11-2028,5,200.86,Yes
+pantoprazole 650mg,novaLIFE,Pantoprazole, ANTIBIOTIC,RAW-01643,2026/08/26,2026/10/19,-5,848.45,False
+paracetamol 500mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01644,21/05/2025,24-02-2027,5,832.21,Yes
+Atorvastatin 250mg,primeHEALTH,Atorvastatin,Antacid,RAW-01645,2025-12-01,2027-02-25,50,60.37,y
+ibuprofen 500mg,EverCare,Ibuprofen,Antacid,RAW-01646,2026-02-26,18/12/2028,0,439.62,no
+Paracetamol 650mg,novaLIFE,Paracetamol,vitamin,RAW-01647,22/05/2025,2026/11/08,300,672.52,no
+Paracetamol 650mg, PharmaCare ,Paracetamol, ANTIBIOTIC,RAW-01648,"Sep 11, 2026",12/08/2027,0,802.17,Yes
+ PARACETAMOL  20mg, PharmaCare ,Paracetamol,analgesic,RAW-01649,"Oct 09, 2026",,300,621.91,Yes
+ PARACETAMOL  20mg, PharmaCare ,Paracetamol,analgesic,RAW-01649,"Oct 09, 2026",,300,621.91,Yes
+Paracetamol 20mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-01650,"Oct 18, 2025",09/08/2028,5,38.3,False
+azITHROMYCIN 500mg,primeHEALTH,Azithromycin,Antacid,RAW-01651,2026-09-20,"Apr 30, 2027",300,311.68,Yes
+ PARACETAMOL  10mg,primeHEALTH,Paracetamol,analgesic,RAW-01652,26/03/2026,2029/01/05,0,202.41,Yes
+losartan 10mg,primeHEALTH,Losartan,analgesic,RAW-01653,"Jun 08, 2026",30/01/2027,120,671.49,False
+Paracetamol 500mg,novaLIFE,Paracetamol,vitamin,RAW-01654,2026-07-31,,50,641.85,False
+ PARACETAMOL  20mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01655,12/06/2026,"Dec 20, 2026",120,227.94,TRUE
+  Ibuprofen 500mg,EverCare,Ibuprofen,Antacid,RAW-01656,2026-05-26,"Jan 14, 2027",-5,201.06,no
+azITHROMYCIN 250mg,mediONE,Azithromycin, ANTIBIOTIC,RAW-01657,25/02/2026,"Jan 31, 2029",120,344.49,False
+losartan 650mg,EverCare,Losartan,Antacid,RAW-01658,2026/01/11,not-a-date,120,589.88,Yes
+losartan 500mg,mediONE,Losartan,analgesic,RAW-01659,2026/02/27,04-02-2029,50,42.98,Yes
+amoxicillin 20mg,primeHEALTH,Amoxicillin,Antacid,RAW-01660,"Aug 29, 2026",2027/12/25,50,724.08,y
+Cetirizine 20mg,primeHEALTH,Cetirizine,Antacid,RAW-01661,2025-09-25,"Jan 28, 2028",0,249.62,y
+azITHROMYCIN 500mg,EverCare,Azithromycin, ANTIBIOTIC,RAW-01662,2025-09-08,2028-05-03,0,446.72,False
+  Ibuprofen 250mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-01663,10-10-2026,2028/11/03,5,866.13,no
+  Ibuprofen 20mg,EverCare,Ibuprofen,vitamin,RAW-01664,28-02-2026,"Jul 14, 2027",0,114.37,TRUE
+Cetirizine 500mg, PharmaCare ,Cetirizine,analgesic,RAW-01665,02-07-2026,20/10/2026,5,656.9,TRUE
+paracetamol 500mg,novaLIFE,Paracetamol,vitamin,RAW-01666,"Apr 21, 2026",,-5,345.44,no
+Atorvastatin 250mg,mediONE,Atorvastatin,vitamin,RAW-01667,2026-11-26,,300,117.97,Yes
+Atorvastatin 250mg,primeHEALTH,Atorvastatin,vitamin,RAW-01668,2025/11/02,08/11/2028,5,189.37,Yes
+Cetirizine 250mg,EverCare,Cetirizine,vitamin,RAW-01669,"May 25, 2025",20-09-2027,0,781.27,TRUE
+Cetirizine 500mg, PharmaCare ,Cetirizine,vitamin,RAW-01670,2026-10-20,,300,619.02,Yes
+azITHROMYCIN 500mg,EverCare,Azithromycin,Antacid,RAW-01671,31-08-2025,not-a-date,0,599.32,TRUE
+metformin 500mg,mediONE,Metformin,analgesic,RAW-01672,22-04-2025,23/08/2027,5,726.38,no
+amoxicillin 500mg,EverCare,Amoxicillin,Antacid,RAW-01673,"Feb 19, 2026","Nov 10, 2026",300,232.84,False
+omeprazole 500mg, PharmaCare ,Omeprazole,analgesic,RAW-01674,2026/10/07,not-a-date,50,651.71,no
+levothyroxine 500mg,mediONE,Levothyroxine,Antacid,RAW-01675,2026/04/17,12-06-2028,5,358.06,Yes
+omeprazole 650mg,novaLIFE,Omeprazole, ANTIBIOTIC,RAW-01676,02/01/2026,01/02/2028,50,181.46,TRUE
+omeprazole 250mg,novaLIFE,Omeprazole,analgesic,RAW-01677,2026/11/22,2027/03/23,300,500.98,Yes
+losartan 10mg,primeHEALTH,Losartan,analgesic,RAW-01678,2026-09-20,24-12-2028,0,780.99,Yes
+omeprazole 20mg,EverCare,Omeprazole, ANTIBIOTIC,RAW-01679,"Jun 06, 2026","Jul 08, 2027",0,509.79,Yes
+paracetamol 250mg,mediONE,Paracetamol,Antacid,RAW-01680,2026/06/04,2027/02/18,120,89.72,TRUE
+paracetamol 10mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-01681,17/09/2025,08/09/2027,50,655.61,False
+Cetirizine 500mg, PharmaCare ,Cetirizine,Antacid,RAW-01682,"Jan 27, 2026",2026-11-05,50,335.7,no
+  Ibuprofen 500mg,novaLIFE,Ibuprofen,analgesic,RAW-01683,07/12/2025,2027-12-16,120,155.23,False
+losartan 500mg,novaLIFE,Losartan,vitamin,RAW-01684,23/10/2025,2026/10/14,120,354.81,no
+  Ibuprofen 250mg,primeHEALTH,Ibuprofen,analgesic,RAW-01685,04/09/2025,2027/12/03,50,271.17,y
+paracetamol 500mg,EverCare,Paracetamol,vitamin,RAW-01686,25-11-2025,,0,279.94,no
+Paracetamol 500mg,primeHEALTH,Paracetamol, ANTIBIOTIC,RAW-01687,2026-01-14,19/01/2029,50,792.05,no
+ PARACETAMOL  650mg,primeHEALTH,Paracetamol,Antacid,RAW-01688,13-09-2025,21-06-2028,50,163.14,Yes
+diclofenac 250mg,primeHEALTH,Diclofenac, ANTIBIOTIC,RAW-01689,2026-08-19,"Jun 29, 2028",300,482.76,False
+ibuprofen 650mg,EverCare,Ibuprofen,Antacid,RAW-01690,2026/04/14,02-06-2028,300,654.37,False
+metformin 250mg, PharmaCare ,Metformin,analgesic,RAW-01691,12/10/2025,2028-12-11,0,893.74,TRUE
+  Ibuprofen 500mg,primeHEALTH,Ibuprofen,analgesic,RAW-01692,18-02-2026,not-a-date,5,115.43,y
+azITHROMYCIN 20mg,EverCare,Azithromycin,vitamin,RAW-01693,2025-09-22,,120,645.04,Yes
+ibuprofen 500mg,mediONE,Ibuprofen,analgesic,RAW-01694,2026-09-28,2027-05-05,300,564.38,TRUE
+paracetamol 250mg,primeHEALTH,Paracetamol,vitamin,RAW-01695,2026-04-30,2028-02-09,120,534.83,Yes
+levothyroxine 10mg,EverCare,Levothyroxine,Antacid,RAW-01696,"Jun 24, 2026",2027/10/09,0,239.95,y
+amoxicillin 650mg,mediONE,Amoxicillin,analgesic,RAW-01697,"Nov 21, 2026",28/12/2026,50,481.8,no
+metformin 20mg, PharmaCare ,Metformin,vitamin,RAW-01698,2025-09-02,"Oct 14, 2026",120,60.05,False
+ PARACETAMOL  10mg, PharmaCare ,Paracetamol,vitamin,RAW-01699,02-11-2026,2028-03-18,120,147.62,False
+omeprazole 250mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-01700,31-05-2025,22/09/2027,120,104.38,y
+paracetamol 20mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-01701,20/11/2025,2028/01/30,5,605.53,no
+levothyroxine 10mg,primeHEALTH,Levothyroxine,Antacid,RAW-01702,"May 24, 2026",2029-02-01,0,352.16,TRUE
+Cetirizine 10mg,novaLIFE,Cetirizine, ANTIBIOTIC,RAW-01703,2026-11-10,07-01-2028,300,228.86,TRUE
+paracetamol 250mg, PharmaCare ,Paracetamol,Antacid,RAW-01704,2025-10-10,31/01/2029,0,18.59,y
+diclofenac 650mg,novaLIFE,Diclofenac,analgesic,RAW-01705,23/06/2026,2027-05-15,5,266.82,Yes
+paracetamol 650mg,mediONE,Paracetamol,Antacid,RAW-01706,2026-08-13,2028-06-17,50,51.7,False
+omeprazole 650mg,EverCare,Omeprazole,Antacid,RAW-01707,16/05/2025,25-09-2028,5,782.29,TRUE
+metformin 250mg,primeHEALTH,Metformin,vitamin,RAW-01708,27-08-2026,,-5,687.34,no
+omeprazole 20mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-01709,2025/09/22,13-02-2027,300,672.57,Yes
+levothyroxine 10mg,mediONE,Levothyroxine,Antacid,RAW-01710,14-07-2025,19/01/2027,50,453.0,TRUE
+Paracetamol 10mg,novaLIFE,Paracetamol,Antacid,RAW-01711,"Oct 15, 2026",2029/01/19,5,26.79,TRUE
+diclofenac 650mg, PharmaCare ,Diclofenac,analgesic,RAW-01712,2025/09/24,02/02/2028,0,34.31,False
+ PARACETAMOL  650mg, PharmaCare ,Paracetamol,analgesic,RAW-01713,"Nov 02, 2025","Nov 21, 2028",5,653.17,TRUE
+  Ibuprofen 500mg,novaLIFE,Ibuprofen,Antacid,RAW-01714,"Jun 06, 2025",,120,74.88,no
+Cetirizine 250mg, PharmaCare ,Cetirizine,vitamin,RAW-01715,18/06/2026,16-09-2027,120,368.52,y
+metformin 650mg, PharmaCare ,Metformin, ANTIBIOTIC,RAW-01716,"Oct 15, 2026",23-12-2027,120,345.75,Yes
+pantoprazole 500mg,EverCare,Pantoprazole,vitamin,RAW-01717,2025/12/19,"Apr 24, 2028",5,121.59,False
+Atorvastatin 250mg,primeHEALTH,Atorvastatin, ANTIBIOTIC,RAW-01718,10/10/2025,2028-09-20,300,475.75,Yes
+azITHROMYCIN 650mg,EverCare,Azithromycin, ANTIBIOTIC,RAW-01719,"Nov 16, 2025",2027-07-03,0,849.8,no
+Atorvastatin 10mg,novaLIFE,Atorvastatin, ANTIBIOTIC,RAW-01720,06-09-2026,2027/09/11,120,701.1,False
+omeprazole 250mg,mediONE,Omeprazole,analgesic,RAW-01721,02/08/2025,"Jan 28, 2028",50,398.34,y
+  Ibuprofen 500mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-01722,"May 29, 2026",27/11/2027,5,638.49,Yes
+ PARACETAMOL  250mg, PharmaCare ,Paracetamol,analgesic,RAW-01723,12-08-2025,"Aug 07, 2028",0,104.88,no
+Atorvastatin 20mg,mediONE,Atorvastatin,Antacid,RAW-01724,15/11/2025,not-a-date,300,502.58,Yes
+pantoprazole 10mg,EverCare,Pantoprazole,analgesic,RAW-01725,2026-11-22,13/01/2029,5,895.46,TRUE
+Paracetamol 10mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01726,2026-02-28,2026-12-29,0,411.01,False
+levothyroxine 500mg, PharmaCare ,Levothyroxine,vitamin,RAW-01727,"Aug 31, 2025",20-11-2026,0,186.47,no
+  Ibuprofen 650mg, PharmaCare ,Ibuprofen,analgesic,RAW-01728,2025/11/10,"Feb 03, 2027",50,395.58,no
+Atorvastatin 250mg,EverCare,Atorvastatin,Antacid,RAW-01729,2025-10-19,08-09-2027,50,555.35,y
+ibuprofen 20mg, PharmaCare ,Ibuprofen,analgesic,RAW-01730,"Apr 14, 2026",27/09/2028,120,776.45,no
+amoxicillin 250mg,novaLIFE,Amoxicillin, ANTIBIOTIC,RAW-01731,"Jan 29, 2026","May 09, 2028",120,412.78,no
+metformin 650mg,mediONE,Metformin,vitamin,RAW-01732,01-12-2025,"Jun 04, 2028",300,412.85,Yes
+Cetirizine 10mg,EverCare,Cetirizine, ANTIBIOTIC,RAW-01733,2025/11/23,02/11/2026,0,830.91,Yes
+Paracetamol 500mg,EverCare,Paracetamol,analgesic,RAW-01734,2026/09/12,14-12-2028,5,258.75,no
+Paracetamol 500mg, PharmaCare ,Paracetamol,Antacid,RAW-01735,09-12-2025,21/06/2027,5,69.84,TRUE
+pantoprazole 250mg,mediONE,Pantoprazole, ANTIBIOTIC,RAW-01736,"Aug 06, 2026",26/10/2028,50,648.94,y
+metformin 20mg, PharmaCare ,Metformin,vitamin,RAW-01737,06/05/2025,21/12/2028,5,154.36,y
+Cetirizine 500mg, PharmaCare ,Cetirizine,Antacid,RAW-01738,23-11-2026,07-11-2026,300,215.14,Yes
+Paracetamol 20mg,mediONE,Paracetamol,analgesic,RAW-01739,03/10/2026,2027/09/17,300,129.17,no
+omeprazole 10mg,mediONE,Omeprazole,vitamin,RAW-01740,12/05/2026,,300,152.45,y
+diclofenac 650mg,primeHEALTH,Diclofenac,analgesic,RAW-01741,27/08/2026,12-01-2028,0,170.92,Yes
+omeprazole 650mg,EverCare,Omeprazole,vitamin,RAW-01742,07-04-2026,"Feb 19, 2027",50,144.52,False
+ PARACETAMOL  500mg,EverCare,Paracetamol, ANTIBIOTIC,RAW-01743,2026/11/04,2027-12-20,5,,TRUE
+amoxicillin 500mg,novaLIFE,Amoxicillin,Antacid,RAW-01744,2026-02-27,,0,625.06,TRUE
+ PARACETAMOL  650mg,mediONE,Paracetamol,vitamin,RAW-01745,"Apr 30, 2026",2027-03-02,0,602.91,y
+omeprazole 500mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-01746,08-03-2026,17-02-2027,50,146.46,TRUE
+omeprazole 500mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-01746,08-03-2026,17-02-2027,50,146.46,TRUE
+azITHROMYCIN 20mg,primeHEALTH,Azithromycin,vitamin,RAW-01747,2026/08/10,2028-11-02,300,46.89,no
+ibuprofen 500mg, PharmaCare ,Ibuprofen,Antacid,RAW-01748,"Jun 09, 2026","May 04, 2028",50,849.05,y
+losartan 650mg,EverCare,Losartan, ANTIBIOTIC,RAW-01749,13-09-2025,26-03-2028,50,482.06,False
+azITHROMYCIN 10mg,EverCare,Azithromycin, ANTIBIOTIC,RAW-01750,15-07-2026,2027-04-05,50,121.54,TRUE
+levothyroxine 500mg,novaLIFE,Levothyroxine,analgesic,RAW-01751,2026-01-08,2027/01/01,300,173.37,y
+Paracetamol 650mg, PharmaCare ,Paracetamol,analgesic,RAW-01752,2025-10-11,"Aug 14, 2027",120,686.83,no
+diclofenac 500mg,EverCare,Diclofenac,vitamin,RAW-01753,"Mar 24, 2026",08-01-2027,5,711.37,no
+pantoprazole 10mg,EverCare,Pantoprazole,Antacid,RAW-01754,"Oct 21, 2026",2027-11-23,50,56.83,no
+Paracetamol 250mg,mediONE,Paracetamol, ANTIBIOTIC,RAW-01755,30/07/2025,2028-08-03,-5,76.64,TRUE
+diclofenac 500mg, PharmaCare ,Diclofenac,vitamin,RAW-01756,2025-05-28,25/02/2027,120,855.18,Yes
+Cetirizine 250mg,primeHEALTH,Cetirizine,analgesic,RAW-01757,"Jun 07, 2025",2028-02-20,50,831.89,False
+pantoprazole 500mg,novaLIFE,Pantoprazole, ANTIBIOTIC,RAW-01758,"Oct 26, 2025",2028/10/05,50,,no
+ibuprofen 650mg, PharmaCare ,Ibuprofen, ANTIBIOTIC,RAW-01759,"Sep 23, 2025",not-a-date,5,609.23,Yes
+paracetamol 20mg,novaLIFE,Paracetamol,Antacid,RAW-01760,2026-03-10,"Jan 14, 2027",5,356.29,no
+omeprazole 500mg,primeHEALTH,Omeprazole, ANTIBIOTIC,RAW-01761,12-08-2025,2027/11/12,120,679.33,y
+  Ibuprofen 500mg,mediONE,Ibuprofen,analgesic,RAW-01762,"Oct 15, 2026",2027-12-23,50,499.93,y
+Atorvastatin 20mg,novaLIFE,Atorvastatin,Antacid,RAW-01763,21-05-2026,24/09/2028,5,205.08,Yes
+diclofenac 10mg,novaLIFE,Diclofenac,vitamin,RAW-01764,2026/06/11,"Sep 29, 2027",5,355.96,Yes
+Paracetamol 650mg,novaLIFE,Paracetamol,vitamin,RAW-01765,03/02/2026,24/10/2027,5,515.36,no
+metformin 10mg, PharmaCare ,Metformin,Antacid,RAW-01766,03-03-2026,,-5,540.1,False
+azITHROMYCIN 650mg,mediONE,Azithromycin,analgesic,RAW-01767,2026/06/05,not-a-date,5,535.07,no
+omeprazole 20mg,primeHEALTH,Omeprazole,Antacid,RAW-01768,12-09-2026,2027-12-22,120,271.3,no
+omeprazole 250mg,primeHEALTH,Omeprazole,vitamin,RAW-01769,21/10/2025,2027/01/03,50,238.2,False
+diclofenac 500mg,novaLIFE,Diclofenac,analgesic,RAW-01770,2025-10-13,2029-01-16,50,87.54,no
+omeprazole 10mg,EverCare,Omeprazole,vitamin,RAW-01771,2026-06-13,2027-01-31,50,630.78,TRUE
+ibuprofen 650mg,novaLIFE,Ibuprofen,vitamin,RAW-01772,2025/10/05,2027-12-23,0,230.7,y
+ibuprofen 500mg,mediONE,Ibuprofen, ANTIBIOTIC,RAW-01773,03/11/2026,"Aug 01, 2028",0,429.19,no
+Cetirizine 10mg,primeHEALTH,Cetirizine,vitamin,RAW-01774,01-08-2025,29-07-2028,300,,no
+metformin 650mg,EverCare,Metformin,vitamin,RAW-01775,"Oct 14, 2026",18/11/2028,5,733.75,Yes
+azITHROMYCIN 650mg,mediONE,Azithromycin,Antacid,RAW-01776,2026/01/04,27-08-2028,5,628.08,False
+diclofenac 250mg,mediONE,Diclofenac,analgesic,RAW-01777,"May 21, 2025","Sep 09, 2028",-5,176.27,no
+Atorvastatin 250mg,EverCare,Atorvastatin, ANTIBIOTIC,RAW-01778,"Aug 02, 2025",2029/01/17,300,81.28,Yes
+metformin 500mg,mediONE,Metformin,vitamin,RAW-01779,28-09-2025,06/12/2028,5,417.21,y
+  Ibuprofen 500mg, PharmaCare ,Ibuprofen,analgesic,RAW-01780,12/10/2025,2027-03-21,300,858.78,TRUE
+  Ibuprofen 20mg,mediONE,Ibuprofen,vitamin,RAW-01781,2026/11/11,not-a-date,300,382.51,no
+ PARACETAMOL  20mg, PharmaCare ,Paracetamol,Antacid,RAW-01782,17/12/2025,03/01/2028,-5,550.46,y
+levothyroxine 20mg,primeHEALTH,Levothyroxine,vitamin,RAW-01783,2026/02/19,2027-06-19,0,489.51,Yes
+Cetirizine 10mg,mediONE,Cetirizine,analgesic,RAW-01784,"Feb 26, 2026",2028-09-04,300,682.49,TRUE
+levothyroxine 20mg,mediONE,Levothyroxine,analgesic,RAW-01785,"Jul 08, 2026",2028/08/10,0,409.4,Yes
+levothyroxine 20mg,EverCare,Levothyroxine,analgesic,RAW-01786,2026/06/24,2027-08-12,0,466.73,Yes
+omeprazole 500mg,novaLIFE,Omeprazole,Antacid,RAW-01787,2025/10/15,2027/03/29,300,784.41,TRUE
+diclofenac 250mg,primeHEALTH,Diclofenac,Antacid,RAW-01788,2026-11-11,2028/03/22,50,173.63,Yes
+Cetirizine 20mg,primeHEALTH,Cetirizine,vitamin,RAW-01789,"Nov 28, 2026",2028-06-08,120,162.63,no
+paracetamol 20mg, PharmaCare ,Paracetamol,vitamin,RAW-01790,28/10/2026,2029-02-17,0,575.69,TRUE
+  Ibuprofen 650mg,EverCare,Ibuprofen,vitamin,RAW-01791,2026-04-21,"Jun 11, 2028",5,307.27,Yes
+Paracetamol 250mg,EverCare,Paracetamol,analgesic,RAW-01792,01/02/2026,14/08/2028,50,541.04,no
+omeprazole 650mg,mediONE,Omeprazole, ANTIBIOTIC,RAW-01793,2026/03/21,,50,370.51,False
+losartan 10mg,novaLIFE,Losartan,analgesic,RAW-01794,30-11-2026,21-11-2028,50,690.72,TRUE
+ibuprofen 10mg,mediONE,Ibuprofen, ANTIBIOTIC,RAW-01795,"Mar 14, 2026",2026/12/31,50,257.76,TRUE
+pantoprazole 20mg,primeHEALTH,Pantoprazole,vitamin,RAW-01796,20/05/2025,2027/10/06,120,338.8,no
+Paracetamol 500mg,EverCare,Paracetamol,vitamin,RAW-01797,18-09-2025,,120,566.19,y
+ PARACETAMOL  500mg,novaLIFE,Paracetamol, ANTIBIOTIC,RAW-01798,2025/11/14,"May 13, 2028",5,54.94,y
+Cetirizine 500mg,primeHEALTH,Cetirizine,vitamin,RAW-01799,14/06/2026,2028/05/10,120,74.68,no

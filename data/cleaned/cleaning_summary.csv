@@ -1,0 +1,5 @@
+metric,value
+input_rows,1819
+duplicates_removed,19
+quarantined_rows,306
+cleaned_rows,1494
