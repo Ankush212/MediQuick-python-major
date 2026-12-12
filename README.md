@@ -259,8 +259,15 @@ README intentionally contains no fabricated screenshot images.
 | PDF report | `reports/MediQuick_Project_Report.pdf` |
 | Architecture/design/viva | `docs/` |
 
-## AI disclosure
+## Screenshots
+Dashboard
+<img width="1917" height="1007" alt="image" src="https://github.com/user-attachments/assets/776bf4f0-594c-495a-a19d-c1631424e125" />
+Medicines
+<img width="1917" height="982" alt="image" src="https://github.com/user-attachments/assets/3a2480b6-44ef-43aa-a059-db4041368c3e" />
+Customers 
+<img width="1917" height="1021" alt="image" src="https://github.com/user-attachments/assets/160eed9d-21d8-409c-9cf0-83fbb404f5d0" />
+Analytics
+<img width="1917" height="1035" alt="image" src="https://github.com/user-attachments/assets/148eaaca-4b86-420f-ba02-468a308c2f9a" />
 
-AI assistance (LLM coding assistant) was used for scaffolding/implementation
-drafts under human direction; everything was executed and verified locally.
-See `docs/PROJECT_REPORT.md` §10.
+
+
