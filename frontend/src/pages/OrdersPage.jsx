@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import toast from 'react-hot-toast';
-import { Eye, Plus, Trash2 } from 'lucide-react';
+import { CheckCircle2, Eye, FilePlus2, Plus, Trash2, UserPlus } from 'lucide-react';
 import {
   customersApi, medicinesApi, ordersApi, prescriptionsApi,
 } from '../services/api';
@@ -10,6 +10,47 @@ import { EmptyState, ErrorState, LoadingRows } from '../components/States';
 import { apiErrorMessage, formatDate, formatINR, statusColor } from '../utils/format';
 
 const STATUSES = ['Pending', 'Confirmed', 'Processing', 'Packed', 'Shipped', 'Delivered', 'Cancelled'];
+const EMPTY_CUSTOMER_FORM = { name: '', email: '', phone: '', address: '', city: 'Pune', postal_code: '' };
+const RX_PATTERN = /^RX-PUN-\d{4}-\d{6}$/;
+
+function isoDateOffset(days = 0) {
+  const d = new Date();
+  d.setDate(d.getDate() + days);
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+function generateRxNumber() {
+  const year = new Date().getFullYear();
+  const seq = String(Math.floor(100000 + Math.random() * 900000));
+  return `RX-PUN-${year}-${seq}`;
+}
+
+function emptyRxForm() {
+  return {
+    prescription_number: generateRxNumber(),
+    doctor_name: '',
+    issue_date: isoDateOffset(0),
+    expiry_date: isoDateOffset(180),
+    status: 'Verified',
+    notes: '',
+  };
+}
+
+async function fetchAllPages(fetchPage, params) {
+  const results = [];
+  let page = 1;
+  while (page <= 15) {
+    const { data } = await fetchPage({ ...params, page, page_size: 200 });
+    const batch = data.results || data || [];
+    results.push(...batch);
+    if (!data.next || batch.length === 0) break;
+    page += 1;
+  }
+  return results;
+}
 
 export default function OrdersPage() {
   const [items, setItems] = useState([]);
@@ -28,6 +69,13 @@ export default function OrdersPage() {
   const [createOpen, setCreateOpen] = useState(false);
   const [viewing, setViewing] = useState(null);
   const [busy, setBusy] = useState(false);
+  const [addingCustomer, setAddingCustomer] = useState(false);
+  const [savingCustomer, setSavingCustomer] = useState(false);
+  const [newCustomer, setNewCustomer] = useState(EMPTY_CUSTOMER_FORM);
+  const [rxLoading, setRxLoading] = useState(false);
+  const [addingRx, setAddingRx] = useState(false);
+  const [savingRx, setSavingRx] = useState(false);
+  const [newRx, setNewRx] = useState(emptyRxForm);
 
   // create-order form state
   const [formCustomer, setFormCustomer] = useState('');
@@ -53,16 +101,48 @@ export default function OrdersPage() {
 
   useEffect(() => { load(); }, [page, search, statusFilter, customerFilter, dateFrom, dateTo]); // eslint-disable-line
   useEffect(() => {
-    customersApi.list({ page_size: 200 }).then(({ data }) => setCustomers(data.results || [])).catch(() => {});
-    medicinesApi.list({ page_size: 200, status: 'Active' }).then(({ data }) => setMedicines(data.results || [])).catch(() => {});
+    fetchAllPages(customersApi.list, {}).then(setCustomers).catch(() => {});
+    fetchAllPages(medicinesApi.list, { status: 'Active' }).then(setMedicines).catch(() => {});
   }, []);
 
   useEffect(() => {
-    if (!formCustomer) { setPrescriptions([]); return; }
-    prescriptionsApi.list({ customer: formCustomer, status: 'Verified', page_size: 50 })
-      .then(({ data }) => setPrescriptions(data.results || []))
-      .catch(() => setPrescriptions([]));
+    if (!formCustomer) {
+      setPrescriptions([]);
+      setAddingRx(false);
+      return;
+    }
+    let active = true;
+    setRxLoading(true);
+    prescriptionsApi.list({ customer: formCustomer, page_size: 100 })
+      .then(({ data }) => {
+        if (!active) return;
+        const list = data.results || [];
+        setPrescriptions(list);
+        const firstValid = list.find((p) => p.status === 'Verified' && !p.is_expired);
+        setFormPrescription(firstValid ? String(firstValid.id) : '');
+      })
+      .catch(() => {
+        if (!active) return;
+        setPrescriptions([]);
+      })
+      .finally(() => {
+        if (active) setRxLoading(false);
+      });
+    return () => { active = false; };
   }, [formCustomer]);
+
+  const validPrescriptions = useMemo(
+    () => prescriptions.filter((p) => p.status === 'Verified' && !p.is_expired),
+    [prescriptions],
+  );
+  const otherPrescriptions = useMemo(
+    () => prescriptions.filter((p) => p.status !== 'Verified' || p.is_expired),
+    [prescriptions],
+  );
+  const pendingPrescriptions = useMemo(
+    () => prescriptions.filter((p) => p.status === 'Pending' && !p.is_expired),
+    [prescriptions],
+  );
 
   const selectedMedicines = useMemo(
     () => lines.map((l) => medicines.find((m) => String(m.id) === String(l.medicine_id))),
@@ -74,6 +154,113 @@ export default function OrdersPage() {
     const med = selectedMedicines[i];
     return sum + (med ? Number(med.unit_price) * Number(line.quantity || 0) : 0);
   }, 0);
+
+  const closeCreateModal = () => {
+    setCreateOpen(false);
+    setAddingCustomer(false);
+    setNewCustomer(EMPTY_CUSTOMER_FORM);
+    setAddingRx(false);
+    setNewRx(emptyRxForm());
+  };
+
+  const updateNewCustomer = (field, value) => {
+    setNewCustomer((prev) => ({ ...prev, [field]: value }));
+  };
+
+  const updateNewRx = (field, value) => {
+    setNewRx((prev) => ({ ...prev, [field]: value }));
+  };
+
+  const createPrescription = async () => {
+    if (!formCustomer) {
+      toast.error('Select a customer first.');
+      return;
+    }
+    const rxNum = newRx.prescription_number.trim().toUpperCase();
+    if (!RX_PATTERN.test(rxNum)) {
+      toast.error('Invalid prescription number. Expected RX-PUN-YYYY-NNNNNN (e.g. RX-PUN-2026-000123).');
+      return;
+    }
+    if (!newRx.doctor_name.trim()) {
+      toast.error('Doctor name is required.');
+      return;
+    }
+    if (!newRx.issue_date || !newRx.expiry_date) {
+      toast.error('Issue date and expiry date are required.');
+      return;
+    }
+    if (newRx.expiry_date < newRx.issue_date) {
+      toast.error('Expiry date cannot be earlier than issue date.');
+      return;
+    }
+    setSavingRx(true);
+    try {
+      const { data } = await prescriptionsApi.create({
+        ...newRx,
+        customer: Number(formCustomer),
+        prescription_number: rxNum,
+        doctor_name: newRx.doctor_name.trim(),
+      });
+      setPrescriptions((prev) => [data, ...prev.filter((p) => p.id !== data.id)]);
+      if (data.status === 'Verified' && !data.is_expired) {
+        setFormPrescription(String(data.id));
+        toast.success(`Prescription ${data.prescription_number} added and selected.`);
+      } else {
+        toast.success(`Prescription ${data.prescription_number} recorded (${data.status}).`);
+      }
+      setNewRx(emptyRxForm());
+      setAddingRx(false);
+    } catch (err) {
+      toast.error(apiErrorMessage(err, 'Could not save prescription (number must be unique).'));
+    } finally {
+      setSavingRx(false);
+    }
+  };
+
+  const verifyPendingPrescription = async (rx) => {
+    setSavingRx(true);
+    try {
+      const { data } = await prescriptionsApi.verify(rx.id);
+      setPrescriptions((prev) => prev.map((p) => (p.id === data.id ? data : p)));
+      if (!data.is_expired) {
+        setFormPrescription(String(data.id));
+      }
+      toast.success(`Prescription ${data.prescription_number} verified and selected.`);
+    } catch (err) {
+      toast.error(apiErrorMessage(err, 'Could not verify prescription.'));
+    } finally {
+      setSavingRx(false);
+    }
+  };
+
+  const createCustomer = async () => {
+    if (!newCustomer.name.trim() || !newCustomer.email.trim()) {
+      toast.error('Customer name and email are required.');
+      return;
+    }
+    setSavingCustomer(true);
+    try {
+      const { data } = await customersApi.create({
+        ...newCustomer,
+        name: newCustomer.name.trim(),
+        email: newCustomer.email.trim(),
+      });
+      setCustomers((prev) =>
+        [...prev.filter((c) => c.id !== data.id), data].sort((a, b) =>
+          a.name.localeCompare(b.name),
+        ),
+      );
+      setFormCustomer(String(data.id));
+      setFormPrescription('');
+      setNewCustomer(EMPTY_CUSTOMER_FORM);
+      setAddingCustomer(false);
+      toast.success(`Customer ${data.name} added and selected.`);
+    } catch (err) {
+      toast.error(apiErrorMessage(err, 'Could not add customer.'));
+    } finally {
+      setSavingCustomer(false);
+    }
+  };
 
   const submitOrder = async (e) => {
     e.preventDefault();
@@ -89,7 +276,7 @@ export default function OrdersPage() {
         items: lines.map((l) => ({ medicine_id: Number(l.medicine_id), quantity: Number(l.quantity) })),
       });
       toast.success(`Order ${data.order_number} created (FEFO batches allocated).`);
-      setCreateOpen(false);
+      closeCreateModal();
       setFormCustomer(''); setFormPrescription('');
       setLines([{ medicine_id: '', quantity: 1 }]);
       load();
@@ -167,25 +354,293 @@ export default function OrdersPage() {
       </div>
 
       {createOpen && (
-        <Modal title="Create order (atomic — all-or-nothing)" onClose={() => setCreateOpen(false)} wide>
+        <Modal title="Create order (atomic — all-or-nothing)" onClose={closeCreateModal} wide>
           <form onSubmit={submitOrder} className="space-y-4">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div><label className="label">Customer *</label>
+              <div>
+                <div className="flex items-center justify-between mb-1">
+                  <label className="label !mb-0">Customer *</label>
+                  <button
+                    type="button"
+                    className="inline-flex items-center gap-1 text-xs font-medium text-emerald-700 hover:text-emerald-800"
+                    onClick={() => setAddingCustomer((v) => !v)}
+                  >
+                    <UserPlus size={14} /> {addingCustomer ? 'Close' : 'Add new customer'}
+                  </button>
+                </div>
                 <select className="input" value={formCustomer} onChange={(e) => { setFormCustomer(e.target.value); setFormPrescription(''); }}>
                   <option value="">Select customer…</option>
                   {customers.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
-                </select></div>
-              <div><label className="label">Prescription (verified, belongs to customer)</label>
-                <select className="input" value={formPrescription} onChange={(e) => setFormPrescription(e.target.value)} disabled={!formCustomer}>
-                  <option value="">None</option>
-                  {prescriptions.map((p) => (
-                    <option key={p.id} value={p.id}>{p.prescription_number} — exp {formatDate(p.expiry_date)}</option>
-                  ))}
                 </select>
+              </div>
+              <div>
+                <div className="flex items-center justify-between mb-1">
+                  <label className="label !mb-0">Prescription (verified, belongs to customer)</label>
+                  <button
+                    type="button"
+                    className="inline-flex items-center gap-1 text-xs font-medium text-emerald-700 hover:text-emerald-800 disabled:opacity-40"
+                    disabled={!formCustomer}
+                    onClick={() => {
+                      if (!addingRx) setNewRx(emptyRxForm());
+                      setAddingRx((v) => !v);
+                    }}
+                  >
+                    <FilePlus2 size={14} /> {addingRx ? 'Close' : 'Add prescription'}
+                  </button>
+                </div>
+                <select
+                  className="input"
+                  value={formPrescription}
+                  onChange={(e) => setFormPrescription(e.target.value)}
+                  disabled={!formCustomer || rxLoading}
+                >
+                  <option value="">
+                    {!formCustomer
+                      ? 'Select customer first…'
+                      : rxLoading
+                        ? 'Loading prescriptions…'
+                        : validPrescriptions.length > 0
+                          ? 'None (OTC medicines only)'
+                          : 'None (no active verified prescription)'}
+                  </option>
+                  {validPrescriptions.length > 0 && (
+                    <optgroup label="Verified & active">
+                      {validPrescriptions.map((p) => (
+                        <option key={p.id} value={p.id}>
+                          {p.prescription_number} — {p.doctor_name} (exp {formatDate(p.expiry_date)})
+                        </option>
+                      ))}
+                    </optgroup>
+                  )}
+                  {otherPrescriptions.length > 0 && (
+                    <optgroup label="Pending / Expired / Rejected (verify or renew first)">
+                      {otherPrescriptions.map((p) => (
+                        <option key={p.id} value={p.id} disabled>
+                          {p.prescription_number} — {p.is_expired ? 'Expired' : p.status} (exp {formatDate(p.expiry_date)})
+                        </option>
+                      ))}
+                    </optgroup>
+                  )}
+                </select>
+                {formCustomer && !rxLoading && pendingPrescriptions.length > 0 && (
+                  <div className="mt-1.5 flex flex-wrap items-center gap-2 text-xs text-slate-600">
+                    <span>
+                      Pending on file: <strong className="font-mono">{pendingPrescriptions[0].prescription_number}</strong>
+                    </span>
+                    <button
+                      type="button"
+                      className="inline-flex items-center gap-1 font-medium text-emerald-700 hover:text-emerald-800 disabled:opacity-50"
+                      disabled={savingRx}
+                      onClick={() => verifyPendingPrescription(pendingPrescriptions[0])}
+                    >
+                      <CheckCircle2 size={13} /> Verify & select
+                    </button>
+                  </div>
+                )}
+                {formCustomer && !rxLoading && validPrescriptions.length === 0 && pendingPrescriptions.length === 0 && (
+                  <p className="text-slate-500 text-xs mt-1">
+                    No active verified prescription for this customer. Use <strong>Add prescription</strong> above if ordering [Rx] medicines.
+                  </p>
+                )}
                 {needsPrescription && !formPrescription && (
-                  <p className="text-amber-700 text-xs mt-1">A prescription-only medicine is in this order — a verified prescription is required or the backend will reject it.</p>
+                  <p className="text-amber-700 text-xs mt-1">A prescription-only medicine is in this order — a verified, unexpired prescription is required or the backend will reject it.</p>
                 )}</div>
             </div>
+
+            {addingCustomer && (
+              <div
+                className="rounded-xl border border-emerald-200 bg-emerald-50/50 p-4 space-y-3"
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && e.target.tagName !== 'TEXTAREA') {
+                    e.preventDefault();
+                    createCustomer();
+                  }
+                }}
+              >
+                <div className="flex items-center justify-between">
+                  <h4 className="text-sm font-semibold text-slate-900">New customer</h4>
+                  <span className="text-xs text-slate-500">Saved immediately and selected for this order</span>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label className="label">Name *</label>
+                    <input
+                      className="input"
+                      placeholder="Full name"
+                      value={newCustomer.name}
+                      onChange={(e) => updateNewCustomer('name', e.target.value)}
+                    />
+                  </div>
+                  <div>
+                    <label className="label">Email *</label>
+                    <input
+                      type="email"
+                      className="input"
+                      placeholder="customer@example.in"
+                      value={newCustomer.email}
+                      onChange={(e) => updateNewCustomer('email', e.target.value)}
+                    />
+                  </div>
+                  <div>
+                    <label className="label">Phone</label>
+                    <input
+                      className="input"
+                      placeholder="Phone number"
+                      value={newCustomer.phone}
+                      onChange={(e) => updateNewCustomer('phone', e.target.value)}
+                    />
+                  </div>
+                  <div className="grid grid-cols-2 gap-2">
+                    <div>
+                      <label className="label">City</label>
+                      <input
+                        className="input"
+                        value={newCustomer.city}
+                        onChange={(e) => updateNewCustomer('city', e.target.value)}
+                      />
+                    </div>
+                    <div>
+                      <label className="label">Postal code</label>
+                      <input
+                        className="input"
+                        value={newCustomer.postal_code}
+                        onChange={(e) => updateNewCustomer('postal_code', e.target.value)}
+                      />
+                    </div>
+                  </div>
+                  <div className="sm:col-span-2">
+                    <label className="label">Address</label>
+                    <textarea
+                      className="input"
+                      rows={2}
+                      placeholder="Street / area"
+                      value={newCustomer.address}
+                      onChange={(e) => updateNewCustomer('address', e.target.value)}
+                    />
+                  </div>
+                </div>
+                <div className="flex justify-end gap-2">
+                  <button
+                    type="button"
+                    className="btn-ghost"
+                    disabled={savingCustomer}
+                    onClick={() => { setAddingCustomer(false); setNewCustomer(EMPTY_CUSTOMER_FORM); }}
+                  >
+                    Cancel
+                  </button>
+                  <button
+                    type="button"
+                    className="btn-primary"
+                    disabled={savingCustomer}
+                    onClick={createCustomer}
+                  >
+                    {savingCustomer ? 'Saving…' : 'Save & select customer'}
+                  </button>
+                </div>
+              </div>
+            )}
+
+            {addingRx && formCustomer && (
+              <div
+                className="rounded-xl border border-emerald-200 bg-emerald-50/50 p-4 space-y-3"
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && e.target.tagName !== 'TEXTAREA') {
+                    e.preventDefault();
+                    createPrescription();
+                  }
+                }}
+              >
+                <div className="flex items-center justify-between">
+                  <h4 className="text-sm font-semibold text-slate-900">New prescription</h4>
+                  <span className="text-xs text-slate-500">Format: <code>RX-PUN-YYYY-NNNNNN</code></span>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <div className="flex items-center justify-between mb-1">
+                      <label className="label !mb-0">Prescription number *</label>
+                      <button
+                        type="button"
+                        className="text-xs font-medium text-emerald-700 hover:text-emerald-800"
+                        onClick={() => updateNewRx('prescription_number', generateRxNumber())}
+                      >
+                        Regenerate
+                      </button>
+                    </div>
+                    <input
+                      className="input font-mono"
+                      placeholder="RX-PUN-2026-000123"
+                      value={newRx.prescription_number}
+                      onChange={(e) => updateNewRx('prescription_number', e.target.value)}
+                    />
+                  </div>
+                  <div>
+                    <label className="label">Doctor name *</label>
+                    <input
+                      className="input"
+                      placeholder="Dr. Priya Sharma"
+                      value={newRx.doctor_name}
+                      onChange={(e) => updateNewRx('doctor_name', e.target.value)}
+                    />
+                  </div>
+                  <div>
+                    <label className="label">Issue date *</label>
+                    <input
+                      type="date"
+                      className="input"
+                      value={newRx.issue_date}
+                      onChange={(e) => updateNewRx('issue_date', e.target.value)}
+                    />
+                  </div>
+                  <div>
+                    <label className="label">Expiry date *</label>
+                    <input
+                      type="date"
+                      className="input"
+                      value={newRx.expiry_date}
+                      onChange={(e) => updateNewRx('expiry_date', e.target.value)}
+                    />
+                  </div>
+                  <div>
+                    <label className="label">Status</label>
+                    <select
+                      className="input"
+                      value={newRx.status}
+                      onChange={(e) => updateNewRx('status', e.target.value)}
+                    >
+                      <option value="Verified">Verified</option>
+                      <option value="Pending">Pending</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label className="label">Notes</label>
+                    <input
+                      className="input"
+                      placeholder="Optional notes"
+                      value={newRx.notes}
+                      onChange={(e) => updateNewRx('notes', e.target.value)}
+                    />
+                  </div>
+                </div>
+                <div className="flex justify-end gap-2">
+                  <button
+                    type="button"
+                    className="btn-ghost"
+                    disabled={savingRx}
+                    onClick={() => { setAddingRx(false); setNewRx(emptyRxForm()); }}
+                  >
+                    Cancel
+                  </button>
+                  <button
+                    type="button"
+                    className="btn-primary"
+                    disabled={savingRx}
+                    onClick={createPrescription}
+                  >
+                    {savingRx ? 'Saving…' : 'Save & select prescription'}
+                  </button>
+                </div>
+              </div>
+            )}
 
             <div className="space-y-2">
               {lines.map((line, i) => (
@@ -222,7 +677,7 @@ export default function OrdersPage() {
               everything if any line fails.
             </p>
             <div className="flex justify-end gap-2">
-              <button type="button" className="btn-ghost" onClick={() => setCreateOpen(false)}>Cancel</button>
+              <button type="button" className="btn-ghost" onClick={closeCreateModal}>Cancel</button>
               <button className="btn-primary" disabled={busy}>{busy ? 'Creating…' : 'Create order'}</button>
             </div>
           </form>
